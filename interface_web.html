@@ -1,0 +1,781 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ferramenta IA Jurídica</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+            overflow: hidden;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #2c3e50 0%, #34495e 100%);
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+
+        .header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+
+        .header p {
+            font-size: 1.2em;
+            opacity: 0.9;
+        }
+
+        .stats-bar {
+            background: #f8f9fa;
+            padding: 20px;
+            display: flex;
+            justify-content: space-around;
+            border-bottom: 1px solid #e9ecef;
+        }
+
+        .stat-item {
+            text-align: center;
+        }
+
+        .stat-number {
+            font-size: 2em;
+            font-weight: bold;
+            color: #2c3e50;
+        }
+
+        .stat-label {
+            color: #6c757d;
+            font-size: 0.9em;
+        }
+
+        .main-content {
+            padding: 30px;
+        }
+
+        .search-section {
+            margin-bottom: 40px;
+        }
+
+        .search-tabs {
+            display: flex;
+            margin-bottom: 20px;
+            border-bottom: 2px solid #e9ecef;
+        }
+
+        .tab-button {
+            padding: 15px 25px;
+            background: none;
+            border: none;
+            cursor: pointer;
+            font-size: 1em;
+            color: #6c757d;
+            border-bottom: 3px solid transparent;
+            transition: all 0.3s;
+        }
+
+        .tab-button.active {
+            color: #2c3e50;
+            border-bottom-color: #667eea;
+        }
+
+        .tab-content {
+            display: none;
+            padding: 20px 0;
+        }
+
+        .tab-content.active {
+            display: block;
+        }
+
+        .search-box {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+
+        .search-input {
+            flex: 1;
+            padding: 15px;
+            border: 2px solid #e9ecef;
+            border-radius: 8px;
+            font-size: 1em;
+            transition: border-color 0.3s;
+        }
+
+        .search-input:focus {
+            outline: none;
+            border-color: #667eea;
+        }
+
+        .search-button {
+            padding: 15px 30px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 1em;
+            transition: transform 0.2s;
+        }
+
+        .search-button:hover {
+            transform: translateY(-2px);
+        }
+
+        .filters {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            margin-bottom: 20px;
+        }
+
+        .filter-group {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .filter-label {
+            margin-bottom: 5px;
+            font-weight: 500;
+            color: #2c3e50;
+        }
+
+        .filter-select {
+            padding: 10px;
+            border: 2px solid #e9ecef;
+            border-radius: 6px;
+            font-size: 0.9em;
+        }
+
+        .results-section {
+            margin-top: 30px;
+        }
+
+        .results-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #e9ecef;
+        }
+
+        .results-count {
+            font-size: 1.1em;
+            color: #2c3e50;
+        }
+
+        .loading {
+            text-align: center;
+            padding: 40px;
+            color: #6c757d;
+        }
+
+        .spinner {
+            border: 4px solid #f3f3f3;
+            border-top: 4px solid #667eea;
+            border-radius: 50%;
+            width: 40px;
+            height: 40px;
+            animation: spin 1s linear infinite;
+            margin: 0 auto 20px;
+        }
+
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        .result-item {
+            background: #f8f9fa;
+            border-radius: 10px;
+            padding: 20px;
+            margin-bottom: 15px;
+            border-left: 4px solid #667eea;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        .result-item:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .result-title {
+            font-size: 1.2em;
+            font-weight: bold;
+            color: #2c3e50;
+            margin-bottom: 10px;
+            line-height: 1.4;
+        }
+
+        .result-meta {
+            display: flex;
+            gap: 15px;
+            margin-bottom: 10px;
+            font-size: 0.9em;
+        }
+
+        .meta-item {
+            background: white;
+            padding: 5px 10px;
+            border-radius: 15px;
+            color: #6c757d;
+        }
+
+        .result-content {
+            color: #495057;
+            line-height: 1.6;
+            margin-bottom: 10px;
+        }
+
+        .result-actions {
+            display: flex;
+            gap: 10px;
+        }
+
+        .action-button {
+            padding: 8px 15px;
+            border: 1px solid #667eea;
+            background: white;
+            color: #667eea;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 0.9em;
+            transition: all 0.2s;
+        }
+
+        .action-button:hover {
+            background: #667eea;
+            color: white;
+        }
+
+        .error-message {
+            background: #f8d7da;
+            color: #721c24;
+            padding: 15px;
+            border-radius: 8px;
+            margin: 20px 0;
+            border: 1px solid #f5c6cb;
+        }
+
+        .success-message {
+            background: #d4edda;
+            color: #155724;
+            padding: 15px;
+            border-radius: 8px;
+            margin: 20px 0;
+            border: 1px solid #c3e6cb;
+        }
+
+        .natural-response {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 25px;
+            border-radius: 10px;
+            margin: 20px 0;
+        }
+
+        .response-header {
+            font-size: 1.3em;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+
+        .response-content {
+            line-height: 1.6;
+            margin-bottom: 15px;
+        }
+
+        .response-sources {
+            background: rgba(255,255,255,0.1);
+            padding: 15px;
+            border-radius: 8px;
+        }
+
+        .sources-title {
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+
+        .source-item {
+            margin-bottom: 5px;
+            font-size: 0.9em;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                margin: 10px;
+                border-radius: 10px;
+            }
+
+            .header {
+                padding: 20px;
+            }
+
+            .header h1 {
+                font-size: 2em;
+            }
+
+            .stats-bar {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            .search-box {
+                flex-direction: column;
+            }
+
+            .filters {
+                grid-template-columns: 1fr;
+            }
+
+            .results-header {
+                flex-direction: column;
+                gap: 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🏛️ Ferramenta IA Jurídica</h1>
+            <p>Busca inteligente em documentos jurídicos brasileiros</p>
+        </div>
+
+        <div class="stats-bar">
+            <div class="stat-item">
+                <div class="stat-number" id="total-docs">-</div>
+                <div class="stat-label">Documentos</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number" id="total-chunks">-</div>
+                <div class="stat-label">Fragmentos</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number" id="total-fontes">-</div>
+                <div class="stat-label">Fontes</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number" id="total-categorias">-</div>
+                <div class="stat-label">Categorias</div>
+            </div>
+        </div>
+
+        <div class="main-content">
+            <div class="search-section">
+                <div class="search-tabs">
+                    <button class="tab-button active" onclick="switchTab('natural')">🤖 Busca Natural</button>
+                    <button class="tab-button" onclick="switchTab('simple')">🔍 Busca Simples</button>
+                    <button class="tab-button" onclick="switchTab('advanced')">⚙️ Busca Avançada</button>
+                </div>
+
+                <!-- Busca Natural -->
+                <div id="natural-tab" class="tab-content active">
+                    <div class="search-box">
+                        <input type="text" id="natural-input" class="search-input" 
+                               placeholder="Faça sua pergunta em linguagem natural (ex: Como funciona o ICMS no comércio eletrônico?)">
+                        <button class="search-button" onclick="buscaNatural()">Perguntar</button>
+                    </div>
+                </div>
+
+                <!-- Busca Simples -->
+                <div id="simple-tab" class="tab-content">
+                    <div class="search-box">
+                        <input type="text" id="simple-input" class="search-input" 
+                               placeholder="Digite termos para buscar (ex: ICMS, licitação, imposto de renda)">
+                        <button class="search-button" onclick="buscaSimples()">Buscar</button>
+                    </div>
+                </div>
+
+                <!-- Busca Avançada -->
+                <div id="advanced-tab" class="tab-content">
+                    <div class="search-box">
+                        <input type="text" id="advanced-input" class="search-input" 
+                               placeholder="Termo de busca (opcional)">
+                        <button class="search-button" onclick="buscaAvancada()">Buscar</button>
+                    </div>
+                    
+                    <div class="filters">
+                        <div class="filter-group">
+                            <label class="filter-label">Tipo de Documento</label>
+                            <select id="filter-tipo" class="filter-select">
+                                <option value="">Todos os tipos</option>
+                            </select>
+                        </div>
+                        <div class="filter-group">
+                            <label class="filter-label">Fonte</label>
+                            <select id="filter-fonte" class="filter-select">
+                                <option value="">Todas as fontes</option>
+                            </select>
+                        </div>
+                        <div class="filter-group">
+                            <label class="filter-label">Categoria</label>
+                            <select id="filter-categoria" class="filter-select">
+                                <option value="">Todas as categorias</option>
+                            </select>
+                        </div>
+                        <div class="filter-group">
+                            <label class="filter-label">Ano</label>
+                            <select id="filter-ano" class="filter-select">
+                                <option value="">Todos os anos</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="results-section">
+                <div class="results-header" style="display: none;">
+                    <div class="results-count" id="results-count">0 resultados encontrados</div>
+                </div>
+                
+                <div id="results-container">
+                    <div style="text-align: center; padding: 40px; color: #6c757d;">
+                        <h3>👋 Bem-vindo à Ferramenta IA Jurídica!</h3>
+                        <p>Faça uma busca para começar a explorar nossa base de documentos jurídicos.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Configuração da API
+        const API_BASE = 'http://localhost:8080';
+        
+        // Estado da aplicação
+        let currentTab = 'natural';
+        let isLoading = false;
+
+        // Inicialização
+        document.addEventListener('DOMContentLoaded', function() {
+            carregarEstatisticas();
+            carregarFiltros();
+            
+            // Event listeners para Enter
+            document.getElementById('natural-input').addEventListener('keypress', function(e) {
+                if (e.key === 'Enter') buscaNatural();
+            });
+            
+            document.getElementById('simple-input').addEventListener('keypress', function(e) {
+                if (e.key === 'Enter') buscaSimples();
+            });
+            
+            document.getElementById('advanced-input').addEventListener('keypress', function(e) {
+                if (e.key === 'Enter') buscaAvancada();
+            });
+        });
+
+        // Funções de navegação
+        function switchTab(tabName) {
+            // Remover classe active de todas as abas
+            document.querySelectorAll('.tab-button').forEach(btn => btn.classList.remove('active'));
+            document.querySelectorAll('.tab-content').forEach(content => content.classList.remove('active'));
+            
+            // Ativar aba selecionada
+            document.querySelector(`[onclick="switchTab('${tabName}')"]`).classList.add('active');
+            document.getElementById(`${tabName}-tab`).classList.add('active');
+            
+            currentTab = tabName;
+        }
+
+        // Carregar dados iniciais
+        async function carregarEstatisticas() {
+            try {
+                const response = await fetch(`${API_BASE}/estatisticas`);
+                const stats = await response.json();
+                
+                document.getElementById('total-docs').textContent = stats.total_documentos.toLocaleString();
+                document.getElementById('total-chunks').textContent = stats.total_chunks.toLocaleString();
+                document.getElementById('total-fontes').textContent = Object.keys(stats.documentos_por_fonte).length;
+                document.getElementById('total-categorias').textContent = Object.keys(stats.documentos_por_categoria).length;
+            } catch (error) {
+                console.error('Erro ao carregar estatísticas:', error);
+                mostrarErro('Erro ao conectar com a API. Verifique se o servidor está rodando.');
+            }
+        }
+
+        async function carregarFiltros() {
+            try {
+                // Carregar tipos de documento
+                const tiposResponse = await fetch(`${API_BASE}/tipos-documento`);
+                const tipos = await tiposResponse.json();
+                const tipoSelect = document.getElementById('filter-tipo');
+                tipos.tipos_documento.forEach(tipo => {
+                    const option = document.createElement('option');
+                    option.value = tipo;
+                    option.textContent = tipo.replace('_', ' ').toUpperCase();
+                    tipoSelect.appendChild(option);
+                });
+
+                // Carregar fontes
+                const fontesResponse = await fetch(`${API_BASE}/fontes`);
+                const fontes = await fontesResponse.json();
+                const fonteSelect = document.getElementById('filter-fonte');
+                fontes.fontes.forEach(fonte => {
+                    const option = document.createElement('option');
+                    option.value = fonte;
+                    option.textContent = fonte;
+                    fonteSelect.appendChild(option);
+                });
+
+                // Carregar categorias
+                const categoriasResponse = await fetch(`${API_BASE}/categorias`);
+                const categorias = await categoriasResponse.json();
+                const categoriaSelect = document.getElementById('filter-categoria');
+                categorias.categorias.forEach(categoria => {
+                    const option = document.createElement('option');
+                    option.value = categoria;
+                    option.textContent = categoria.charAt(0).toUpperCase() + categoria.slice(1);
+                    categoriaSelect.appendChild(option);
+                });
+
+                // Carregar anos (2020-2025)
+                const anoSelect = document.getElementById('filter-ano');
+                for (let ano = 2025; ano >= 2020; ano--) {
+                    const option = document.createElement('option');
+                    option.value = ano;
+                    option.textContent = ano;
+                    anoSelect.appendChild(option);
+                }
+
+            } catch (error) {
+                console.error('Erro ao carregar filtros:', error);
+            }
+        }
+
+        // Funções de busca
+        async function buscaNatural() {
+            const pergunta = document.getElementById('natural-input').value.trim();
+            if (!pergunta) {
+                mostrarErro('Por favor, digite sua pergunta.');
+                return;
+            }
+
+            mostrarLoading();
+
+            try {
+                const response = await fetch(`${API_BASE}/busca/natural`, {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                    },
+                    body: JSON.stringify({ pergunta: pergunta })
+                });
+
+                const resultado = await response.json();
+                mostrarResultadoNatural(resultado);
+
+            } catch (error) {
+                console.error('Erro na busca natural:', error);
+                mostrarErro('Erro ao realizar busca. Tente novamente.');
+            }
+        }
+
+        async function buscaSimples() {
+            const termo = document.getElementById('simple-input').value.trim();
+            if (!termo) {
+                mostrarErro('Por favor, digite um termo para buscar.');
+                return;
+            }
+
+            mostrarLoading();
+
+            try {
+                const response = await fetch(`${API_BASE}/busca/simples?termo=${encodeURIComponent(termo)}&limite=20`);
+                const resultados = await response.json();
+                mostrarResultados(resultados, 'Busca Simples');
+
+            } catch (error) {
+                console.error('Erro na busca simples:', error);
+                mostrarErro('Erro ao realizar busca. Tente novamente.');
+            }
+        }
+
+        async function buscaAvancada() {
+            mostrarLoading();
+
+            const filtros = {
+                termo: document.getElementById('advanced-input').value.trim() || undefined,
+                tipo_documento: document.getElementById('filter-tipo').value || undefined,
+                fonte: document.getElementById('filter-fonte').value || undefined,
+                categoria: document.getElementById('filter-categoria').value || undefined,
+                ano: document.getElementById('filter-ano').value ? parseInt(document.getElementById('filter-ano').value) : undefined,
+                limite: 20
+            };
+
+            // Remover campos undefined
+            Object.keys(filtros).forEach(key => filtros[key] === undefined && delete filtros[key]);
+
+            try {
+                const response = await fetch(`${API_BASE}/busca/avancada`, {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                    },
+                    body: JSON.stringify(filtros)
+                });
+
+                const resultados = await response.json();
+                mostrarResultados(resultados, 'Busca Avançada');
+
+            } catch (error) {
+                console.error('Erro na busca avançada:', error);
+                mostrarErro('Erro ao realizar busca. Tente novamente.');
+            }
+        }
+
+        // Funções de exibição
+        function mostrarLoading() {
+            isLoading = true;
+            const container = document.getElementById('results-container');
+            container.innerHTML = `
+                <div class="loading">
+                    <div class="spinner"></div>
+                    <p>Buscando documentos...</p>
+                </div>
+            `;
+            document.querySelector('.results-header').style.display = 'flex';
+        }
+
+        function mostrarResultados(resultados, tipoBusca) {
+            isLoading = false;
+            const container = document.getElementById('results-container');
+            const countElement = document.getElementById('results-count');
+            
+            countElement.textContent = `${resultados.length} resultados encontrados - ${tipoBusca}`;
+
+            if (resultados.length === 0) {
+                container.innerHTML = `
+                    <div style="text-align: center; padding: 40px; color: #6c757d;">
+                        <h3>😔 Nenhum resultado encontrado</h3>
+                        <p>Tente usar termos diferentes ou ajustar os filtros.</p>
+                    </div>
+                `;
+                return;
+            }
+
+            let html = '';
+            resultados.forEach(doc => {
+                html += `
+                    <div class="result-item">
+                        <div class="result-title">${doc.titulo}</div>
+                        <div class="result-meta">
+                            <span class="meta-item">${doc.tipo_documento.replace('_', ' ').toUpperCase()}</span>
+                            <span class="meta-item">${doc.fonte}</span>
+                            <span class="meta-item">${doc.categoria.charAt(0).toUpperCase() + doc.categoria.slice(1)}</span>
+                            <span class="meta-item">${formatarData(doc.data_publicacao)}</span>
+                            ${doc.relevancia ? `<span class="meta-item">Relevância: ${(doc.relevancia * 100).toFixed(1)}%</span>` : ''}
+                        </div>
+                        <div class="result-actions">
+                            <button class="action-button" onclick="verDocumento(${doc.id})">Ver Completo</button>
+                            ${doc.url_original ? `<button class="action-button" onclick="window.open('${doc.url_original}', '_blank')">Fonte Original</button>` : ''}
+                        </div>
+                    </div>
+                `;
+            });
+
+            container.innerHTML = html;
+        }
+
+        function mostrarResultadoNatural(resultado) {
+            isLoading = false;
+            const container = document.getElementById('results-container');
+            const countElement = document.getElementById('results-count');
+            
+            countElement.textContent = `Busca Natural - ${resultado.chunks_encontrados} fragmentos analisados`;
+
+            let html = `
+                <div class="natural-response">
+                    <div class="response-header">🤖 Resposta da IA</div>
+                    <div class="response-content">${resultado.resposta_estruturada.resposta}</div>
+                    <div class="response-sources">
+                        <div class="sources-title">📚 Fontes Consultadas:</div>
+            `;
+
+            resultado.resposta_estruturada.fontes.forEach(fonte => {
+                html += `<div class="source-item">• ${fonte.documento} (${fonte.tipo})</div>`;
+            });
+
+            html += `
+                    </div>
+                </div>
+            `;
+
+            // Adicionar chunks relevantes
+            if (resultado.chunks_relevantes.length > 0) {
+                html += '<h3 style="margin: 20px 0;">📄 Trechos Relevantes:</h3>';
+                
+                resultado.chunks_relevantes.forEach(chunk => {
+                    html += `
+                        <div class="result-item">
+                            <div class="result-title">${chunk.documento_titulo}</div>
+                            <div class="result-meta">
+                                <span class="meta-item">${chunk.tipo_documento.replace('_', ' ').toUpperCase()}</span>
+                                <span class="meta-item">${chunk.fonte}</span>
+                                <span class="meta-item">Relevância: ${(chunk.relevancia * 100).toFixed(1)}%</span>
+                            </div>
+                            <div class="result-content">${chunk.chunk_texto.substring(0, 300)}...</div>
+                            <div class="result-actions">
+                                <button class="action-button" onclick="verDocumento(${chunk.documento_id})">Ver Documento Completo</button>
+                            </div>
+                        </div>
+                    `;
+                });
+            }
+
+            container.innerHTML = html;
+        }
+
+        function mostrarErro(mensagem) {
+            isLoading = false;
+            const container = document.getElementById('results-container');
+            container.innerHTML = `
+                <div class="error-message">
+                    <strong>❌ Erro:</strong> ${mensagem}
+                </div>
+            `;
+        }
+
+        // Funções auxiliares
+        function formatarData(dataStr) {
+            const data = new Date(dataStr);
+            return data.toLocaleDateString('pt-BR');
+        }
+
+        async function verDocumento(id) {
+            try {
+                const response = await fetch(`${API_BASE}/documento/${id}`);
+                const documento = await response.json();
+                
+                // Abrir modal ou nova janela com documento completo
+                alert(`Documento: ${documento.titulo}\n\nConteúdo: ${documento.conteudo_completo.substring(0, 500)}...`);
+                
+            } catch (error) {
+                console.error('Erro ao carregar documento:', error);
+                mostrarErro('Erro ao carregar documento completo.');
+            }
+        }
+    </script>
+</body>
+</html>

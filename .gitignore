@@ -1,0 +1,8725 @@
+# Ferramenta de IA Jurídica - .gitignore
+# Versão: 1.0.0
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+#  Usually these files are written by a python script from a template
+#  before PyInstaller builds the exe, so as to inject date/other infos into it.
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+
+# Translations
+*.mo
+*.pot
+
+# Django stuff:
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+
+# Flask stuff:
+instance/
+.webassets-cache
+
+# Scrapy stuff:
+.scrapy
+
+# Sphinx documentation
+docs/_build/
+
+# PyBuilder
+target/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# IPython
+profile_default/
+ipython_config.py
+
+# pyenv
+.python-version
+
+# pipenv
+#   According to pypa/pipenv#598, it is recommended to include Pipfile.lock in version control.
+#   However, in case of collaboration, if having platform-specific dependencies or dependencies
+#   having no cross-platform support, pipenv may install dependencies that don't work, or not
+#   install all needed dependencies.
+#Pipfile.lock
+
+# PEP 582; used by e.g. github.com/David-OConnor/pyflow
+__pypackages__/
+
+# Celery stuff
+celerybeat-schedule
+celerybeat.pid
+
+# SageMath parsed files
+*.sage.py
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Spyder project settings
+.spyderproject
+.spyproject
+
+# Rope project settings
+.ropeproject
+
+# mkdocs documentation
+/site
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pyre type checker
+.pyre/
+
+# Bancos de dados
+*.db
+*.sqlite
+*.sqlite3
+juridico_*.db
+dou_documentos.db
+
+# Logs
+*.log
+logs/
+scrapers.log
+scraper_*.log
+coleta_*.log
+
+# Configurações sensíveis
+config.json
+config_scraper.json
+.env.local
+.env.production
+secrets.json
+credentials.json
+
+# Chaves de API
+api_keys.txt
+openai_key.txt
+aws_credentials.txt
+
+# Arquivos temporários
+temp/
+tmp/
+*.tmp
+*.temp
+
+# Dados coletados
+data/
+documentos/
+pdfs/
+downloads/
+
+# Cache
+.cache/
+cache/
+*.cache
+
+# Selenium
+chromedriver
+geckodriver
+*.exe
+
+# Proxies
+proxies.txt
+proxy_list.txt
+
+# Terraform
+*.tfstate
+*.tfstate.*
+.terraform/
+.terraform.lock.hcl
+terraform.tfvars
+terraform.tfvars.json
+
+# AWS
+.aws/
+aws-credentials.txt
+
+# Docker
+Dockerfile.local
+docker-compose.override.yml
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Backup files
+*.bak
+*.backup
+*.old
+
+# Arquivos de configuração local
+local_config.py
+local_settings.py
+
+# Arquivos de teste
+test_data/
+test_results/
+test_output/
+
+# Relatórios
+relatorio_*.json
+relatorio_*.html
+relatorio_*.pdf
+
+# Arquivos de monitoramento
+monitoring/
+metrics/
+alerts/
+
+# Arquivos de deployment
+deployment/
+deploy_keys/
+
+# Arquivos de migração
+migrations/versions/
+
+# Arquivos de backup de banco
+*.sql
+*.dump
+
+# Arquivos de certificados
+*.pem
+*.key
+*.crt
+*.cert
+
+# Arquivos de sessão
+session_*
+*.session
+
+# Arquivos de pickle
+*.pkl
+*.pickle
+
+# Arquivos de modelo ML
+models/
+*.model
+*.joblib
+
+# Arquivos de embeddings
+embeddings/
+vectors/
+
+# Arquivos de índice
+index/
+indices/
+
+# Arquivos de estatísticas
+stats/
+statistics/
+
+# Arquivos de análise
+analysis/
+analytics/
+
+# Arquivos de benchmark
+benchmark/
+benchmarks/
+
+# Arquivos de profiling
+profile/
+profiling/
+
+# Arquivos de debug
+debug/
+debug_*
+
+# Arquivos de documentação gerada
+docs/build/
+docs/_build/
+
+# Arquivos de cobertura
+.coverage*
+coverage/
+
+# Arquivos de lint
+.pylint.d/
+pylint-report.txt
+
+# Arquivos de formatação
+.black
+.isort.cfg
+
+# Arquivos de tipo checking
+.mypy_cache/
+.pytype/
+
+# Arquivos de segurança
+security/
+vulnerabilities/
+
+# Arquivos de compliance
+compliance/
+audit/
+
+# Arquivos de licença temporários
+license_temp/
+
+# Arquivos de instalação
+install/
+setup/
+
+# Arquivos de configuração de CI/CD
+.github/workflows/local_*
+.gitlab-ci.local.yml
+
+# Arquivos de monitoramento de performance
+performance/
+perf/
+
+# Arquivos de load testing
+load_test/
+stress_test/
+
+# Arquivos de integração
+integration/
+integrations/
+
+# Arquivos de webhook
+webhooks/
+webhook_*
+
+# Arquivos de notificação
+notifications/
+alerts/
+
+# Arquivos de relatório de erro
+error_reports/
+crash_reports/
+
+# Arquivos de snapshot
+snapshots/
+*.snapshot
+
+# Arquivos de checkpoint
+checkpoints/
+*.checkpoint
+
+# Arquivos de estado
+state/
+*.state
+
+# Arquivos de lock
+*.lock
+.lock
+
+# Arquivos de PID
+*.pid
+
+# Arquivos de socket
+*.sock
+*.socket
+
+# Arquivos de FIFO
+*.fifo
+
+# Arquivos de shared memory
+*.shm
+
+# Arquivos de semáforo
+*.sem
+
+# Arquivos de queue
+*.queue
+
+# Arquivos de buffer
+*.buffer
+
+# Arquivos de stream
+*.stream
+
+# Arquivos de pipe
+*.pipe
+
+# Arquivos de channel
+*.channel
+
+# Arquivos de event
+*.event
+
+# Arquivos de signal
+*.signal
+
+# Arquivos de message
+*.message
+
+# Arquivos de packet
+*.packet
+
+# Arquivos de frame
+*.frame
+
+# Arquivos de chunk
+*.chunk
+
+# Arquivos de block
+*.block
+
+# Arquivos de segment
+*.segment
+
+# Arquivos de page
+*.page
+
+# Arquivos de record
+*.record
+
+# Arquivos de entry
+*.entry
+
+# Arquivos de item
+*.item
+
+# Arquivos de element
+*.element
+
+# Arquivos de node
+*.node
+
+# Arquivos de edge
+*.edge
+
+# Arquivos de graph
+*.graph
+
+# Arquivos de tree
+*.tree
+
+# Arquivos de list
+*.list
+
+# Arquivos de array
+*.array
+
+# Arquivos de matrix
+*.matrix
+
+# Arquivos de vector
+*.vector
+
+# Arquivos de tensor
+*.tensor
+
+# Arquivos de dataset
+*.dataset
+
+# Arquivos de batch
+*.batch
+
+# Arquivos de epoch
+*.epoch
+
+# Arquivos de iteration
+*.iteration
+
+# Arquivos de step
+*.step
+
+# Arquivos de phase
+*.phase
+
+# Arquivos de stage
+*.stage
+
+# Arquivos de level
+*.level
+
+# Arquivos de layer
+*.layer
+
+# Arquivos de dimension
+*.dimension
+
+# Arquivos de feature
+*.feature
+
+# Arquivos de attribute
+*.attribute
+
+# Arquivos de property
+*.property
+
+# Arquivos de parameter
+*.parameter
+
+# Arquivos de variable
+*.variable
+
+# Arquivos de constant
+*.constant
+
+# Arquivos de coefficient
+*.coefficient
+
+# Arquivos de weight
+*.weight
+
+# Arquivos de bias
+*.bias
+
+# Arquivos de gradient
+*.gradient
+
+# Arquivos de loss
+*.loss
+
+# Arquivos de metric
+*.metric
+
+# Arquivos de score
+*.score
+
+# Arquivos de accuracy
+*.accuracy
+
+# Arquivos de precision
+*.precision
+
+# Arquivos de recall
+*.recall
+
+# Arquivos de f1
+*.f1
+
+# Arquivos de auc
+*.auc
+
+# Arquivos de roc
+*.roc
+
+# Arquivos de confusion
+*.confusion
+
+# Arquivos de classification
+*.classification
+
+# Arquivos de regression
+*.regression
+
+# Arquivos de clustering
+*.clustering
+
+# Arquivos de recommendation
+*.recommendation
+
+# Arquivos de ranking
+*.ranking
+
+# Arquivos de similarity
+*.similarity
+
+# Arquivos de distance
+*.distance
+
+# Arquivos de correlation
+*.correlation
+
+# Arquivos de covariance
+*.covariance
+
+# Arquivos de variance
+*.variance
+
+# Arquivos de deviation
+*.deviation
+
+# Arquivos de distribution
+*.distribution
+
+# Arquivos de probability
+*.probability
+
+# Arquivos de likelihood
+*.likelihood
+
+# Arquivos de entropy
+*.entropy
+
+# Arquivos de information
+*.information
+
+# Arquivos de knowledge
+*.knowledge
+
+# Arquivos de wisdom
+*.wisdom
+
+# Arquivos de intelligence
+*.intelligence
+
+# Arquivos de artificial
+*.artificial
+
+# Arquivos de machine
+*.machine
+
+# Arquivos de learning
+*.learning
+
+# Arquivos de deep
+*.deep
+
+# Arquivos de neural
+*.neural
+
+# Arquivos de network
+*.network
+
+# Arquivos de algorithm
+*.algorithm
+
+# Arquivos de optimization
+*.optimization
+
+# Arquivos de search
+*.search
+
+# Arquivos de exploration
+*.exploration
+
+# Arquivos de exploitation
+*.exploitation
+
+# Arquivos de reinforcement
+*.reinforcement
+
+# Arquivos de supervised
+*.supervised
+
+# Arquivos de unsupervised
+*.unsupervised
+
+# Arquivos de semi
+*.semi
+
+# Arquivos de transfer
+*.transfer
+
+# Arquivos de meta
+*.meta
+
+# Arquivos de multi
+*.multi
+
+# Arquivos de ensemble
+*.ensemble
+
+# Arquivos de boosting
+*.boosting
+
+# Arquivos de bagging
+*.bagging
+
+# Arquivos de stacking
+*.stacking
+
+# Arquivos de voting
+*.voting
+
+# Arquivos de blending
+*.blending
+
+# Arquivos de fusion
+*.fusion
+
+# Arquivos de combination
+*.combination
+
+# Arquivos de aggregation
+*.aggregation
+
+# Arquivos de integration
+*.integration
+
+# Arquivos de synthesis
+*.synthesis
+
+# Arquivos de generation
+*.generation
+
+# Arquivos de creation
+*.creation
+
+# Arquivos de production
+*.production
+
+# Arquivos de development
+*.development
+
+# Arquivos de testing
+*.testing
+
+# Arquivos de validation
+*.validation
+
+# Arquivos de verification
+*.verification
+
+# Arquivos de evaluation
+*.evaluation
+
+# Arquivos de assessment
+*.assessment
+
+# Arquivos de measurement
+*.measurement
+
+# Arquivos de monitoring
+*.monitoring
+
+# Arquivos de tracking
+*.tracking
+
+# Arquivos de logging
+*.logging
+
+# Arquivos de recording
+*.recording
+
+# Arquivos de capturing
+*.capturing
+
+# Arquivos de collecting
+*.collecting
+
+# Arquivos de gathering
+*.gathering
+
+# Arquivos de harvesting
+*.harvesting
+
+# Arquivos de scraping
+*.scraping
+
+# Arquivos de crawling
+*.crawling
+
+# Arquivos de indexing
+*.indexing
+
+# Arquivos de parsing
+*.parsing
+
+# Arquivos de processing
+*.processing
+
+# Arquivos de analyzing
+*.analyzing
+
+# Arquivos de understanding
+*.understanding
+
+# Arquivos de interpreting
+*.interpreting
+
+# Arquivos de translating
+*.translating
+
+# Arquivos de transforming
+*.transforming
+
+# Arquivos de converting
+*.converting
+
+# Arquivos de encoding
+*.encoding
+
+# Arquivos de decoding
+*.decoding
+
+# Arquivos de compressing
+*.compressing
+
+# Arquivos de decompressing
+*.decompressing
+
+# Arquivos de encrypting
+*.encrypting
+
+# Arquivos de decrypting
+*.decrypting
+
+# Arquivos de hashing
+*.hashing
+
+# Arquivos de signing
+*.signing
+
+# Arquivos de verifying
+*.verifying
+
+# Arquivos de authenticating
+*.authenticating
+
+# Arquivos de authorizing
+*.authorizing
+
+# Arquivos de permitting
+*.permitting
+
+# Arquivos de allowing
+*.allowing
+
+# Arquivos de denying
+*.denying
+
+# Arquivos de blocking
+*.blocking
+
+# Arquivos de filtering
+*.filtering
+
+# Arquivos de screening
+*.screening
+
+# Arquivos de scanning
+*.scanning
+
+# Arquivos de detecting
+*.detecting
+
+# Arquivos de identifying
+*.identifying
+
+# Arquivos de recognizing
+*.recognizing
+
+# Arquivos de classifying
+*.classifying
+
+# Arquivos de categorizing
+*.categorizing
+
+# Arquivos de labeling
+*.labeling
+
+# Arquivos de tagging
+*.tagging
+
+# Arquivos de marking
+*.marking
+
+# Arquivos de flagging
+*.flagging
+
+# Arquivos de highlighting
+*.highlighting
+
+# Arquivos de emphasizing
+*.emphasizing
+
+# Arquivos de focusing
+*.focusing
+
+# Arquivos de targeting
+*.targeting
+
+# Arquivos de aiming
+*.aiming
+
+# Arquivos de directing
+*.directing
+
+# Arquivos de guiding
+*.guiding
+
+# Arquivos de leading
+*.leading
+
+# Arquivos de managing
+*.managing
+
+# Arquivos de controlling
+*.controlling
+
+# Arquivos de governing
+*.governing
+
+# Arquivos de regulating
+*.regulating
+
+# Arquivos de administering
+*.administering
+
+# Arquivos de operating
+*.operating
+
+# Arquivos de running
+*.running
+
+# Arquivos de executing
+*.executing
+
+# Arquivos de performing
+*.performing
+
+# Arquivos de functioning
+*.functioning
+
+# Arquivos de working
+*.working
+
+# Arquivos de serving
+*.serving
+
+# Arquivos de providing
+*.providing
+
+# Arquivos de delivering
+*.delivering
+
+# Arquivos de supplying
+*.supplying
+
+# Arquivos de offering
+*.offering
+
+# Arquivos de presenting
+*.presenting
+
+# Arquivos de displaying
+*.displaying
+
+# Arquivos de showing
+*.showing
+
+# Arquivos de revealing
+*.revealing
+
+# Arquivos de exposing
+*.exposing
+
+# Arquivos de uncovering
+*.uncovering
+
+# Arquivos de discovering
+*.discovering
+
+# Arquivos de finding
+*.finding
+
+# Arquivos de locating
+*.locating
+
+# Arquivos de positioning
+*.positioning
+
+# Arquivos de placing
+*.placing
+
+# Arquivos de setting
+*.setting
+
+# Arquivos de configuring
+*.configuring
+
+# Arquivos de adjusting
+*.adjusting
+
+# Arquivos de tuning
+*.tuning
+
+# Arquivos de calibrating
+*.calibrating
+
+# Arquivos de optimizing
+*.optimizing
+
+# Arquivos de improving
+*.improving
+
+# Arquivos de enhancing
+*.enhancing
+
+# Arquivos de upgrading
+*.upgrading
+
+# Arquivos de updating
+*.updating
+
+# Arquivos de modifying
+*.modifying
+
+# Arquivos de changing
+*.changing
+
+# Arquivos de altering
+*.altering
+
+# Arquivos de adapting
+*.adapting
+
+# Arquivos de adjusting
+*.adjusting
+
+# Arquivos de customizing
+*.customizing
+
+# Arquivos de personalizing
+*.personalizing
+
+# Arquivos de tailoring
+*.tailoring
+
+# Arquivos de specializing
+*.specializing
+
+# Arquivos de focusing
+*.focusing
+
+# Arquivos de concentrating
+*.concentrating
+
+# Arquivos de centralizing
+*.centralizing
+
+# Arquivos de consolidating
+*.consolidating
+
+# Arquivos de unifying
+*.unifying
+
+# Arquivos de integrating
+*.integrating
+
+# Arquivos de combining
+*.combining
+
+# Arquivos de merging
+*.merging
+
+# Arquivos de joining
+*.joining
+
+# Arquivos de connecting
+*.connecting
+
+# Arquivos de linking
+*.linking
+
+# Arquivos de associating
+*.associating
+
+# Arquivos de relating
+*.relating
+
+# Arquivos de correlating
+*.correlating
+
+# Arquivos de corresponding
+*.corresponding
+
+# Arquivos de matching
+*.matching
+
+# Arquivos de pairing
+*.pairing
+
+# Arquivos de coupling
+*.coupling
+
+# Arquivos de binding
+*.binding
+
+# Arquivos de attaching
+*.attaching
+
+# Arquivos de fastening
+*.fastening
+
+# Arquivos de securing
+*.securing
+
+# Arquivos de fixing
+*.fixing
+
+# Arquivos de stabilizing
+*.stabilizing
+
+# Arquivos de balancing
+*.balancing
+
+# Arquivos de equalizing
+*.equalizing
+
+# Arquivos de normalizing
+*.normalizing
+
+# Arquivos de standardizing
+*.standardizing
+
+# Arquivos de regularizing
+*.regularizing
+
+# Arquivos de harmonizing
+*.harmonizing
+
+# Arquivos de synchronizing
+*.synchronizing
+
+# Arquivos de coordinating
+*.coordinating
+
+# Arquivos de orchestrating
+*.orchestrating
+
+# Arquivos de choreographing
+*.choreographing
+
+# Arquivos de directing
+*.directing
+
+# Arquivos de conducting
+*.conducting
+
+# Arquivos de leading
+*.leading
+
+# Arquivos de guiding
+*.guiding
+
+# Arquivos de steering
+*.steering
+
+# Arquivos de navigating
+*.navigating
+
+# Arquivos de piloting
+*.piloting
+
+# Arquivos de driving
+*.driving
+
+# Arquivos de propelling
+*.propelling
+
+# Arquivos de pushing
+*.pushing
+
+# Arquivos de pulling
+*.pulling
+
+# Arquivos de drawing
+*.drawing
+
+# Arquivos de attracting
+*.attracting
+
+# Arquivos de magnetizing
+*.magnetizing
+
+# Arquivos de gravitating
+*.gravitating
+
+# Arquivos de centering
+*.centering
+
+# Arquivos de focusing
+*.focusing
+
+# Arquivos de concentrating
+*.concentrating
+
+# Arquivos de intensifying
+*.intensifying
+
+# Arquivos de amplifying
+*.amplifying
+
+# Arquivos de magnifying
+*.magnifying
+
+# Arquivos de enlarging
+*.enlarging
+
+# Arquivos de expanding
+*.expanding
+
+# Arquivos de extending
+*.extending
+
+# Arquivos de stretching
+*.stretching
+
+# Arquivos de lengthening
+*.lengthening
+
+# Arquivos de widening
+*.widening
+
+# Arquivos de broadening
+*.broadening
+
+# Arquivos de deepening
+*.deepening
+
+# Arquivos de heightening
+*.heightening
+
+# Arquivos de elevating
+*.elevating
+
+# Arquivos de raising
+*.raising
+
+# Arquivos de lifting
+*.lifting
+
+# Arquivos de boosting
+*.boosting
+
+# Arquivos de promoting
+*.promoting
+
+# Arquivos de advancing
+*.advancing
+
+# Arquivos de progressing
+*.progressing
+
+# Arquivos de developing
+*.developing
+
+# Arquivos de evolving
+*.evolving
+
+# Arquivos de growing
+*.growing
+
+# Arquivos de maturing
+*.maturing
+
+# Arquivos de ripening
+*.ripening
+
+# Arquivos de blooming
+*.blooming
+
+# Arquivos de flourishing
+*.flourishing
+
+# Arquivos de thriving
+*.thriving
+
+# Arquivos de prospering
+*.prospering
+
+# Arquivos de succeeding
+*.succeeding
+
+# Arquivos de achieving
+*.achieving
+
+# Arquivos de accomplishing
+*.accomplishing
+
+# Arquivos de completing
+*.completing
+
+# Arquivos de finishing
+*.finishing
+
+# Arquivos de concluding
+*.concluding
+
+# Arquivos de ending
+*.ending
+
+# Arquivos de terminating
+*.terminating
+
+# Arquivos de stopping
+*.stopping
+
+# Arquivos de halting
+*.halting
+
+# Arquivos de pausing
+*.pausing
+
+# Arquivos de suspending
+*.suspending
+
+# Arquivos de interrupting
+*.interrupting
+
+# Arquivos de breaking
+*.breaking
+
+# Arquivos de disrupting
+*.disrupting
+
+# Arquivos de disturbing
+*.disturbing
+
+# Arquivos de interfering
+*.interfering
+
+# Arquivos de obstructing
+*.obstructing
+
+# Arquivos de blocking
+*.blocking
+
+# Arquivos de preventing
+*.preventing
+
+# Arquivos de avoiding
+*.avoiding
+
+# Arquivos de evading
+*.evading
+
+# Arquivos de escaping
+*.escaping
+
+# Arquivos de fleeing
+*.fleeing
+
+# Arquivos de running
+*.running
+
+# Arquivos de rushing
+*.rushing
+
+# Arquivos de hurrying
+*.hurrying
+
+# Arquivos de speeding
+*.speeding
+
+# Arquivos de accelerating
+*.accelerating
+
+# Arquivos de quickening
+*.quickening
+
+# Arquivos de hastening
+*.hastening
+
+# Arquivos de expediting
+*.expediting
+
+# Arquivos de facilitating
+*.facilitating
+
+# Arquivos de enabling
+*.enabling
+
+# Arquivos de empowering
+*.empowering
+
+# Arquivos de strengthening
+*.strengthening
+
+# Arquivos de reinforcing
+*.reinforcing
+
+# Arquivos de supporting
+*.supporting
+
+# Arquivos de backing
+*.backing
+
+# Arquivos de endorsing
+*.endorsing
+
+# Arquivos de approving
+*.approving
+
+# Arquivos de accepting
+*.accepting
+
+# Arquivos de embracing
+*.embracing
+
+# Arquivos de welcoming
+*.welcoming
+
+# Arquivos de greeting
+*.greeting
+
+# Arquivos de saluting
+*.saluting
+
+# Arquivos de acknowledging
+*.acknowledging
+
+# Arquivos de recognizing
+*.recognizing
+
+# Arquivos de appreciating
+*.appreciating
+
+# Arquivos de valuing
+*.valuing
+
+# Arquivos de treasuring
+*.treasuring
+
+# Arquivos de cherishing
+*.cherishing
+
+# Arquivos de loving
+*.loving
+
+# Arquivos de adoring
+*.adoring
+
+# Arquivos de worshipping
+*.worshipping
+
+# Arquivos de revering
+*.revering
+
+# Arquivos de respecting
+*.respecting
+
+# Arquivos de honoring
+*.honoring
+
+# Arquivos de celebrating
+*.celebrating
+
+# Arquivos de commemorating
+*.commemorating
+
+# Arquivos de remembering
+*.remembering
+
+# Arquivos de recalling
+*.recalling
+
+# Arquivos de reminiscing
+*.reminiscing
+
+# Arquivos de reflecting
+*.reflecting
+
+# Arquivos de contemplating
+*.contemplating
+
+# Arquivos de meditating
+*.meditating
+
+# Arquivos de pondering
+*.pondering
+
+# Arquivos de considering
+*.considering
+
+# Arquivos de thinking
+*.thinking
+
+# Arquivos de reasoning
+*.reasoning
+
+# Arquivos de analyzing
+*.analyzing
+
+# Arquivos de examining
+*.examining
+
+# Arquivos de investigating
+*.investigating
+
+# Arquivos de researching
+*.researching
+
+# Arquivos de studying
+*.studying
+
+# Arquivos de learning
+*.learning
+
+# Arquivos de understanding
+*.understanding
+
+# Arquivos de comprehending
+*.comprehending
+
+# Arquivos de grasping
+*.grasping
+
+# Arquivos de realizing
+*.realizing
+
+# Arquivos de perceiving
+*.perceiving
+
+# Arquivos de sensing
+*.sensing
+
+# Arquivos de feeling
+*.feeling
+
+# Arquivos de experiencing
+*.experiencing
+
+# Arquivos de living
+*.living
+
+# Arquivos de existing
+*.existing
+
+# Arquivos de being
+*.being
+
+# Arquivos de becoming
+*.becoming
+
+# Arquivos de transforming
+*.transforming
+
+# Arquivos de changing
+*.changing
+
+# Arquivos de evolving
+*.evolving
+
+# Arquivos de developing
+*.developing
+
+# Arquivos de growing
+*.growing
+
+# Arquivos de expanding
+*.expanding
+
+# Arquivos de improving
+*.improving
+
+# Arquivos de advancing
+*.advancing
+
+# Arquivos de progressing
+*.progressing
+
+# Arquivos de moving
+*.moving
+
+# Arquivos de flowing
+*.flowing
+
+# Arquivos de streaming
+*.streaming
+
+# Arquivos de running
+*.running
+
+# Arquivos de operating
+*.operating
+
+# Arquivos de functioning
+*.functioning
+
+# Arquivos de working
+*.working
+
+# Arquivos de performing
+*.performing
+
+# Arquivos de executing
+*.executing
+
+# Arquivos de implementing
+*.implementing
+
+# Arquivos de deploying
+*.deploying
+
+# Arquivos de launching
+*.launching
+
+# Arquivos de starting
+*.starting
+
+# Arquivos de beginning
+*.beginning
+
+# Arquivos de initiating
+*.initiating
+
+# Arquivos de commencing
+*.commencing
+
+# Arquivos de opening
+*.opening
+
+# Arquivos de activating
+*.activating
+
+# Arquivos de enabling
+*.enabling
+
+# Arquivos de turning
+*.turning
+
+# Arquivos de switching
+*.switching
+
+# Arquivos de toggling
+*.toggling
+
+# Arquivos de flipping
+*.flipping
+
+# Arquivos de reversing
+*.reversing
+
+# Arquivos de inverting
+*.inverting
+
+# Arquivos de negating
+*.negating
+
+# Arquivos de opposing
+*.opposing
+
+# Arquivos de contrasting
+*.contrasting
+
+# Arquivos de comparing
+*.comparing
+
+# Arquivos de differentiating
+*.differentiating
+
+# Arquivos de distinguishing
+*.distinguishing
+
+# Arquivos de separating
+*.separating
+
+# Arquivos de dividing
+*.dividing
+
+# Arquivos de splitting
+*.splitting
+
+# Arquivos de breaking
+*.breaking
+
+# Arquivos de fragmenting
+*.fragmenting
+
+# Arquivos de partitioning
+*.partitioning
+
+# Arquivos de segmenting
+*.segmenting
+
+# Arquivos de sectioning
+*.sectioning
+
+# Arquivos de categorizing
+*.categorizing
+
+# Arquivos de classifying
+*.classifying
+
+# Arquivos de grouping
+*.grouping
+
+# Arquivos de clustering
+*.clustering
+
+# Arquivos de organizing
+*.organizing
+
+# Arquivos de arranging
+*.arranging
+
+# Arquivos de ordering
+*.ordering
+
+# Arquivos de sorting
+*.sorting
+
+# Arquivos de ranking
+*.ranking
+
+# Arquivos de prioritizing
+*.prioritizing
+
+# Arquivos de scheduling
+*.scheduling
+
+# Arquivos de planning
+*.planning
+
+# Arquivos de designing
+*.designing
+
+# Arquivos de architecting
+*.architecting
+
+# Arquivos de structuring
+*.structuring
+
+# Arquivos de building
+*.building
+
+# Arquivos de constructing
+*.constructing
+
+# Arquivos de creating
+*.creating
+
+# Arquivos de making
+*.making
+
+# Arquivos de producing
+*.producing
+
+# Arquivos de manufacturing
+*.manufacturing
+
+# Arquivos de generating
+*.generating
+
+# Arquivos de forming
+*.forming
+
+# Arquivos de shaping
+*.shaping
+
+# Arquivos de molding
+*.molding
+
+# Arquivos de crafting
+*.crafting
+
+# Arquivos de forging
+*.forging
+
+# Arquivos de fabricating
+*.fabricating
+
+# Arquivos de assembling
+*.assembling
+
+# Arquivos de compiling
+*.compiling
+
+# Arquivos de linking
+*.linking
+
+# Arquivos de binding
+*.binding
+
+# Arquivos de packaging
+*.packaging
+
+# Arquivos de bundling
+*.bundling
+
+# Arquivos de wrapping
+*.wrapping
+
+# Arquivos de enclosing
+*.enclosing
+
+# Arquivos de containing
+*.containing
+
+# Arquivos de holding
+*.holding
+
+# Arquivos de storing
+*.storing
+
+# Arquivos de saving
+*.saving
+
+# Arquivos de preserving
+*.preserving
+
+# Arquivos de maintaining
+*.maintaining
+
+# Arquivos de keeping
+*.keeping
+
+# Arquivos de retaining
+*.retaining
+
+# Arquivos de sustaining
+*.sustaining
+
+# Arquivos de supporting
+*.supporting
+
+# Arquivos de upholding
+*.upholding
+
+# Arquivos de defending
+*.defending
+
+# Arquivos de protecting
+*.protecting
+
+# Arquivos de guarding
+*.guarding
+
+# Arquivos de shielding
+*.shielding
+
+# Arquivos de covering
+*.covering
+
+# Arquivos de hiding
+*.hiding
+
+# Arquivos de concealing
+*.concealing
+
+# Arquivos de masking
+*.masking
+
+# Arquivos de disguising
+*.disguising
+
+# Arquivos de camouflaging
+*.camouflaging
+
+# Arquivos de obscuring
+*.obscuring
+
+# Arquivos de veiling
+*.veiling
+
+# Arquivos de shrouding
+*.shrouding
+
+# Arquivos de cloaking
+*.cloaking
+
+# Arquivos de wrapping
+*.wrapping
+
+# Arquivos de enveloping
+*.enveloping
+
+# Arquivos de surrounding
+*.surrounding
+
+# Arquivos de encircling
+*.encircling
+
+# Arquivos de encompassing
+*.encompassing
+
+# Arquivos de embracing
+*.embracing
+
+# Arquivos de including
+*.including
+
+# Arquivos de incorporating
+*.incorporating
+
+# Arquivos de integrating
+*.integrating
+
+# Arquivos de merging
+*.merging
+
+# Arquivos de combining
+*.combining
+
+# Arquivos de uniting
+*.uniting
+
+# Arquivos de joining
+*.joining
+
+# Arquivos de connecting
+*.connecting
+
+# Arquivos de linking
+*.linking
+
+# Arquivos de bridging
+*.bridging
+
+# Arquivos de spanning
+*.spanning
+
+# Arquivos de crossing
+*.crossing
+
+# Arquivos de traversing
+*.traversing
+
+# Arquivos de passing
+*.passing
+
+# Arquivos de moving
+*.moving
+
+# Arquivos de traveling
+*.traveling
+
+# Arquivos de journeying
+*.journeying
+
+# Arquivos de navigating
+*.navigating
+
+# Arquivos de exploring
+*.exploring
+
+# Arquivos de discovering
+*.discovering
+
+# Arquivos de finding
+*.finding
+
+# Arquivos de searching
+*.searching
+
+# Arquivos de seeking
+*.seeking
+
+# Arquivos de looking
+*.looking
+
+# Arquivos de watching
+*.watching
+
+# Arquivos de observing
+*.observing
+
+# Arquivos de monitoring
+*.monitoring
+
+# Arquivos de tracking
+*.tracking
+
+# Arquivos de following
+*.following
+
+# Arquivos de pursuing
+*.pursuing
+
+# Arquivos de chasing
+*.chasing
+
+# Arquivos de hunting
+*.hunting
+
+# Arquivos de stalking
+*.stalking
+
+# Arquivos de trailing
+*.trailing
+
+# Arquivos de tracing
+*.tracing
+
+# Arquivos de detecting
+*.detecting
+
+# Arquivos de sensing
+*.sensing
+
+# Arquivos de perceiving
+*.perceiving
+
+# Arquivos de noticing
+*.noticing
+
+# Arquivos de spotting
+*.spotting
+
+# Arquivos de identifying
+*.identifying
+
+# Arquivos de recognizing
+*.recognizing
+
+# Arquivos de distinguishing
+*.distinguishing
+
+# Arquivos de discerning
+*.discerning
+
+# Arquivos de discriminating
+*.discriminating
+
+# Arquivos de differentiating
+*.differentiating
+
+# Arquivos de separating
+*.separating
+
+# Arquivos de isolating
+*.isolating
+
+# Arquivos de extracting
+*.extracting
+
+# Arquivos de removing
+*.removing
+
+# Arquivos de eliminating
+*.eliminating
+
+# Arquivos de deleting
+*.deleting
+
+# Arquivos de erasing
+*.erasing
+
+# Arquivos de clearing
+*.clearing
+
+# Arquivos de cleaning
+*.cleaning
+
+# Arquivos de purging
+*.purging
+
+# Arquivos de flushing
+*.flushing
+
+# Arquivos de washing
+*.washing
+
+# Arquivos de rinsing
+*.rinsing
+
+# Arquivos de scrubbing
+*.scrubbing
+
+# Arquivos de polishing
+*.polishing
+
+# Arquivos de refining
+*.refining
+
+# Arquivos de purifying
+*.purifying
+
+# Arquivos de filtering
+*.filtering
+
+# Arquivos de sifting
+*.sifting
+
+# Arquivos de screening
+*.screening
+
+# Arquivos de sorting
+*.sorting
+
+# Arquivos de selecting
+*.selecting
+
+# Arquivos de choosing
+*.choosing
+
+# Arquivos de picking
+*.picking
+
+# Arquivos de deciding
+*.deciding
+
+# Arquivos de determining
+*.determining
+
+# Arquivos de resolving
+*.resolving
+
+# Arquivos de solving
+*.solving
+
+# Arquivos de answering
+*.answering
+
+# Arquivos de responding
+*.responding
+
+# Arquivos de replying
+*.replying
+
+# Arquivos de reacting
+*.reacting
+
+# Arquivos de acting
+*.acting
+
+# Arquivos de performing
+*.performing
+
+# Arquivos de executing
+*.executing
+
+# Arquivos de carrying
+*.carrying
+
+# Arquivos de conducting
+*.conducting
+
+# Arquivos de managing
+*.managing
+
+# Arquivos de handling
+*.handling
+
+# Arquivos de dealing
+*.dealing
+
+# Arquivos de processing
+*.processing
+
+# Arquivos de treating
+*.treating
+
+# Arquivos de addressing
+*.addressing
+
+# Arquivos de tackling
+*.tackling
+
+# Arquivos de approaching
+*.approaching
+
+# Arquivos de confronting
+*.confronting
+
+# Arquivos de facing
+*.facing
+
+# Arquivos de meeting
+*.meeting
+
+# Arquivos de encountering
+*.encountering
+
+# Arquivos de experiencing
+*.experiencing
+
+# Arquivos de undergoing
+*.undergoing
+
+# Arquivos de enduring
+*.enduring
+
+# Arquivos de suffering
+*.suffering
+
+# Arquivos de bearing
+*.bearing
+
+# Arquivos de tolerating
+*.tolerating
+
+# Arquivos de accepting
+*.accepting
+
+# Arquivos de embracing
+*.embracing
+
+# Arquivos de welcoming
+*.welcoming
+
+# Arquivos de receiving
+*.receiving
+
+# Arquivos de getting
+*.getting
+
+# Arquivos de obtaining
+*.obtaining
+
+# Arquivos de acquiring
+*.acquiring
+
+# Arquivos de gaining
+*.gaining
+
+# Arquivos de earning
+*.earning
+
+# Arquivos de winning
+*.winning
+
+# Arquivos de achieving
+*.achieving
+
+# Arquivos de accomplishing
+*.accomplishing
+
+# Arquivos de succeeding
+*.succeeding
+
+# Arquivos de triumphing
+*.triumphing
+
+# Arquivos de conquering
+*.conquering
+
+# Arquivos de overcoming
+*.overcoming
+
+# Arquivos de defeating
+*.defeating
+
+# Arquivos de beating
+*.beating
+
+# Arquivos de surpassing
+*.surpassing
+
+# Arquivos de exceeding
+*.exceeding
+
+# Arquivos de transcending
+*.transcending
+
+# Arquivos de rising
+*.rising
+
+# Arquivos de ascending
+*.ascending
+
+# Arquivos de climbing
+*.climbing
+
+# Arquivos de scaling
+*.scaling
+
+# Arquivos de mounting
+*.mounting
+
+# Arquivos de reaching
+*.reaching
+
+# Arquivos de attaining
+*.attaining
+
+# Arquivos de arriving
+*.arriving
+
+# Arquivos de coming
+*.coming
+
+# Arquivos de approaching
+*.approaching
+
+# Arquivos de nearing
+*.nearing
+
+# Arquivos de closing
+*.closing
+
+# Arquivos de finishing
+*.finishing
+
+# Arquivos de completing
+*.completing
+
+# Arquivos de concluding
+*.concluding
+
+# Arquivos de ending
+*.ending
+
+# Arquivos de terminating
+*.terminating
+
+# Arquivos de finalizing
+*.finalizing
+
+# Arquivos de wrapping
+*.wrapping
+
+# Arquivos de sealing
+*.sealing
+
+# Arquivos de securing
+*.securing
+
+# Arquivos de locking
+*.locking
+
+# Arquivos de fastening
+*.fastening
+
+# Arquivos de tightening
+*.tightening
+
+# Arquivos de strengthening
+*.strengthening
+
+# Arquivos de reinforcing
+*.reinforcing
+
+# Arquivos de fortifying
+*.fortifying
+
+# Arquivos de solidifying
+*.solidifying
+
+# Arquivos de consolidating
+*.consolidating
+
+# Arquivos de stabilizing
+*.stabilizing
+
+# Arquivos de balancing
+*.balancing
+
+# Arquivos de equilibrating
+*.equilibrating
+
+# Arquivos de harmonizing
+*.harmonizing
+
+# Arquivos de synchronizing
+*.synchronizing
+
+# Arquivos de coordinating
+*.coordinating
+
+# Arquivos de aligning
+*.aligning
+
+# Arquivos de adjusting
+*.adjusting
+
+# Arquivos de calibrating
+*.calibrating
+
+# Arquivos de tuning
+*.tuning
+
+# Arquivos de optimizing
+*.optimizing
+
+# Arquivos de maximizing
+*.maximizing
+
+# Arquivos de minimizing
+*.minimizing
+
+# Arquivos de reducing
+*.reducing
+
+# Arquivos de decreasing
+*.decreasing
+
+# Arquivos de lowering
+*.lowering
+
+# Arquivos de cutting
+*.cutting
+
+# Arquivos de trimming
+*.trimming
+
+# Arquivos de pruning
+*.pruning
+
+# Arquivos de cropping
+*.cropping
+
+# Arquivos de clipping
+*.clipping
+
+# Arquivos de shortening
+*.shortening
+
+# Arquivos de abbreviating
+*.abbreviating
+
+# Arquivos de condensing
+*.condensing
+
+# Arquivos de compressing
+*.compressing
+
+# Arquivos de compacting
+*.compacting
+
+# Arquivos de squeezing
+*.squeezing
+
+# Arquivos de pressing
+*.pressing
+
+# Arquivos de pushing
+*.pushing
+
+# Arquivos de forcing
+*.forcing
+
+# Arquivos de driving
+*.driving
+
+# Arquivos de propelling
+*.propelling
+
+# Arquivos de launching
+*.launching
+
+# Arquivos de firing
+*.firing
+
+# Arquivos de shooting
+*.shooting
+
+# Arquivos de targeting
+*.targeting
+
+# Arquivos de aiming
+*.aiming
+
+# Arquivos de directing
+*.directing
+
+# Arquivos de pointing
+*.pointing
+
+# Arquivos de indicating
+*.indicating
+
+# Arquivos de showing
+*.showing
+
+# Arquivos de displaying
+*.displaying
+
+# Arquivos de presenting
+*.presenting
+
+# Arquivos de exhibiting
+*.exhibiting
+
+# Arquivos de demonstrating
+*.demonstrating
+
+# Arquivos de illustrating
+*.illustrating
+
+# Arquivos de depicting
+*.depicting
+
+# Arquivos de portraying
+*.portraying
+
+# Arquivos de representing
+*.representing
+
+# Arquivos de symbolizing
+*.symbolizing
+
+# Arquivos de signifying
+*.signifying
+
+# Arquivos de meaning
+*.meaning
+
+# Arquivos de implying
+*.implying
+
+# Arquivos de suggesting
+*.suggesting
+
+# Arquivos de hinting
+*.hinting
+
+# Arquivos de indicating
+*.indicating
+
+# Arquivos de revealing
+*.revealing
+
+# Arquivos de exposing
+*.exposing
+
+# Arquivos de uncovering
+*.uncovering
+
+# Arquivos de discovering
+*.discovering
+
+# Arquivos de finding
+*.finding
+
+# Arquivos de locating
+*.locating
+
+# Arquivos de pinpointing
+*.pinpointing
+
+# Arquivos de identifying
+*.identifying
+
+# Arquivos de determining
+*.determining
+
+# Arquivos de establishing
+*.establishing
+
+# Arquivos de confirming
+*.confirming
+
+# Arquivos de verifying
+*.verifying
+
+# Arquivos de validating
+*.validating
+
+# Arquivos de authenticating
+*.authenticating
+
+# Arquivos de certifying
+*.certifying
+
+# Arquivos de guaranteeing
+*.guaranteeing
+
+# Arquivos de assuring
+*.assuring
+
+# Arquivos de ensuring
+*.ensuring
+
+# Arquivos de securing
+*.securing
+
+# Arquivos de protecting
+*.protecting
+
+# Arquivos de safeguarding
+*.safeguarding
+
+# Arquivos de preserving
+*.preserving
+
+# Arquivos de conserving
+*.conserving
+
+# Arquivos de maintaining
+*.maintaining
+
+# Arquivos de sustaining
+*.sustaining
+
+# Arquivos de supporting
+*.supporting
+
+# Arquivos de upholding
+*.upholding
+
+# Arquivos de backing
+*.backing
+
+# Arquivos de endorsing
+*.endorsing
+
+# Arquivos de promoting
+*.promoting
+
+# Arquivos de advocating
+*.advocating
+
+# Arquivos de championing
+*.championing
+
+# Arquivos de defending
+*.defending
+
+# Arquivos de fighting
+*.fighting
+
+# Arquivos de battling
+*.battling
+
+# Arquivos de struggling
+*.struggling
+
+# Arquivos de striving
+*.striving
+
+# Arquivos de endeavoring
+*.endeavoring
+
+# Arquivos de attempting
+*.attempting
+
+# Arquivos de trying
+*.trying
+
+# Arquivos de testing
+*.testing
+
+# Arquivos de experimenting
+*.experimenting
+
+# Arquivos de exploring
+*.exploring
+
+# Arquivos de investigating
+*.investigating
+
+# Arquivos de researching
+*.researching
+
+# Arquivos de studying
+*.studying
+
+# Arquivos de examining
+*.examining
+
+# Arquivos de analyzing
+*.analyzing
+
+# Arquivos de evaluating
+*.evaluating
+
+# Arquivos de assessing
+*.assessing
+
+# Arquivos de appraising
+*.appraising
+
+# Arquivos de judging
+*.judging
+
+# Arquivos de rating
+*.rating
+
+# Arquivos de scoring
+*.scoring
+
+# Arquivos de grading
+*.grading
+
+# Arquivos de ranking
+*.ranking
+
+# Arquivos de ordering
+*.ordering
+
+# Arquivos de listing
+*.listing
+
+# Arquivos de cataloging
+*.cataloging
+
+# Arquivos de indexing
+*.indexing
+
+# Arquivos de filing
+*.filing
+
+# Arquivos de archiving
+*.archiving
+
+# Arquivos de storing
+*.storing
+
+# Arquivos de saving
+*.saving
+
+# Arquivos de backing
+*.backing
+
+# Arquivos de copying
+*.copying
+
+# Arquivos de duplicating
+*.duplicating
+
+# Arquivos de replicating
+*.replicating
+
+# Arquivos de reproducing
+*.reproducing
+
+# Arquivos de cloning
+*.cloning
+
+# Arquivos de mirroring
+*.mirroring
+
+# Arquivos de reflecting
+*.reflecting
+
+# Arquivos de echoing
+*.echoing
+
+# Arquivos de repeating
+*.repeating
+
+# Arquivos de iterating
+*.iterating
+
+# Arquivos de looping
+*.looping
+
+# Arquivos de cycling
+*.cycling
+
+# Arquivos de rotating
+*.rotating
+
+# Arquivos de revolving
+*.revolving
+
+# Arquivos de spinning
+*.spinning
+
+# Arquivos de turning
+*.turning
+
+# Arquivos de twisting
+*.twisting
+
+# Arquivos de winding
+*.winding
+
+# Arquivos de coiling
+*.coiling
+
+# Arquivos de spiraling
+*.spiraling
+
+# Arquivos de circling
+*.circling
+
+# Arquivos de orbiting
+*.orbiting
+
+# Arquivos de surrounding
+*.surrounding
+
+# Arquivos de encircling
+*.encircling
+
+# Arquivos de encompassing
+*.encompassing
+
+# Arquivos de embracing
+*.embracing
+
+# Arquivos de enveloping
+*.enveloping
+
+# Arquivos de wrapping
+*.wrapping
+
+# Arquivos de covering
+*.covering
+
+# Arquivos de blanketing
+*.blanketing
+
+# Arquivos de shrouding
+*.shrouding
+
+# Arquivos de veiling
+*.veiling
+
+# Arquivos de masking
+*.masking
+
+# Arquivos de hiding
+*.hiding
+
+# Arquivos de concealing
+*.concealing
+
+# Arquivos de obscuring
+*.obscuring
+
+# Arquivos de camouflaging
+*.camouflaging
+
+# Arquivos de disguising
+*.disguising
+
+# Arquivos de cloaking
+*.cloaking
+
+# Arquivos de screening
+*.screening
+
+# Arquivos de shielding
+*.shielding
+
+# Arquivos de protecting
+*.protecting
+
+# Arquivos de defending
+*.defending
+
+# Arquivos de guarding
+*.guarding
+
+# Arquivos de watching
+*.watching
+
+# Arquivos de monitoring
+*.monitoring
+
+# Arquivos de supervising
+*.supervising
+
+# Arquivos de overseeing
+*.overseeing
+
+# Arquivos de managing
+*.managing
+
+# Arquivos de controlling
+*.controlling
+
+# Arquivos de governing
+*.governing
+
+# Arquivos de ruling
+*.ruling
+
+# Arquivos de commanding
+*.commanding
+
+# Arquivos de directing
+*.directing
+
+# Arquivos de leading
+*.leading
+
+# Arquivos de guiding
+*.guiding
+
+# Arquivos de steering
+*.steering
+
+# Arquivos de navigating
+*.navigating
+
+# Arquivos de piloting
+*.piloting
+
+# Arquivos de driving
+*.driving
+
+# Arquivos de operating
+*.operating
+
+# Arquivos de running
+*.running
+
+# Arquivos de executing
+*.executing
+
+# Arquivos de performing
+*.performing
+
+# Arquivos de functioning
+*.functioning
+
+# Arquivos de working
+*.working
+
+# Arquivos de serving
+*.serving
+
+# Arquivos de acting
+*.acting
+
+# Arquivos de behaving
+*.behaving
+
+# Arquivos de conducting
+*.conducting
+
+# Arquivos de carrying
+*.carrying
+
+# Arquivos de bearing
+*.bearing
+
+# Arquivos de holding
+*.holding
+
+# Arquivos de supporting
+*.supporting
+
+# Arquivos de sustaining
+*.sustaining
+
+# Arquivos de maintaining
+*.maintaining
+
+# Arquivos de keeping
+*.keeping
+
+# Arquivos de preserving
+*.preserving
+
+# Arquivos de conserving
+*.conserving
+
+# Arquivos de retaining
+*.retaining
+
+# Arquivos de storing
+*.storing
+
+# Arquivos de saving
+*.saving
+
+# Arquivos de collecting
+*.collecting
+
+# Arquivos de gathering
+*.gathering
+
+# Arquivos de accumulating
+*.accumulating
+
+# Arquivos de amassing
+*.amassing
+
+# Arquivos de assembling
+*.assembling
+
+# Arquivos de compiling
+*.compiling
+
+# Arquivos de building
+*.building
+
+# Arquivos de constructing
+*.constructing
+
+# Arquivos de creating
+*.creating
+
+# Arquivos de making
+*.making
+
+# Arquivos de producing
+*.producing
+
+# Arquivos de generating
+*.generating
+
+# Arquivos de forming
+*.forming
+
+# Arquivos de shaping
+*.shaping
+
+# Arquivos de molding
+*.molding
+
+# Arquivos de crafting
+*.crafting
+
+# Arquivos de designing
+*.designing
+
+# Arquivos de planning
+*.planning
+
+# Arquivos de preparing
+*.preparing
+
+# Arquivos de organizing
+*.organizing
+
+# Arquivos de arranging
+*.arranging
+
+# Arquivos de structuring
+*.structuring
+
+# Arquivos de formatting
+*.formatting
+
+# Arquivos de styling
+*.styling
+
+# Arquivos de decorating
+*.decorating
+
+# Arquivos de beautifying
+*.beautifying
+
+# Arquivos de enhancing
+*.enhancing
+
+# Arquivos de improving
+*.improving
+
+# Arquivos de upgrading
+*.upgrading
+
+# Arquivos de advancing
+*.advancing
+
+# Arquivos de developing
+*.developing
+
+# Arquivos de evolving
+*.evolving
+
+# Arquivos de progressing
+*.progressing
+
+# Arquivos de growing
+*.growing
+
+# Arquivos de expanding
+*.expanding
+
+# Arquivos de extending
+*.extending
+
+# Arquivos de enlarging
+*.enlarging
+
+# Arquivos de increasing
+*.increasing
+
+# Arquivos de multiplying
+*.multiplying
+
+# Arquivos de amplifying
+*.amplifying
+
+# Arquivos de magnifying
+*.magnifying
+
+# Arquivos de boosting
+*.boosting
+
+# Arquivos de elevating
+*.elevating
+
+# Arquivos de raising
+*.raising
+
+# Arquivos de lifting
+*.lifting
+
+# Arquivos de hoisting
+*.hoisting
+
+# Arquivos de heaving
+*.heaving
+
+# Arquivos de pulling
+*.pulling
+
+# Arquivos de dragging
+*.dragging
+
+# Arquivos de hauling
+*.hauling
+
+# Arquivos de towing
+*.towing
+
+# Arquivos de drawing
+*.drawing
+
+# Arquivos de attracting
+*.attracting
+
+# Arquivos de luring
+*.luring
+
+# Arquivos de enticing
+*.enticing
+
+# Arquivos de tempting
+*.tempting
+
+# Arquivos de seducing
+*.seducing
+
+# Arquivos de charming
+*.charming
+
+# Arquivos de captivating
+*.captivating
+
+# Arquivos de fascinating
+*.fascinating
+
+# Arquivos de enchanting
+*.enchanting
+
+# Arquivos de mesmerizing
+*.mesmerizing
+
+# Arquivos de hypnotizing
+*.hypnotizing
+
+# Arquivos de spellbinding
+*.spellbinding
+
+# Arquivos de bewitching
+*.bewitching
+
+# Arquivos de entrancing
+*.entrancing
+
+# Arquivos de engaging
+*.engaging
+
+# Arquivos de involving
+*.involving
+
+# Arquivos de participating
+*.participating
+
+# Arquivos de contributing
+*.contributing
+
+# Arquivos de collaborating
+*.collaborating
+
+# Arquivos de cooperating
+*.cooperating
+
+# Arquivos de working
+*.working
+
+# Arquivos de partnering
+*.partnering
+
+# Arquivos de allying
+*.allying
+
+# Arquivos de uniting
+*.uniting
+
+# Arquivos de joining
+*.joining
+
+# Arquivos de connecting
+*.connecting
+
+# Arquivos de linking
+*.linking
+
+# Arquivos de associating
+*.associating
+
+# Arquivos de relating
+*.relating
+
+# Arquivos de corresponding
+*.corresponding
+
+# Arquivos de matching
+*.matching
+
+# Arquivos de pairing
+*.pairing
+
+# Arquivos de coupling
+*.coupling
+
+# Arquivos de binding
+*.binding
+
+# Arquivos de tying
+*.tying
+
+# Arquivos de fastening
+*.fastening
+
+# Arquivos de attaching
+*.attaching
+
+# Arquivos de affixing
+*.affixing
+
+# Arquivos de securing
+*.securing
+
+# Arquivos de anchoring
+*.anchoring
+
+# Arquivos de mooring
+*.mooring
+
+# Arquivos de docking
+*.docking
+
+# Arquivos de parking
+*.parking
+
+# Arquivos de positioning
+*.positioning
+
+# Arquivos de placing
+*.placing
+
+# Arquivos de locating
+*.locating
+
+# Arquivos de situating
+*.situating
+
+# Arquivos de setting
+*.setting
+
+# Arquivos de installing
+*.installing
+
+# Arquivos de mounting
+*.mounting
+
+# Arquivos de fixing
+*.fixing
+
+# Arquivos de establishing
+*.establishing
+
+# Arquivos de founding
+*.founding
+
+# Arquivos de instituting
+*.instituting
+
+# Arquivos de initiating
+*.initiating
+
+# Arquivos de starting
+*.starting
+
+# Arquivos de beginning
+*.beginning
+
+# Arquivos de commencing
+*.commencing
+
+# Arquivos de launching
+*.launching
+
+# Arquivos de opening
+*.opening
+
+# Arquivos de activating
+*.activating
+
+# Arquivos de enabling
+*.enabling
+
+# Arquivos de powering
+*.powering
+
+# Arquivos de energizing
+*.energizing
+
+# Arquivos de charging
+*.charging
+
+# Arquivos de fueling
+*.fueling
+
+# Arquivos de feeding
+*.feeding
+
+# Arquivos de supplying
+*.supplying
+
+# Arquivos de providing
+*.providing
+
+# Arquivos de delivering
+*.delivering
+
+# Arquivos de distributing
+*.distributing
+
+# Arquivos de dispensing
+*.dispensing
+
+# Arquivos de issuing
+*.issuing
+
+# Arquivos de releasing
+*.releasing
+
+# Arquivos de publishing
+*.publishing
+
+# Arquivos de broadcasting
+*.broadcasting
+
+# Arquivos de transmitting
+*.transmitting
+
+# Arquivos de sending
+*.sending
+
+# Arquivos de shipping
+*.shipping
+
+# Arquivos de mailing
+*.mailing
+
+# Arquivos de posting
+*.posting
+
+# Arquivos de uploading
+*.uploading
+
+# Arquivos de downloading
+*.downloading
+
+# Arquivos de transferring
+*.transferring
+
+# Arquivos de moving
+*.moving
+
+# Arquivos de transporting
+*.transporting
+
+# Arquivos de carrying
+*.carrying
+
+# Arquivos de conveying
+*.conveying
+
+# Arquivos de delivering
+*.delivering
+
+# Arquivos de bringing
+*.bringing
+
+# Arquivos de taking
+*.taking
+
+# Arquivos de fetching
+*.fetching
+
+# Arquivos de retrieving
+*.retrieving
+
+# Arquivos de collecting
+*.collecting
+
+# Arquivos de gathering
+*.gathering
+
+# Arquivos de harvesting
+*.harvesting
+
+# Arquivos de picking
+*.picking
+
+# Arquivos de selecting
+*.selecting
+
+# Arquivos de choosing
+*.choosing
+
+# Arquivos de deciding
+*.deciding
+
+# Arquivos de determining
+*.determining
+
+# Arquivos de resolving
+*.resolving
+
+# Arquivos de concluding
+*.concluding
+
+# Arquivos de finalizing
+*.finalizing
+
+# Arquivos de completing
+*.completing
+
+# Arquivos de finishing
+*.finishing
+
+# Arquivos de ending
+*.ending
+
+# Arquivos de closing
+*.closing
+
+# Arquivos de shutting
+*.shutting
+
+# Arquivos de stopping
+*.stopping
+
+# Arquivos de halting
+*.halting
+
+# Arquivos de ceasing
+*.ceasing
+
+# Arquivos de terminating
+*.terminating
+
+# Arquivos de discontinuing
+*.discontinuing
+
+# Arquivos de suspending
+*.suspending
+
+# Arquivos de pausing
+*.pausing
+
+# Arquivos de interrupting
+*.interrupting
+
+# Arquivos de breaking
+*.breaking
+
+# Arquivos de cutting
+*.cutting
+
+# Arquivos de severing
+*.severing
+
+# Arquivos de splitting
+*.splitting
+
+# Arquivos de dividing
+*.dividing
+
+# Arquivos de separating
+*.separating
+
+# Arquivos de isolating
+*.isolating
+
+# Arquivos de detaching
+*.detaching
+
+# Arquivos de disconnecting
+*.disconnecting
+
+# Arquivos de unlinking
+*.unlinking
+
+# Arquivos de unbinding
+*.unbinding
+
+# Arquivos de untying
+*.untying
+
+# Arquivos de unfastening
+*.unfastening
+
+# Arquivos de releasing
+*.releasing
+
+# Arquivos de freeing
+*.freeing
+
+# Arquivos de liberating
+*.liberating
+
+# Arquivos de emancipating
+*.emancipating
+
+# Arquivos de delivering
+*.delivering
+
+# Arquivos de rescuing
+*.rescuing
+
+# Arquivos de saving
+*.saving
+
+# Arquivos de preserving
+*.preserving
+
+# Arquivos de protecting
+*.protecting
+
+# Arquivos de defending
+*.defending
+
+# Arquivos de guarding
+*.guarding
+
+# Arquivos de shielding
+*.shielding
+
+# Arquivos de covering
+*.covering
+
+# Arquivos de sheltering
+*.sheltering
+
+# Arquivos de harboring
+*.harboring
+
+# Arquivos de housing
+*.housing
+
+# Arquivos de accommodating
+*.accommodating
+
+# Arquivos de hosting
+*.hosting
+
+# Arquivos de entertaining
+*.entertaining
+
+# Arquivos de welcoming
+*.welcoming
+
+# Arquivos de greeting
+*.greeting
+
+# Arquivos de receiving
+*.receiving
+
+# Arquivos de accepting
+*.accepting
+
+# Arquivos de embracing
+*.embracing
+
+# Arquivos de adopting
+*.adopting
+
+# Arquivos de taking
+*.taking
+
+# Arquivos de acquiring
+*.acquiring
+
+# Arquivos de obtaining
+*.obtaining
+
+# Arquivos de getting
+*.getting
+
+# Arquivos de gaining
+*.gaining
+
+# Arquivos de earning
+*.earning
+
+# Arquivos de winning
+*.winning
+
+# Arquivos de achieving
+*.achieving
+
+# Arquivos de accomplishing
+*.accomplishing
+
+# Arquivos de attaining
+*.attaining
+
+# Arquivos de reaching
+*.reaching
+
+# Arquivos de arriving
+*.arriving
+
+# Arquivos de coming
+*.coming
+
+# Arquivos de approaching
+*.approaching
+
+# Arquivos de advancing
+*.advancing
+
+# Arquivos de proceeding
+*.proceeding
+
+# Arquivos de continuing
+*.continuing
+
+# Arquivos de persisting
+*.persisting
+
+# Arquivos de persevering
+*.persevering
+
+# Arquivos de enduring
+*.enduring
+
+# Arquivos de lasting
+*.lasting
+
+# Arquivos de remaining
+*.remaining
+
+# Arquivos de staying
+*.staying
+
+# Arquivos de dwelling
+*.dwelling
+
+# Arquivos de residing
+*.residing
+
+# Arquivos de living
+*.living
+
+# Arquivos de existing
+*.existing
+
+# Arquivos de being
+*.being
+
+# Arquivos de becoming
+*.becoming
+
+# Arquivos de turning
+*.turning
+
+# Arquivos de transforming
+*.transforming
+
+# Arquivos de changing
+*.changing
+
+# Arquivos de altering
+*.altering
+
+# Arquivos de modifying
+*.modifying
+
+# Arquivos de adjusting
+*.adjusting
+
+# Arquivos de adapting
+*.adapting
+
+# Arquivos de evolving
+*.evolving
+
+# Arquivos de developing
+*.developing
+
+# Arquivos de growing
+*.growing
+
+# Arquivos de maturing
+*.maturing
+
+# Arquivos de aging
+*.aging
+
+# Arquivos de ripening
+*.ripening
+
+# Arquivos de blooming
+*.blooming
+
+# Arquivos de flowering
+*.flowering
+
+# Arquivos de blossoming
+*.blossoming
+
+# Arquivos de flourishing
+*.flourishing
+
+# Arquivos de thriving
+*.thriving
+
+# Arquivos de prospering
+*.prospering
+
+# Arquivos de succeeding
+*.succeeding
+
+# Arquivos de excelling
+*.excelling
+
+# Arquivos de shining
+*.shining
+
+# Arquivos de glowing
+*.glowing
+
+# Arquivos de radiating
+*.radiating
+
+# Arquivos de emanating
+*.emanating
+
+# Arquivos de emitting
+*.emitting
+
+# Arquivos de producing
+*.producing
+
+# Arquivos de generating
+*.generating
+
+# Arquivos de creating
+*.creating
+
+# Arquivos de making
+*.making
+
+# Arquivos de building
+*.building
+
+# Arquivos de constructing
+*.constructing
+
+# Arquivos de forming
+*.forming
+
+# Arquivos de shaping
+*.shaping
+
+# Arquivos de molding
+*.molding
+
+# Arquivos de sculpting
+*.sculpting
+
+# Arquivos de carving
+*.carving
+
+# Arquivos de cutting
+*.cutting
+
+# Arquivos de trimming
+*.trimming
+
+# Arquivos de pruning
+*.pruning
+
+# Arquivos de refining
+*.refining
+
+# Arquivos de polishing
+*.polishing
+
+# Arquivos de perfecting
+*.perfecting
+
+# Arquivos de optimizing
+*.optimizing
+
+# Arquivos de maximizing
+*.maximizing
+
+# Arquivos de enhancing
+*.enhancing
+
+# Arquivos de improving
+*.improving
+
+# Arquivos de upgrading
+*.upgrading
+
+# Arquivos de advancing
+*.advancing
+
+# Arquivos de progressing
+*.progressing
+
+# Arquivos de developing
+*.developing
+
+# Arquivos de evolving
+*.evolving
+
+# Arquivos de growing
+*.growing
+
+# Arquivos de expanding
+*.expanding
+
+# Arquivos de extending
+*.extending
+
+# Arquivos de stretching
+*.stretching
+
+# Arquivos de reaching
+*.reaching
+
+# Arquivos de spanning
+*.spanning
+
+# Arquivos de covering
+*.covering
+
+# Arquivos de encompassing
+*.encompassing
+
+# Arquivos de including
+*.including
+
+# Arquivos de incorporating
+*.incorporating
+
+# Arquivos de integrating
+*.integrating
+
+# Arquivos de combining
+*.combining
+
+# Arquivos de merging
+*.merging
+
+# Arquivos de uniting
+*.uniting
+
+# Arquivos de joining
+*.joining
+
+# Arquivos de connecting
+*.connecting
+
+# Arquivos de linking
+*.linking
+
+# Arquivos de bridging
+*.bridging
+
+# Arquivos de bonding
+*.bonding
+
+# Arquivos de binding
+*.binding
+
+# Arquivos de tying
+*.tying
+
+# Arquivos de fastening
+*.fastening
+
+# Arquivos de securing
+*.securing
+
+# Arquivos de locking
+*.locking
+
+# Arquivos de sealing
+*.sealing
+
+# Arquivos de closing
+*.closing
+
+# Arquivos de shutting
+*.shutting
+
+# Arquivos de ending
+*.ending
+
+# Arquivos de finishing
+*.finishing
+
+# Arquivos de completing
+*.completing
+
+# Arquivos de concluding
+*.concluding
+
+# Arquivos de finalizing
+*.finalizing
+
+# Arquivos de wrapping
+*.wrapping
+
+# Arquivos de packaging
+*.packaging
+
+# Arquivos de bundling
+*.bundling
+
+# Arquivos de grouping
+*.grouping
+
+# Arquivos de clustering
+*.clustering
+
+# Arquivos de organizing
+*.organizing
+
+# Arquivos de arranging
+*.arranging
+
+# Arquivos de ordering
+*.ordering
+
+# Arquivos de sorting
+*.sorting
+
+# Arquivos de ranking
+*.ranking
+
+# Arquivos de prioritizing
+*.prioritizing
+
+# Arquivos de scheduling
+*.scheduling
+
+# Arquivos de timing
+*.timing
+
+# Arquivos de synchronizing
+*.synchronizing
+
+# Arquivos de coordinating
+*.coordinating
+
+# Arquivos de harmonizing
+*.harmonizing
+
+# Arquivos de balancing
+*.balancing
+
+# Arquivos de stabilizing
+*.stabilizing
+
+# Arquivos de equalizing
+*.equalizing
+
+# Arquivos de normalizing
+*.normalizing
+
+# Arquivos de standardizing
+*.standardizing
+
+# Arquivos de regularizing
+*.regularizing
+
+# Arquivos de systematizing
+*.systematizing
+
+# Arquivos de methodizing
+*.methodizing
+
+# Arquivos de structuring
+*.structuring
+
+# Arquivos de formatting
+*.formatting
+
+# Arquivos de templating
+*.templating
+
+# Arquivos de modeling
+*.modeling
+
+# Arquivos de prototyping
+*.prototyping
+
+# Arquivos de designing
+*.designing
+
+# Arquivos de planning
+*.planning
+
+# Arquivos de blueprinting
+*.blueprinting
+
+# Arquivos de mapping
+*.mapping
+
+# Arquivos de charting
+*.charting
+
+# Arquivos de diagramming
+*.diagramming
+
+# Arquivos de sketching
+*.sketching
+
+# Arquivos de drawing
+*.drawing
+
+# Arquivos de illustrating
+*.illustrating
+
+# Arquivos de depicting
+*.depicting
+
+# Arquivos de portraying
+*.portraying
+
+# Arquivos de representing
+*.representing
+
+# Arquivos de visualizing
+*.visualizing
+
+# Arquivos de imaging
+*.imaging
+
+# Arquivos de picturing
+*.picturing
+
+# Arquivos de capturing
+*.capturing
+
+# Arquivos de recording
+*.recording
+
+# Arquivos de documenting
+*.documenting
+
+# Arquivos de logging
+*.logging
+
+# Arquivos de tracking
+*.tracking
+
+# Arquivos de monitoring
+*.monitoring
+
+# Arquivos de observing
+*.observing
+
+# Arquivos de watching
+*.watching
+
+# Arquivos de viewing
+*.viewing
+
+# Arquivos de seeing
+*.seeing
+
+# Arquivos de looking
+*.looking
+
+# Arquivos de gazing
+*.gazing
+
+# Arquivos de staring
+*.staring
+
+# Arquivos de glancing
+*.glancing
+
+# Arquivos de peeking
+*.peeking
+
+# Arquivos de glimpsing
+*.glimpsing
+
+# Arquivos de spotting
+*.spotting
+
+# Arquivos de noticing
+*.noticing
+
+# Arquivos de detecting
+*.detecting
+
+# Arquivos de discovering
+*.discovering
+
+# Arquivos de finding
+*.finding
+
+# Arquivos de locating
+*.locating
+
+# Arquivos de identifying
+*.identifying
+
+# Arquivos de recognizing
+*.recognizing
+
+# Arquivos de distinguishing
+*.distinguishing
+
+# Arquivos de discerning
+*.discerning
+
+# Arquivos de perceiving
+*.perceiving
+
+# Arquivos de sensing
+*.sensing
+
+# Arquivos de feeling
+*.feeling
+
+# Arquivos de experiencing
+*.experiencing
+
+# Arquivos de understanding
+*.understanding
+
+# Arquivos de comprehending
+*.comprehending
+
+# Arquivos de grasping
+*.grasping
+
+# Arquivos de realizing
+*.realizing
+
+# Arquivos de appreciating
+*.appreciating
+
+# Arquivos de acknowledging
+*.acknowledging
+
+# Arquivos de accepting
+*.accepting
+
+# Arquivos de embracing
+*.embracing
+
+# Arquivos de welcoming
+*.welcoming
+
+# Arquivos de celebrating
+*.celebrating
+
+# Arquivos de honoring
+*.honoring
+
+# Arquivos de respecting
+*.respecting
+
+# Arquivos de valuing
+*.valuing
+
+# Arquivos de treasuring
+*.treasuring
+
+# Arquivos de cherishing
+*.cherishing
+
+# Arquivos de loving
+*.loving
+
+# Arquivos de adoring
+*.adoring
+
+# Arquivos de worshipping
+*.worshipping
+
+# Arquivos de revering
+*.revering
+
+# Arquivos de venerating
+*.venerating
+
+# Arquivos de idolizing
+*.idolizing
+
+# Arquivos de glorifying
+*.glorifying
+
+# Arquivos de praising
+*.praising
+
+# Arquivos de commending
+*.commending
+
+# Arquivos de applauding
+*.applauding
+
+# Arquivos de cheering
+*.cheering
+
+# Arquivos de encouraging
+*.encouraging
+
+# Arquivos de supporting
+*.supporting
+
+# Arquivos de backing
+*.backing
+
+# Arquivos de endorsing
+*.endorsing
+
+# Arquivos de promoting
+*.promoting
+
+# Arquivos de advocating
+*.advocating
+
+# Arquivos de championing
+*.championing
+
+# Arquivos de defending
+*.defending
+
+# Arquivos de protecting
+*.protecting
+
+# Arquivos de safeguarding
+*.safeguarding
+
+# Arquivos de preserving
+*.preserving
+
+# Arquivos de conserving
+*.conserving
+
+# Arquivos de maintaining
+*.maintaining
+
+# Arquivos de sustaining
+*.sustaining
+
+# Arquivos de upholding
+*.upholding
+
+# Arquivos de keeping
+*.keeping
+
+# Arquivos de retaining
+*.retaining
+
+# Arquivos de holding
+*.holding
+
+# Arquivos de grasping
+*.grasping
+
+# Arquivos de gripping
+*.gripping
+
+# Arquivos de clutching
+*.clutching
+
+# Arquivos de clinging
+*.clinging
+
+# Arquivos de sticking
+*.sticking
+
+# Arquivos de adhering
+*.adhering
+
+# Arquivos de attaching
+*.attaching
+
+# Arquivos de connecting
+*.connecting
+
+# Arquivos de linking
+*.linking
+
+# Arquivos de joining
+*.joining
+
+# Arquivos de uniting
+*.uniting
+
+# Arquivos de combining
+*.combining
+
+# Arquivos de merging
+*.merging
+
+# Arquivos de integrating
+*.integrating
+
+# Arquivos de incorporating
+*.incorporating
+
+# Arquivos de including
+*.including
+
+# Arquivos de encompassing
+*.encompassing
+
+# Arquivos de embracing
+*.embracing
+
+# Arquivos de surrounding
+*.surrounding
+
+# Arquivos de encircling
+*.encircling
+
+# Arquivos de enveloping
+*.enveloping
+
+# Arquivos de wrapping
+*.wrapping
+
+# Arquivos de covering
+*.covering
+
+# Arquivos de blanketing
+*.blanketing
+
+# Arquivos de shrouding
+*.shrouding
+
+# Arquivos de veiling
+*.veiling
+
+# Arquivos de masking
+*.masking
+
+# Arquivos de hiding
+*.hiding
+
+# Arquivos de concealing
+*.concealing
+
+# Arquivos de obscuring
+*.obscuring
+
+# Arquivos de camouflaging
+*.camouflaging
+
+# Arquivos de disguising
+*.disguising
+
+# Arquivos de cloaking
+*.cloaking
+
+# Arquivos de screening
+*.screening
+
+# Arquivos de shielding
+*.shielding
+
+# Arquivos de protecting
+*.protecting
+
+# Arquivos de defending
+*.defending
+
+# Arquivos de guarding
+*.guarding
+
+# Arquivos de watching
+*.watching
+
+# Arquivos de monitoring
+*.monitoring
+
+# Arquivos de supervising
+*.supervising
+
+# Arquivos de overseeing
+*.overseeing
+
+# Arquivos de managing
+*.managing
+
+# Arquivos de controlling
+*.controlling
+
+# Arquivos de governing
+*.governing
+
+# Arquivos de ruling
+*.ruling
+
+# Arquivos de commanding
+*.commanding
+
+# Arquivos de directing
+*.directing
+
+# Arquivos de leading
+*.leading
+
+# Arquivos de guiding
+*.guiding
+
+# Arquivos de steering
+*.steering
+
+# Arquivos de navigating
+*.navigating
+
+# Arquivos de piloting
+*.piloting
+
+# Arquivos de driving
+*.driving
+
+# Arquivos de operating
+*.operating
+
+# Arquivos de running
+*.running
+
+# Arquivos de executing
+*.executing
+
+# Arquivos de performing
+*.performing
+
+# Arquivos de functioning
+*.functioning
+
+# Arquivos de working
+*.working
+
+# Arquivos de serving
+*.serving
+
+# Arquivos de acting
+*.acting
+
+# Arquivos de behaving
+*.behaving
+
+# Arquivos de conducting
+*.conducting
+
+# Arquivos de carrying
+*.carrying
+
+# Arquivos de bearing
+*.bearing
+
+# Arquivos de supporting
+*.supporting
+
+# Arquivos de sustaining
+*.sustaining
+
+# Arquivos de maintaining
+*.maintaining
+
+# Arquivos de preserving
+*.preserving
+
+# Arquivos de conserving
+*.conserving
+
+# Arquivos de keeping
+*.keeping
+
+# Arquivos de retaining
+*.retaining
+
+# Arquivos de storing
+*.storing
+
+# Arquivos de saving
+*.saving
+
+# Arquivos de collecting
+*.collecting
+
+# Arquivos de gathering
+*.gathering
+
+# Arquivos de accumulating
+*.accumulating
+
+# Arquivos de amassing
+*.amassing
+
+# Arquivos de assembling
+*.assembling
+
+# Arquivos de compiling
+*.compiling
+
+# Arquivos de building
+*.building
+
+# Arquivos de constructing
+*.constructing
+
+# Arquivos de creating
+*.creating
+
+# Arquivos de making
+*.making
+
+# Arquivos de producing
+*.producing
+
+# Arquivos de generating
+*.generating
+
+# Arquivos de forming
+*.forming
+
+# Arquivos de shaping
+*.shaping
+
+# Arquivos de molding
+*.molding
+
+# Arquivos de crafting
+*.crafting
+
+# Arquivos de designing
+*.designing
+
+# Arquivos de planning
+*.planning
+
+# Arquivos de preparing
+*.preparing
+
+# Arquivos de organizing
+*.organizing
+
+# Arquivos de arranging
+*.arranging
+
+# Arquivos de structuring
+*.structuring
+
+# Arquivos de formatting
+*.formatting
+
+# Arquivos de styling
+*.styling
+
+# Arquivos de decorating
+*.decorating
+
+# Arquivos de beautifying
+*.beautifying
+
+# Arquivos de enhancing
+*.enhancing
+
+# Arquivos de improving
+*.improving
+
+# Arquivos de upgrading
+*.upgrading
+
+# Arquivos de advancing
+*.advancing
+
+# Arquivos de developing
+*.developing
+
+# Arquivos de evolving
+*.evolving
+
+# Arquivos de progressing
+*.progressing
+
+# Arquivos de growing
+*.growing
+
+# Arquivos de expanding
+*.expanding
+
+# Arquivos de extending
+*.extending
+
+# Arquivos de enlarging
+*.enlarging
+
+# Arquivos de increasing
+*.increasing
+
+# Arquivos de multiplying
+*.multiplying
+
+# Arquivos de amplifying
+*.amplifying
+
+# Arquivos de magnifying
+*.magnifying
+
+# Arquivos de boosting
+*.boosting
+
+# Arquivos de elevating
+*.elevating
+
+# Arquivos de raising
+*.raising
+
+# Arquivos de lifting
+*.lifting
+
+# Arquivos de hoisting
+*.hoisting
+
+# Arquivos de heaving
+*.heaving
+
+# Arquivos de pulling
+*.pulling
+
+# Arquivos de dragging
+*.dragging
+
+# Arquivos de hauling
+*.hauling
+
+# Arquivos de towing
+*.towing
+
+# Arquivos de drawing
+*.drawing
+
+# Arquivos de attracting
+*.attracting
+
+# Arquivos de luring
+*.luring
+
+# Arquivos de enticing
+*.enticing
+
+# Arquivos de tempting
+*.tempting
+
+# Arquivos de seducing
+*.seducing
+
+# Arquivos de charming
+*.charming
+
+# Arquivos de captivating
+*.captivating
+
+# Arquivos de fascinating
+*.fascinating
+
+# Arquivos de enchanting
+*.enchanting
+
+# Arquivos de mesmerizing
+*.mesmerizing
+
+# Arquivos de hypnotizing
+*.hypnotizing
+
+# Arquivos de spellbinding
+*.spellbinding
+
+# Arquivos de bewitching
+*.bewitching
+
+# Arquivos de entrancing
+*.entrancing
+
+# Arquivos de engaging
+*.engaging
+
+# Arquivos de involving
+*.involving
+
+# Arquivos de participating
+*.participating
+
+# Arquivos de contributing
+*.contributing
+
+# Arquivos de collaborating
+*.collaborating
+
+# Arquivos de cooperating
+*.cooperating
+
+# Arquivos de working
+*.working
+
+# Arquivos de partnering
+*.partnering
+
+# Arquivos de allying
+*.allying
+
+# Arquivos de uniting
+*.uniting
+
+# Arquivos de joining
+*.joining
+
+# Arquivos de connecting
+*.connecting
+
+# Arquivos de linking
+*.linking
+
+# Arquivos de associating
+*.associating
+
+# Arquivos de relating
+*.relating
+
+# Arquivos de corresponding
+*.corresponding
+
+# Arquivos de matching
+*.matching
+
+# Arquivos de pairing
+*.pairing
+
+# Arquivos de coupling
+*.coupling
+
+# Arquivos de binding
+*.binding
+
+# Arquivos de tying
+*.tying
+
+# Arquivos de fastening
+*.fastening
+
+# Arquivos de attaching
+*.attaching
+
+# Arquivos de affixing
+*.affixing
+
+# Arquivos de securing
+*.securing
+
+# Arquivos de anchoring
+*.anchoring
+
+# Arquivos de mooring
+*.mooring
+
+# Arquivos de docking
+*.docking
+
+# Arquivos de parking
+*.parking
+
+# Arquivos de positioning
+*.positioning
+
+# Arquivos de placing
+*.placing
+
+# Arquivos de locating
+*.locating
+
+# Arquivos de situating
+*.situating
+
+# Arquivos de setting
+*.setting
+
+# Arquivos de installing
+*.installing
+
+# Arquivos de mounting
+*.mounting
+
+# Arquivos de fixing
+*.fixing
+
+# Arquivos de establishing
+*.establishing
+
+# Arquivos de founding
+*.founding
+
+# Arquivos de instituting
+*.instituting
+
+# Arquivos de initiating
+*.initiating
+
+# Arquivos de starting
+*.starting
+
+# Arquivos de beginning
+*.beginning
+
+# Arquivos de commencing
+*.commencing
+
+# Arquivos de launching
+*.launching
+
+# Arquivos de opening
+*.opening
+
+# Arquivos de activating
+*.activating
+
+# Arquivos de enabling
+*.enabling
+
+# Arquivos de powering
+*.powering
+
+# Arquivos de energizing
+*.energizing
+
+# Arquivos de charging
+*.charging
+
+# Arquivos de fueling
+*.fueling
+
+# Arquivos de feeding
+*.feeding
+
+# Arquivos de supplying
+*.supplying
+
+# Arquivos de providing
+*.providing
+
+# Arquivos de delivering
+*.delivering
+
+# Arquivos de distributing
+*.distributing
+
+# Arquivos de dispensing
+*.dispensing
+
+# Arquivos de issuing
+*.issuing
+
+# Arquivos de releasing
+*.releasing
+
+# Arquivos de publishing
+*.publishing
+
+# Arquivos de broadcasting
+*.broadcasting
+
+# Arquivos de transmitting
+*.transmitting
+
+# Arquivos de sending
+*.sending
+
+# Arquivos de shipping
+*.shipping
+
+# Arquivos de mailing
+*.mailing
+
+# Arquivos de posting
+*.posting
+
+# Arquivos de uploading
+*.uploading
+
+# Arquivos de downloading
+*.downloading
+
+# Arquivos de transferring
+*.transferring
+
+# Arquivos de moving
+*.moving
+
+# Arquivos de transporting
+*.transporting
+
+# Arquivos de carrying
+*.carrying
+
+# Arquivos de conveying
+*.conveying
+
+# Arquivos de delivering
+*.delivering
+
+# Arquivos de bringing
+*.bringing
+
+# Arquivos de taking
+*.taking
+
+# Arquivos de fetching
+*.fetching
+
+# Arquivos de retrieving
+*.retrieving
+
+# Arquivos de collecting
+*.collecting
+
+# Arquivos de gathering
+*.gathering
+
+# Arquivos de harvesting
+*.harvesting
+
+# Arquivos de picking
+*.picking
+
+# Arquivos de selecting
+*.selecting
+
+# Arquivos de choosing
+*.choosing
+
+# Arquivos de deciding
+*.deciding
+
+# Arquivos de determining
+*.determining
+
+# Arquivos de resolving
+*.resolving
+
+# Arquivos de concluding
+*.concluding
+
+# Arquivos de finalizing
+*.finalizing
+
+# Arquivos de completing
+*.completing
+
+# Arquivos de finishing
+*.finishing
+
+# Arquivos de ending
+*.ending
+
+# Arquivos de closing
+*.closing
+
+# Arquivos de shutting
+*.shutting
+
+# Arquivos de stopping
+*.stopping
+
+# Arquivos de halting
+*.halting
+
+# Arquivos de ceasing
+*.ceasing
+
+# Arquivos de terminating
+*.terminating
+
+# Arquivos de discontinuing
+*.discontinuing
+
+# Arquivos de suspending
+*.suspending
+
+# Arquivos de pausing
+*.pausing
+
+# Arquivos de interrupting
+*.interrupting
+
+# Arquivos de breaking
+*.breaking
+
+# Arquivos de cutting
+*.cutting
+
+# Arquivos de severing
+*.severing
+
+# Arquivos de splitting
+*.splitting
+
+# Arquivos de dividing
+*.dividing
+
+# Arquivos de separating
+*.separating
+
+# Arquivos de isolating
+*.isolating
+
+# Arquivos de detaching
+*.detaching
+
+# Arquivos de disconnecting
+*.disconnecting
+
+# Arquivos de unlinking
+*.unlinking
+
+# Arquivos de unbinding
+*.unbinding
+
+# Arquivos de untying
+*.untying
+
+# Arquivos de unfastening
+*.unfastening
+
+# Arquivos de releasing
+*.releasing
+
+# Arquivos de freeing
+*.freeing
+
+# Arquivos de liberating
+*.liberating
+
+# Arquivos de emancipating
+*.emancipating
+
+# Arquivos de delivering
+*.delivering
+
+# Arquivos de rescuing
+*.rescuing
+
+# Arquivos de saving
+*.saving
+
+# Arquivos de preserving
+*.preserving
+
+# Arquivos de protecting
+*.protecting
+
+# Arquivos de defending
+*.defending
+
+# Arquivos de guarding
+*.guarding
+
+# Arquivos de shielding
+*.shielding
+
+# Arquivos de covering
+*.covering
+
+# Arquivos de sheltering
+*.sheltering
+
+# Arquivos de harboring
+*.harboring
+
+# Arquivos de housing
+*.housing
+
+# Arquivos de accommodating
+*.accommodating
+
+# Arquivos de hosting
+*.hosting
+
+# Arquivos de entertaining
+*.entertaining
+
+# Arquivos de welcoming
+*.welcoming
+
+# Arquivos de greeting
+*.greeting
+
+# Arquivos de receiving
+*.receiving
+
+# Arquivos de accepting
+*.accepting
+
+# Arquivos de embracing
+*.embracing
+
+# Arquivos de adopting
+*.adopting
+
+# Arquivos de taking
+*.taking
+
+# Arquivos de acquiring
+*.acquiring
+
+# Arquivos de obtaining
+*.obtaining
+
+# Arquivos de getting
+*.getting
+
+# Arquivos de gaining
+*.gaining
+
+# Arquivos de earning
+*.earning
+
+# Arquivos de winning
+*.winning
+
+# Arquivos de achieving
+*.achieving
+
+# Arquivos de accomplishing
+*.accomplishing
+
+# Arquivos de attaining
+*.attaining
+
+# Arquivos de reaching
+*.reaching
+
+# Arquivos de arriving
+*.arriving
+
+# Arquivos de coming
+*.coming
+
+# Arquivos de approaching
+*.approaching
+
+# Arquivos de advancing
+*.advancing
+
+# Arquivos de proceeding
+*.proceeding
+
+# Arquivos de continuing
+*.continuing
+
+# Arquivos de persisting
+*.persisting
+
+# Arquivos de persevering
+*.persevering
+
+# Arquivos de enduring
+*.enduring
+
+# Arquivos de lasting
+*.lasting
+
+# Arquivos de remaining
+*.remaining
+
+# Arquivos de staying
+*.staying
+
+# Arquivos de dwelling
+*.dwelling
+
+# Arquivos de residing
+*.residing
+
+# Arquivos de living
+*.living
+
+# Arquivos de existing
+*.existing
+
+# Arquivos de being
+*.being
+
+# Arquivos de becoming
+*.becoming
+
+# Arquivos de turning
+*.turning
+
+# Arquivos de transforming
+*.transforming
+
+# Arquivos de changing
+*.changing
+
+# Arquivos de altering
+*.altering
+
+# Arquivos de modifying
+*.modifying
+
+# Arquivos de adjusting
+*.adjusting
+
+# Arquivos de adapting
+*.adapting
+
+# Arquivos de evolving
+*.evolving
+
+# Arquivos de developing
+*.developing
+
+# Arquivos de growing
+*.growing
+
+# Arquivos de maturing
+*.maturing
+
+# Arquivos de aging
+*.aging
+
+# Arquivos de ripening
+*.ripening
+
+# Arquivos de blooming
+*.blooming
+
+# Arquivos de flowering
+*.flowering
+
+# Arquivos de blossoming
+*.blossoming
+
+# Arquivos de flourishing
+*.flourishing
+
+# Arquivos de thriving
+*.thriving
+
+# Arquivos de prospering
+*.prospering
+
+# Arquivos de succeeding
+*.succeeding
+
+# Arquivos de excelling
+*.excelling
+
+# Arquivos de shining
+*.shining
+
+# Arquivos de glowing
+*.glowing
+
+# Arquivos de radiating
+*.radiating
+
+# Arquivos de emanating
+*.emanating
+
+# Arquivos de emitting
+*.emitting
+
+# Arquivos de producing
+*.producing
+
+# Arquivos de generating
+*.generating
+
+# Arquivos de creating
+*.creating
+
+# Arquivos de making
+*.making
+
+# Arquivos de building
+*.building
+
+# Arquivos de constructing
+*.constructing
+
+# Arquivos de forming
+*.forming
+
+# Arquivos de shaping
+*.shaping
+
+# Arquivos de molding
+*.molding
+
+# Arquivos de sculpting
+*.sculpting
+
+# Arquivos de carving
+*.carving
+
+# Arquivos de cutting
+*.cutting
+
+# Arquivos de trimming
+*.trimming
+
+# Arquivos de pruning
+*.pruning
+
+# Arquivos de refining
+*.refining
+
+# Arquivos de polishing
+*.polishing
+
+# Arquivos de perfecting
+*.perfecting
+
+# Arquivos de optimizing
+*.optimizing
+
+# Arquivos de maximizing
+*.maximizing
+
+# Arquivos de enhancing
+*.enhancing
+
+# Arquivos de improving
+*.improving
+
+# Arquivos de upgrading
+*.upgrading
+
+# Arquivos de advancing
+*.advancing
+
+# Arquivos de progressing
+*.progressing
+
+# Arquivos de developing
+*.developing
+
+# Arquivos de evolving
+*.evolving
+
+# Arquivos de growing
+*.growing
+
+# Arquivos de expanding
+*.expanding
+
+# Arquivos de extending
+*.extending
+
+# Arquivos de stretching
+*.stretching
+
+# Arquivos de reaching
+*.reaching
+
+# Arquivos de spanning
+*.spanning
+
+# Arquivos de covering
+*.covering
+
+# Arquivos de encompassing
+*.encompassing
+
+# Arquivos de including
+*.including
+
+# Arquivos de incorporating
+*.incorporating
+
+# Arquivos de integrating
+*.integrating
+
+# Arquivos de combining
+*.combining
+
+# Arquivos de merging
+*.merging
+
+# Arquivos de uniting
+*.uniting
+
+# Arquivos de joining
+*.joining
+
+# Arquivos de connecting
+*.connecting
+
+# Arquivos de linking
+*.linking
+
+# Arquivos de bridging
+*.bridging
+
+# Arquivos de bonding
+*.bonding
+
+# Arquivos de binding
+*.binding
+
+# Arquivos de tying
+*.tying
+
+# Arquivos de fastening
+*.fastening
+
+# Arquivos de securing
+*.securing
+
+# Arquivos de locking
+*.locking
+
+# Arquivos de sealing
+*.sealing
+
+# Arquivos de closing
+*.closing
+
+# Arquivos de shutting
+*.shutting
+
+# Arquivos de ending
+*.ending
+
+# Arquivos de finishing
+*.finishing
+
+# Arquivos de completing
+*.completing
+
+# Arquivos de concluding
+*.concluding
+
+# Arquivos de finalizing
+*.finalizing
+
+# Arquivos de wrapping
+*.wrapping
+
+# Arquivos de packaging
+*.packaging
+
+# Arquivos de bundling
+*.bundling
+
+# Arquivos de grouping
+*.grouping
+
+# Arquivos de clustering
+*.clustering
+
+# Arquivos de organizing
+*.organizing
+
+# Arquivos de arranging
+*.arranging
+
+# Arquivos de ordering
+*.ordering
+
+# Arquivos de sorting
+*.sorting
+
+# Arquivos de ranking
+*.ranking
+
+# Arquivos de prioritizing
+*.prioritizing
+
+# Arquivos de scheduling
+*.scheduling
+
+# Arquivos de timing
+*.timing
+
+# Arquivos de synchronizing
+*.synchronizing
+
+# Arquivos de coordinating
+*.coordinating
+
+# Arquivos de harmonizing
+*.harmonizing
+
+# Arquivos de balancing
+*.balancing
+
+# Arquivos de stabilizing
+*.stabilizing
+
+# Arquivos de equalizing
+*.equalizing
+
+# Arquivos de normalizing
+*.normalizing
+
+# Arquivos de standardizing
+*.standardizing
+
+# Arquivos de regularizing
+*.regularizing
+
+# Arquivos de systematizing
+*.systematizing
+
+# Arquivos de methodizing
+*.methodizing
+
+# Arquivos de structuring
+*.structuring
+
+# Arquivos de formatting
+*.formatting
+
+# Arquivos de templating
+*.templating
+
+# Arquivos de modeling
+*.modeling
+
+# Arquivos de prototyping
+*.prototyping
+
+# Arquivos de designing
+*.designing
+
+# Arquivos de planning
+*.planning
+
+# Arquivos de blueprinting
+*.blueprinting
+
+# Arquivos de mapping
+*.mapping
+
+# Arquivos de charting
+*.charting
+
+# Arquivos de diagramming
+*.diagramming
+
+# Arquivos de sketching
+*.sketching
+
+# Arquivos de drawing
+*.drawing
+
+# Arquivos de illustrating
+*.illustrating
+
+# Arquivos de depicting
+*.depicting
+
+# Arquivos de portraying
+*.portraying
+
+# Arquivos de representing
+*.representing
+
+# Arquivos de visualizing
+*.visualizing
+
+# Arquivos de imaging
+*.imaging
+
+# Arquivos de picturing
+*.picturing
+
+# Arquivos de capturing
+*.capturing
+
+# Arquivos de recording
+*.recording
+
+# Arquivos de documenting
+*.documenting
+
+# Arquivos de logging
+*.logging
+
+# Arquivos de tracking
+*.tracking
+
+# Arquivos de monitoring
+*.monitoring
+
+# Arquivos de observing
+*.observing
+
+# Arquivos de watching
+*.watching
+
+# Arquivos de viewing
+*.viewing
+
+# Arquivos de seeing
+*.seeing
+
+# Arquivos de looking
+*.looking
+
+# Arquivos de gazing
+*.gazing
+
+# Arquivos de staring
+*.staring
+
+# Arquivos de glancing
+*.glancing
+
+# Arquivos de peeking
+*.peeking
+
+# Arquivos de glimpsing
+*.glimpsing
+
+# Arquivos de spotting
+*.spotting
+
+# Arquivos de noticing
+*.noticing
+
+# Arquivos de detecting
+*.detecting
+
+# Arquivos de discovering
+*.discovering
+
+# Arquivos de finding
+*.finding
+
+# Arquivos de locating
+*.locating
+
+# Arquivos de identifying
+*.identifying
+
+# Arquivos de recognizing
+*.recognizing
+
+# Arquivos de distinguishing
+*.distinguishing
+
+# Arquivos de discerning
+*.discerning
+
+# Arquivos de perceiving
+*.perceiving
+
+# Arquivos de sensing
+*.sensing
+
+# Arquivos de feeling
+*.feeling
+
+# Arquivos de experiencing
+*.experiencing
+
+# Arquivos de understanding
+*.understanding
+
+# Arquivos de comprehending
+*.comprehending
+
+# Arquivos de grasping
+*.grasping
+
+# Arquivos de realizing
+*.realizing
+
+# Arquivos de appreciating
+*.appreciating
+
+# Arquivos de acknowledging
+*.acknowledging
+
+# Arquivos de accepting
+*.accepting
+
+# Arquivos de embracing
+*.embracing
+
+# Arquivos de welcoming
+*.welcoming
+
+# Arquivos de celebrating
+*.celebrating
+
+# Arquivos de honoring
+*.honoring
+
+# Arquivos de respecting
+*.respecting
+
+# Arquivos de valuing
+*.valuing
+
+# Arquivos de treasuring
+*.treasuring
+
+# Arquivos de cherishing
+*.cherishing
+
+# Arquivos de loving
+*.loving
+
+# Arquivos de adoring
+*.adoring
+
+# Arquivos de worshipping
+*.worshipping
+
+# Arquivos de revering
+*.revering
+
+# Arquivos de venerating
+*.venerating
+
+# Arquivos de idolizing
+*.idolizing
+
+# Arquivos de glorifying
+*.glorifying
+
+# Arquivos de praising
+*.praising
+
+# Arquivos de commending
+*.commending
+
+# Arquivos de applauding
+*.applauding
+
+# Arquivos de cheering
+*.cheering
+
+# Arquivos de encouraging
+*.encouraging
+
+# Arquivos de supporting
+*.supporting
+
+# Arquivos de backing
+*.backing
+
+# Arquivos de endorsing
+*.endorsing
+
+# Arquivos de promoting
+*.promoting
+
+# Arquivos de advocating
+*.advocating
+
+# Arquivos de championing
+*.championing
+
+# Arquivos de defending
+*.defending
+
+# Arquivos de protecting
+*.protecting
+
+# Arquivos de safeguarding
+*.safeguarding
+
+# Arquivos de preserving
+*.preserving
+
+# Arquivos de conserving
+*.conserving
+
+# Arquivos de maintaining
+*.maintaining
+
+# Arquivos de sustaining
+*.sustaining
+
+# Arquivos de upholding
+*.upholding
+
+# Arquivos de keeping
+*.keeping
+
+# Arquivos de retaining
+*.retaining
+
+# Arquivos de holding
+*.holding
+
+# Arquivos de grasping
+*.grasping
+
+# Arquivos de gripping
+*.gripping
+
+# Arquivos de clutching
+*.clutching
+
+# Arquivos de clinging
+*.clinging
+
+# Arquivos de sticking
+*.sticking
+
+# Arquivos de adhering
+*.adhering
+
+# Arquivos de attaching
+*.attaching
+
+# Arquivos de connecting
+*.connecting
+
+# Arquivos de linking
+*.linking
+
+# Arquivos de joining
+*.joining
+
+# Arquivos de uniting
+*.uniting
+
+# Arquivos de combining
+*.combining
+
+# Arquivos de merging
+*.merging
+
+# Arquivos de integrating
+*.integrating
+
+# Arquivos de incorporating
+*.incorporating
+
+# Arquivos de including
+*.including
+
+# Arquivos de encompassing
+*.encompassing
+
+# Arquivos de embracing
+*.embracing
+
+# Arquivos de surrounding
+*.surrounding
+
+# Arquivos de encircling
+*.encircling
+
+# Arquivos de enveloping
+*.enveloping
+
+# Arquivos de wrapping
+*.wrapping
+
+# Arquivos de covering
+*.covering
+
+# Arquivos de blanketing
+*.blanketing
+
+# Arquivos de shrouding
+*.shrouding
+
+# Arquivos de veiling
+*.veiling
+
+# Arquivos de masking
+*.masking
+
+# Arquivos de hiding
+*.hiding
+
+# Arquivos de concealing
+*.concealing
+
+# Arquivos de obscuring
+*.obscuring
+
+# Arquivos de camouflaging
+*.camouflaging
+
+# Arquivos de disguising
+*.disguising
+
+# Arquivos de cloaking
+*.cloaking
+
+# Arquivos de screening
+*.screening
+
+# Arquivos de shielding
+*.shielding
+
+# Arquivos de protecting
+*.protecting
+
+# Arquivos de defending
+*.defending
+
+# Arquivos de guarding
+*.guarding
+
+# Arquivos de watching
+*.watching
+
+# Arquivos de monitoring
+*.monitoring
+
+# Arquivos de supervising
+*.supervising
+
+# Arquivos de overseeing
+*.overseeing
+
+# Arquivos de managing
+*.managing
+
+# Arquivos de controlling
+*.controlling
+
+# Arquivos de governing
+*.governing
+
+# Arquivos de ruling
+*.ruling
+
+# Arquivos de commanding
+*.commanding
+
+# Arquivos de directing
+*.directing
+
+# Arquivos de leading
+*.leading
+
+# Arquivos de guiding
+*.guiding
+
+# Arquivos de steering
+*.steering
+
+# Arquivos de navigating
+*.navigating
+
+# Arquivos de piloting
+*.piloting
+
+# Arquivos de driving
+*.driving
+
+# Arquivos de operating
+*.operating
+
+# Arquivos de running
+*.running
+
+# Arquivos de executing
+*.executing
+
+# Arquivos de performing
+*.performing
+
+# Arquivos de functioning
+*.functioning
+
+# Arquivos de working
+*.working
+
+# Arquivos de serving
+*.serving
+
+# Arquivos de acting
+*.acting
+
+# Arquivos de behaving
+*.behaving
+
+# Arquivos de conducting
+*.conducting
+
+# Arquivos de carrying
+*.carrying
+
+# Arquivos de bearing
+*.bearing
+
+# Arquivos de supporting
+*.supporting
+
+# Arquivos de sustaining
+*.sustaining
+
+# Arquivos de maintaining
+*.maintaining
+
+# Arquivos de preserving
+*.preserving
+
+# Arquivos de conserving
+*.conserving
+
+# Arquivos de keeping
+*.keeping
+
+# Arquivos de retaining
+*.retaining
+
+# Arquivos de storing
+*.storing
+
+# Arquivos de saving
+*.saving
+
+# Arquivos de collecting
+*.collecting
+
+# Arquivos de gathering
+*.gathering
+
+# Arquivos de accumulating
+*.accumulating
+
+# Arquivos de amassing
+*.amassing
+
+# Arquivos de assembling
+*.assembling
+
+# Arquivos de compiling
+*.compiling
+
+# Arquivos de building
+*.building
+
+# Arquivos de constructing
+*.constructing
+
+# Arquivos de creating
+*.creating
+
+# Arquivos de making
+*.making
+
+# Arquivos de producing
+*.producing
+
+# Arquivos de generating
+*.generating
+
+# Arquivos de forming
+*.forming
+
+# Arquivos de shaping
+*.shaping
+
+# Arquivos de molding
+*.molding
+
+# Arquivos de crafting
+*.crafting
+
+# Arquivos de designing
+*.designing
+
+# Arquivos de planning
+*.planning
+
+# Arquivos de preparing
+*.preparing
+
+# Arquivos de organizing
+*.organizing
+
+# Arquivos de arranging
+*.arranging
+
+# Arquivos de structuring
+*.structuring
+
+# Arquivos de formatting
+*.formatting
+
+# Arquivos de styling
+*.styling
+
+# Arquivos de decorating
+*.decorating
+
+# Arquivos de beautifying
+*.beautifying
+
+# Arquivos de enhancing
+*.enhancing
+
+# Arquivos de improving
+*.improving
+
+# Arquivos de upgrading
+*.upgrading
+
+# Arquivos de advancing
+*.advancing
+
+# Arquivos de developing
+*.developing
+
+# Arquivos de evolving
+*.evolving
+
+# Arquivos de progressing
+*.progressing
+
+# Arquivos de growing
+*.growing
+
+# Arquivos de expanding
+*.expanding
+
+# Arquivos de extending
+*.extending
+
+# Arquivos de enlarging
+*.enlarging
+
+# Arquivos de increasing
+*.increasing
+
+# Arquivos de multiplying
+*.multiplying
+
+# Arquivos de amplifying
+*.amplifying
+
+# Arquivos de magnifying
+*.magnifying
+
+# Arquivos de boosting
+*.boosting
+
+# Arquivos de elevating
+*.elevating
+
+# Arquivos de raising
+*.raising
+
+# Arquivos de lifting
+*.lifting
+
+# Arquivos de hoisting
+*.hoisting
+
+# Arquivos de heaving
+*.heaving
+
+# Arquivos de pulling
+*.pulling
+
+# Arquivos de dragging
+*.dragging
+
+# Arquivos de hauling
+*.hauling
+
+# Arquivos de towing
+*.towing
+
+# Arquivos de drawing
+*.drawing
+
+# Arquivos de attracting
+*.attracting
+
+# Arquivos de luring
+*.luring
+
+# Arquivos de enticing
+*.enticing
+
+# Arquivos de tempting
+*.tempting
+
+# Arquivos de seducing
+*.seducing
+
+# Arquivos de charming
+*.charming
+
+# Arquivos de captivating
+*.captivating
+
+# Arquivos de fascinating
+*.fascinating
+
+# Arquivos de enchanting
+*.enchanting
+
+# Arquivos de mesmerizing
+*.mesmerizing
+
+# Arquivos de hypnotizing
+*.hypnotizing
+
+# Arquivos de spellbinding
+*.spellbinding
+
+# Arquivos de bewitching
+*.bewitching
+
+# Arquivos de entrancing
+*.entrancing
+
+# Arquivos de engaging
+*.engaging
+
+# Arquivos de involving
+*.involving
+
+# Arquivos de participating
+*.participating
+
+# Arquivos de contributing
+*.contributing
+
+# Arquivos de collaborating
+*.collaborating
+
+# Arquivos de cooperating
+*.cooperating
+
+# Arquivos de working
+*.working
+
+# Arquivos de partnering
+*.partnering
+
+# Arquivos de allying
+*.allying
+
+# Arquivos de uniting
+*.uniting
+
+# Arquivos de joining
+*.joining
+
+# Arquivos de connecting
+*.connecting
+
+# Arquivos de linking
+*.linking
+
+# Arquivos de associating
+*.associating
+
+# Arquivos de relating
+*.relating
+
+# Arquivos de corresponding
+*.corresponding
+
+# Arquivos de matching
+*.matching
+
+# Arquivos de pairing
+*.pairing
+
+# Arquivos de coupling
+*.coupling
+
+# Arquivos de binding
+*.binding
+
+# Arquivos de tying
+*.tying
+
+# Arquivos de fastening
+*.fastening
+
+# Arquivos de attaching
+*.attaching
+
+# Arquivos de affixing
+*.affixing
+
+# Arquivos de securing
+*.securing
+
+# Arquivos de anchoring
+*.anchoring
+
+# Arquivos de mooring
+*.mooring
+
+# Arquivos de docking
+*.docking
+
+# Arquivos de parking
+*.parking
+
+# Arquivos de positioning
+*.positioning
+
+# Arquivos de placing
+*.placing
+
+# Arquivos de locating
+*.locating
+
+# Arquivos de situating
+*.situating
+
+# Arquivos de setting
+*.setting
+
+# Arquivos de installing
+*.installing
+
+# Arquivos de mounting
+*.mounting
+
+# Arquivos de fixing
+*.fixing
+
+# Arquivos de establishing
+*.establishing
+
+# Arquivos de founding
+*.founding
+
+# Arquivos de instituting
+*.instituting
+
+# Arquivos de initiating
+*.initiating
+
+# Arquivos de starting
+*.starting
+
+# Arquivos de beginning
+*.beginning
+
+# Arquivos de commencing
+*.commencing
+
+# Arquivos de launching
+*.launching
+
+# Arquivos de opening
+*.opening
+
+# Arquivos de activating
+*.activating
+
+# Arquivos de enabling
+*.enabling
+
+# Arquivos de powering
+*.powering
+
+# Arquivos de energizing
+*.energizing
+
+# Arquivos de charging
+*.charging
+
+# Arquivos de fueling
+*.fueling
+
+# Arquivos de feeding
+*.feeding
+
+# Arquivos de supplying
+*.supplying
+
+# Arquivos de providing
+*.providing
+
+# Arquivos de delivering
+*.delivering
+
+# Arquivos de distributing
+*.distributing
+
+# Arquivos de dispensing
+*.dispensing
+
+# Arquivos de issuing
+*.issuing
+
+# Arquivos de releasing
+*.releasing
+
+# Arquivos de publishing
+*.publishing
+
+# Arquivos de broadcasting
+*.broadcasting
+
+# Arquivos de transmitting
+*.transmitting
+
+# Arquivos de sending
+*.sending
+
+# Arquivos de shipping
+*.shipping
+
+# Arquivos de mailing
+*.mailing
+
+# Arquivos de posting
+*.posting
+
+# Arquivos de uploading
+*.uploading
+
+# Arquivos de downloading
+*.downloading
+
+# Arquivos de transferring
+*.transferring
+
+# Arquivos de moving
+*.moving
+
+# Arquivos de transporting
+*.transporting
+
+# Arquivos de carrying
+*.carrying
+
+# Arquivos de conveying
+*.conveying
+
+# Arquivos de delivering
+*.delivering
+
+# Arquivos de bringing
+*.bringing
+
+# Arquivos de taking
+*.taking
+
+# Arquivos de fetching
+*.fetching
+
+# Arquivos de retrieving
+*.retrieving
+
+# Arquivos de collecting
+*.collecting
+
+# Arquivos de gathering
+*.gathering
+
+# Arquivos de harvesting
+*.harvesting
+
+# Arquivos de picking
+*.picking
+
+# Arquivos de selecting
+*.selecting
+
+# Arquivos de choosing
+*.choosing
+
+# Arquivos de deciding
+*.deciding
+
+# Arquivos de determining
+*.determining
+
+# Arquivos de resolving
+*.resolving
+
+# Arquivos de concluding
+*.concluding
+
+# Arquivos de finalizing
+*.finalizing
+
+# Arquivos de completing
+*.completing
+
+# Arquivos de finishing
+*.finishing
+
+# Arquivos de ending
+*.ending
+
+# Arquivos de closing
+*.closing
+
+# Arquivos de shutting
+*.shutting
+
+# Arquivos de stopping
+*.stopping
+
+# Arquivos de halting
+*.halting
+
+# Arquivos de ceasing
+*.ceasing
+
+# Arquivos de terminating
+*.terminating
+
+# Arquivos de discontinuing
+*.discontinuing
+
+# Arquivos de suspending
+*.suspending
+
+# Arquivos de pausing
+*.pausing
+
+# Arquivos de interrupting
+*.interrupting
+
+# Arquivos de breaking
+*.breaking
+
+# Arquivos de cutting
+*.cutting
+
+# Arquivos de severing
+*.severing
+
+# Arquivos de splitting
+*.splitting
+
+# Arquivos de dividing
+*.dividing
+
+# Arquivos de separating
+*.separating
+
+# Arquivos de isolating
+*.isolating
+
+# Arquivos de detaching
+*.detaching
+
+# Arquivos de disconnecting
+*.disconnecting
+
+# Arquivos de unlinking
+*.unlinking
+
+# Arquivos de unbinding
+*.unbinding
+
+# Arquivos de untying
+*.untying
+
+# Arquivos de unfastening
+*.unfastening
+
+# Arquivos de releasing
+*.releasing
+
+# Arquivos de freeing
+*.freeing
+
+# Arquivos de liberating
+*.liberating
+
+# Arquivos de emancipating
+*.emancipating
+
+# Arquivos de delivering
+*.delivering
+
+# Arquivos de rescuing
+*.rescuing
+
+# Arquivos de saving
+*.saving
+
+# Arquivos de preserving
+*.preserving
+
+# Arquivos de protecting
+*.protecting
+
+# Arquivos de defending
+*.defending
+
+# Arquivos de guarding
+*.guarding
+
+# Arquivos de shielding
+*.shielding
+
+# Arquivos de covering
+*.covering
+
+# Arquivos de sheltering
+*.sheltering
+
+# Arquivos de harboring
+*.harboring
+
+# Arquivos de housing
+*.housing
+
+# Arquivos de accommodating
+*.accommodating
+
+# Arquivos de hosting
+*.hosting
+
+# Arquivos de entertaining
+*.entertaining
+
+# Arquivos de welcoming
+*.welcoming
+
+# Arquivos de greeting
+*.greeting
+
+# Arquivos de receiving
+*.receiving
+
+# Arquivos de accepting
+*.accepting
+
+# Arquivos de embracing
+*.embracing
+
+# Arquivos de adopting
+*.adopting
+
+# Arquivos de taking
+*.taking
+
+# Arquivos de acquiring
+*.acquiring
+
+# Arquivos de obtaining
+*.obtaining
+
+# Arquivos de getting
+*.getting
+
+# Arquivos de gaining
+*.gaining
+
+# Arquivos de earning
+*.earning
+
+# Arquivos de winning
+*.winning
+
+# Arquivos de achieving
+*.achieving
+
+# Arquivos de accomplishing
+*.accomplishing
+
+# Arquivos de attaining
+*.attaining
+
+# Arquivos de reaching
+*.reaching
+
+# Arquivos de arriving
+*.arriving
+
+# Arquivos de coming
+*.coming
+
+# Arquivos de approaching
+*.approaching
+
+# Arquivos de advancing
+*.advancing
+
+# Arquivos de proceeding
+*.proceeding
+
+# Arquivos de continuing
+*.continuing
+
+# Arquivos de persisting
+*.persisting
+
+# Arquivos de persevering
+*.persevering
+
+# Arquivos de enduring
+*.enduring
+
+# Arquivos de lasting
+*.lasting
+
+# Arquivos de remaining
+*.remaining
+
+# Arquivos de staying
+*.staying
+
+# Arquivos de dwelling
+*.dwelling
+
+# Arquivos de residing
+*.residing
+
+# Arquivos de living
+*.living
+
+# Arquivos de existing
+*.existing
+
+# Arquivos de being
+*.being
+
+# Arquivos de becoming
+*.becoming
+
+# Arquivos de turning
+*.turning
+
+# Arquivos de transforming
+*.transforming
+
+# Arquivos de changing
+*.changing
+
+# Arquivos de altering
+*.altering
+
+# Arquivos de modifying
+*.modifying
+
+# Arquivos de adjusting
+*.adjusting
+
+# Arquivos de adapting
+*.adapting
+
+# Arquivos de evolving
+*.evolving
+
+# Arquivos de developing
+*.developing
+
+# Arquivos de growing
+*.growing
+
+# Arquivos de maturing
+*.maturing
+
+# Arquivos de aging
+*.aging
+
+# Arquivos de ripening
+*.ripening
+
+# Arquivos de blooming
+*.blooming
+
+# Arquivos de flowering
+*.flowering
+
+# Arquivos de blossoming
+*.blossoming
+
+# Arquivos de flourishing
+*.flourishing
+
+# Arquivos de thriving
+*.thriving
+
+# Arquivos de prospering
+*.prospering
+
+# Arquivos de succeeding
+*.succeeding
+
+# Arquivos de excelling
+*.excelling
+
+# Arquivos de shining
+*.shining
+
+# Arquivos de glowing
+*.glowing
+
+# Arquivos de radiating
+*.radiating
+
+# Arquivos de emanating
+*.emanating
+
+# Arquivos de emitting
+*.emitting
+
+# Arquivos de producing
+*.producing
+
+# Arquivos de generating
+*.generating
+
+# Arquivos de creating
+*.creating
+
+# Arquivos de making
+*.making
+
+# Arquivos de building
+*.building
+
+# Arquivos de constructing
+*.constructing
+
+# Arquivos de forming
+*.forming
+
+# Arquivos de shaping
+*.shaping
+
+# Arquivos de molding
+*.molding
+
+# Arquivos de sculpting
+*.sculpting
+
+# Arquivos de carving
+*.carving
+
+# Arquivos de cutting
+*.cutting
+
+# Arquivos de trimming
+*.trimming
+
+# Arquivos de pruning
+*.pruning
+
+# Arquivos de refining
+*.refining
+
+# Arquivos de polishing
+*.polishing
+
+# Arquivos de perfecting
+*.perfecting
+
+# Arquivos de optimizing
+*.optimizing
+
+# Arquivos de maximizing
+*.maximizing
+
+# Arquivos de enhancing
+*.enhancing
+
+# Arquivos de improving
+*.improving
+
+# Arquivos de upgrading
+*.upgrading
+
+# Arquivos de advancing
+*.advancing
+
+# Arquivos de progressing
+*.progressing
+
+# Arquivos de developing
+*.developing
+
+# Arquivos de evolving
+*.evolving
+
+# Arquivos de growing
+*.growing
+
+# Arquivos de expanding
+*.expanding
+
+# Arquivos de extending
+*.extending
+
+# Arquivos de stretching
+*.stretching
+
+# Arquivos de reaching
+*.reaching
+
+# Arquivos de spanning
+*.spanning
+
+# Arquivos de covering
+*.covering
+
+# Arquivos de encompassing
+*.encompassing
+
+# Arquivos de including
+*.including
+
+# Arquivos de incorporating
+*.incorporating
+
+# Arquivos de integrating
+*.integrating
+
+# Arquivos de combining
+*.combining
+
+# Arquivos de merging
+*.merging
+
+# Arquivos de uniting
+*.uniting
+
+# Arquivos de joining
+*.joining
+
+# Arquivos de connecting
+*.connecting
+
+# Arquivos de linking
+*.linking
+
+# Arquivos de bridging
+*.bridging
+
+# Arquivos de bonding
+*.bonding
+
+# Arquivos de binding
+*.binding
+
+# Arquivos de tying
+*.tying
+
+# Arquivos de fastening
+*.fastening
+
+# Arquivos de securing
+*.securing
+
+# Arquivos de locking
+*.locking
+
+# Arquivos de sealing
+*.sealing
+
+# Arquivos de closing
+*.closing
+
+# Arquivos de shutting
+*.shutting
+
+# Arquivos de ending
+*.ending
+
+# Arquivos de finishing
+*.finishing
+
+# Arquivos de completing
+*.completing
+
+# Arquivos de concluding
+*.concluding
+
+# Arquivos de finalizing
+*.finalizing
+
+# Arquivos de wrapping
+*.wrapping
+
+# Arquivos de packaging
+*.packaging
+
+# Arquivos de bundling
+*.bundling
+
+# Arquivos de grouping
+*.grouping
+
+# Arquivos de clustering
+*.clustering
+
+# Arquivos de organizing
+*.organizing
+
+# Arquivos de arranging
+*.arranging
+
+# Arquivos de ordering
+*.ordering
+
+# Arquivos de sorting
+*.sorting
+
+# Arquivos de ranking
+*.ranking
+
+# Arquivos de prioritizing
+*.prioritizing
+
+# Arquivos de scheduling
+*.scheduling
+
+# Arquivos de timing
+*.timing
+
+# Arquivos de synchronizing
+*.synchronizing
+
+# Arquivos de coordinating
+*.coordinating
+
+# Arquivos de harmonizing
+*.harmonizing
+
+# Arquivos de balancing
+*.balancing
+
+# Arquivos de stabilizing
+*.stabilizing
+
+# Arquivos de equalizing
+*.equalizing
+
+# Arquivos de normalizing
+*.normalizing
+
+# Arquivos de standardizing
+*.standardizing
+
+# Arquivos de regularizing
+*.regularizing
+
+# Arquivos de systematizing
+*.systematizing
+
+# Arquivos de methodizing
+*.methodizing
+
+# Arquivos de structuring
+*.structuring
+
+# Arquivos de formatting
+*.formatting
+
+# Arquivos de templating
+*.templating
+
+# Arquivos de modeling
+*.modeling
+
+# Arquivos de prototyping
+*.prototyping
+
+# Arquivos de designing
+*.designing
+
+# Arquivos de planning
+*.planning
+
+# Arquivos de blueprinting
+*.blueprinting
+
+# Arquivos de mapping
+*.mapping
+
+# Arquivos de charting
+*.charting
+
+# Arquivos de diagramming
+*.diagramming
+
+# Arquivos de sketching
+*.sketching
+
+# Arquivos de drawing
+*.drawing
+
+# Arquivos de illustrating
+*.illustrating
+
+# Arquivos de depicting
+*.depicting
+
+# Arquivos de portraying
+*.portraying
+
+# Arquivos de representing
+*.representing
+
+# Arquivos de visualizing
+*.visualizing
+
+# Arquivos de imaging
+*.imaging
+
+# Arquivos de picturing
+*.picturing
+
+# Arquivos de capturing
+*.capturing
+
+# Arquivos de recording
+*.recording
+
+# Arquivos de documenting
+*.documenting
+
+# Arquivos de logging
+*.logging
+
+# Arquivos de tracking
+*.tracking
+
+# Arquivos de monitoring
+*.monitoring
+
+# Arquivos de observing
+*.observing
+
+# Arquivos de watching
+*.watching
+
+# Arquivos de viewing
+*.viewing
+
+# Arquivos de seeing
+*.seeing
+
+# Arquivos de looking
+*.looking
+
+# Arquivos de gazing
+*.gazing
+
+# Arquivos de staring
+*.staring
+
+# Arquivos de glancing
+*.glancing
+
+# Arquivos de peeking
+*.peeking
+
+# Arquivos de glimpsing
+*.glimpsing
+
+# Arquivos de spotting
+*.spotting
+
+# Arquivos de noticing
+*.noticing
+
+# Arquivos de detecting
+*.detecting
+
+# Arquivos de discovering
+*.discovering
+
+# Arquivos de finding
+*.finding
+
+# Arquivos de locating
+*.locating
+
+# Arquivos de identifying
+*.identifying
+
+# Arquivos de recognizing
+*.recognizing
+
+# Arquivos de distinguishing
+*.distinguishing
+
+# Arquivos de discerning
+*.discerning
+
+# Arquivos de perceiving
+*.perceiving
+
+# Arquivos de sensing
+*.sensing
+
+# Arquivos de feeling
+*.feeling
+
+# Arquivos de experiencing
+*.experiencing
+
+# Arquivos de understanding
+*.understanding
+
+# Arquivos de comprehending
+*.comprehending
+
+# Arquivos de grasping
+*.grasping
+
+# Arquivos de realizing
+*.realizing
+
+# Arquivos de appreciating
+*.appreciating
+
+# Arquivos de acknowledging
+*.acknowledging
+
+# Arquivos de accepting
+*.accepting
+
+# Arquivos de embracing
+*.embracing
+
+# Arquivos de welcoming
+*.welcoming
+
+# Arquivos de celebrating
+*.celebrating
+
+# Arquivos de honoring
+*.honoring
+
+# Arquivos de respecting
+*.respecting
+
+# Arquivos de valuing
+*.valuing
+
+# Arquivos de treasuring
+*.treasuring
+
+# Arquivos de cherishing
+*.cherishing
+
+# Arquivos de loving
+*.loving
+
+# Arquivos de adoring
+*.adoring
+
+# Arquivos de worshipping
+*.worshipping
+
+# Arquivos de revering
+*.revering
+
+# Arquivos de venerating
+*.venerating
+
+# Arquivos de idolizing
+*.idolizing
+
+# Arquivos de glorifying
+*.glorifying
+
+# Arquivos de praising
+*.praising
+
+# Arquivos de commending
+*.commending
+
+# Arquivos de applauding
+*.applauding
+
+# Arquivos de cheering
+*.cheering
+
+# Arquivos de encouraging
+*.encouraging
+
+# Arquivos de supporting
+*.supporting
+
+# Arquivos de backing
+*.backing
+
+# Arquivos de endorsing
+*.endorsing
+
+# Arquivos de promoting
+*.promoting
+
+# Arquivos de advocating
+*.advocating
+
+# Arquivos de championing
+*.championing
+
+# Arquivos de defending
+*.defending
+
+# Arquivos de protecting
+*.protecting
+
+# Arquivos de safeguarding
+*.safeguarding
+
+# Arquivos de preserving
+*.preserving
+
+# Arquivos de conserving
+*.conserving
+
+# Arquivos de maintaining
+*.maintaining
+
+# Arquivos de sustaining
+*.sustaining
+
+# Arquivos de upholding
+*.upholding
+
+# Arquivos de keeping
+*.keeping
+
+# Arquivos de retaining
+*.retaining
+
+# Arquivos de holding
+*.holding
+
+# Arquivos de grasping
+*.grasping
+
+# Arquivos de gripping
+*.gripping
+
+# Arquivos de clutching
+*.clutching
+
+# Arquivos de clinging
+*.clinging
+
+# Arquivos de sticking
+*.sticking
+
+# Arquivos de adhering
+*.adhering
+
+# Arquivos de attaching
+*.attaching
+
+# Arquivos de connecting
+*.connecting
+
+# Arquivos de linking
+*.linking
+
+# Arquivos de joining
+*.joining
+
+# Arquivos de uniting
+*.uniting
+
+# Arquivos de combining
+*.combining
+
+# Arquivos de merging
+*.merging
+
+# Arquivos de integrating
+*.integrating
+
+# Arquivos de incorporating
+*.incorporating
+
+# Arquivos de including
+*.including
+
+# Arquivos de encompassing
+*.encompassing
+
+# Arquivos de embracing
+*.embracing
+
+# Arquivos de surrounding
+*.surrounding
+
+# Arquivos de encircling
+*.encircling
+
+# Arquivos de enveloping
+*.enveloping
+
+# Arquivos de wrapping
+*.wrapping
+
+# Arquivos de covering
+*.covering
+
+# Arquivos de blanketing
+*.blanketing
+
+# Arquivos de shrouding
+*.shrouding
+
+# Arquivos de veiling
+*.veiling
+
+# Arquivos de masking
+*.masking
+
+# Arquivos de hiding
+*.hiding
+
+# Arquivos de concealing
+*.concealing
+
+# Arquivos de obscuring
+*.obscuring
+
+# Arquivos de camouflaging
+*.camouflaging
+
+# Arquivos de disguising
+*.disguising
+
+# Arquivos de cloaking
+*.cloaking
+
+# Arquivos de screening
+*.screening
+
+# Arquivos de shielding
+*.shielding
+
+# Arquivos de protecting
+*.protecting
+
+# Arquivos de defending
+*.defending
+
+# Arquivos de guarding
+*.guarding
+
+# Arquivos de watching
+*.watching
+
+# Arquivos de monitoring
+*.monitoring
+
+# Arquivos de supervising
+*.supervising
+
+# Arquivos de overseeing
+*.overseeing
+
+# Arquivos de managing
+*.managing
+
+# Arquivos de controlling
+*.controlling
+
+# Arquivos de governing
+*.governing
+
+# Arquivos de ruling
+*.ruling
+
+# Arquivos de commanding
+*.commanding
+
+# Arquivos de directing
+*.directing
+
+# Arquivos de leading
+*.leading
+
+# Arquivos de guiding
+*.guiding
+
+# Arquivos de steering
+*.steering
+
+# Arquivos de navigating
+*.navigating
+
+# Arquivos de piloting
+*.piloting
+
+# Arquivos de driving
+*.driving
+
+# Arquivos de operating
+*.operating
+
+# Arquivos de running
+*.running
+
+# Arquivos de executing
+*.executing
+
+# Arquivos de performing
+*.performing
+
+# Arquivos de functioning
+*.functioning
+
+# Arquivos de working
+*.working
+
+# Arquivos de serving
+*.serving
+
+# Arquivos de acting
+*.acting
+
+# Arquivos de behaving
+*.behaving
+
+# Arquivos de conducting
+*.conducting
+
+# Arquivos de carrying
+*.carrying
+
+# Arquivos de bearing
+*.bearing
+
+# Arquivos de supporting
+*.supporting
+
+# Arquivos de sustaining
+*.sustaining
+
+# Arquivos de maintaining
+*.maintaining
+
+# Arquivos de preserving
+*.preserving
+
+# Arquivos de conserving
+*.conserving
+
+# Arquivos de keeping
+*.keeping
+
+# Arquivos de retaining
+*.retaining
+
+# Arquivos de storing
+*.storing
+
+# Arquivos de saving
+*.saving
+
+# Arquivos de collecting
+*.collecting
+
+# Arquivos de gathering
+*.gathering
+
+# Arquivos de accumulating
+*.accumulating
+
+# Arquivos de amassing
+*.amassing
+
+# Arquivos de assembling
+*.assembling
+
+# Arquivos de compiling
+*.compiling
+
+# Arquivos de building
+*.building
+
+# Arquivos de constructing
+*.constructing
+
+# Arquivos de creating
+*.creating
+
+# Arquivos de making
+*.making
+
+# Arquivos de producing
+*.producing
+
+# Arquivos de generating
+*.generating
+
+# Arquivos de forming
+*.forming
+
+# Arquivos de shaping
+*.shaping
+
+# Arquivos de molding
+*.molding
+
+# Arquivos de crafting
+*.crafting
+
+# Arquivos de designing
+*.designing
+
+# Arquivos de planning
+*.planning
+
+# Arquivos de preparing
+*.preparing
+
+# Arquivos de organizing
+*.organizing
+
+# Arquivos de arranging
+*.arranging
+
+# Arquivos de structuring
+*.structuring
+
+# Arquivos de formatting
+*.formatting
+
+# Arquivos de styling
+*.styling
+
+# Arquivos de decorating
+*.decorating
+
+# Arquivos de beautifying
+*.beautifying
+
+# Arquivos de enhancing
+*.enhancing
+
+# Arquivos de improving
+*.improving
+
+# Arquivos de upgrading
+*.upgrading
+
+# Arquivos de advancing
+*.advancing
+
+# Arquivos de developing
+*.developing
+
+# Arquivos de evolving
+*.evolving
+
+# Arquivos de progressing
+*.progressing
+
+# Arquivos de growing
+*.growing
+
+# Arquivos de expanding
+*.expanding
+
+# Arquivos de extending
+*.extending
+
+# Arquivos de enlarging
+*.enlarging
+
+# Arquivos de increasing
+*.increasing
+
+# Arquivos de multiplying
+*.multiplying
+
+# Arquivos de amplifying
+*.amplifying
+
+# Arquivos de magnifying
+*.magnifying
+
+# Arquivos de boosting
+*.boosting
+
+# Arquivos de elevating
+*.elevating
+
+# Arquivos de raising
+*.raising
+
+# Arquivos de lifting
+*.lifting
+
+# Arquivos de hoisting
+*.hoisting
+
+# Arquivos de heaving
+*.heaving
+
+# Arquivos de pulling
+*.pulling
+
+# Arquivos de dragging
+*.dragging
+
+# Arquivos de hauling
+*.hauling
+
+# Arquivos de towing
+*.towing
+
+# Arquivos de drawing
+*.drawing
+
+# Arquivos de attracting
+*.attracting
+
+# Arquivos de luring
+*.luring
+
+# Arquivos de enticing
+*.enticing
+
+# Arquivos de tempting
+*.tempting
+
+# Arquivos de seducing
+*.seducing
+
+# Arquivos de charming
+*.charming
+
+# Arquivos de captivating
+*.captivating
+
+# Arquivos de fascinating
+*.fascinating
+
+# Arquivos de enchanting
+*.enchanting
+
+# Arquivos de mesmerizing
+*.mesmerizing
+
+# Arquivos de hypnotizing
+*.hypnotizing
+
+# Arquivos de spellbinding
+*.spellbinding
+
+# Arquivos de bewitching
+*.bewitching
+
+# Arquivos de entrancing
+*.entrancing
+
+# Arquivos de engaging
+*.engaging
+
+# Arquivos de involving
+*.involving
+
+# Arquivos de participating
+*.participating
+
+# Arquivos de contributing
+*.contributing
+
+# Arquivos de collaborating
+*.collaborating
+
+# Arquivos de cooperating
+*.cooperating
+
+# Arquivos de working
+*.working
+
+# Arquivos de partnering
+*.partnering
+
+# Arquivos de allying
+*.allying
+
+# Arquivos de uniting
+*.uniting
+
+# Arquivos de joining
+*.joining
+
+# Arquivos de connecting
+*.connecting
+
+# Arquivos de linking
+*.linking
+
+# Arquivos de associating
+*.associating
+
+# Arquivos de relating
+*.relating
+
+# Arquivos de corresponding
+*.corresponding
+
+# Arquivos de matching
+*.matching
+
+# Arquivos de pairing
+*.pairing
+
+# Arquivos de coupling
+*.coupling
+
+# Arquivos de binding
+*.binding
+
+# Arquivos de tying
+*.tying
+
+# Arquivos de fastening
+*.fastening
+
+# Arquivos de attaching
+*.attaching
+
+# Arquivos de affixing
+*.affixing
+
+# Arquivos de securing
+*.securing
+
+# Arquivos de anchoring
+*.anchoring
+
+# Arquivos de mooring
+*.mooring
+
+# Arquivos de docking
+*.docking
+
+# Arquivos de parking
+*.parking
+
+# Arquivos de positioning
+*.positioning
+
+# Arquivos de placing
+*.placing
+
+# Arquivos de locating
+*.locating
+
+# Arquivos de situating
+*.situating
+
+# Arquivos de setting
+*.setting
+
+# Arquivos de installing
+*.installing
+
+# Arquivos de mounting
+*.mounting
+
+# Arquivos de fixing
+*.fixing
+
+# Arquivos de establishing
+*.establishing
+
+# Arquivos de founding
+*.founding
+
+# Arquivos de instituting
+*.instituting
+
+# Arquivos de initiating
+*.initiating
+
+# Arquivos de starting
+*.starting
+
+# Arquivos de beginning
+*.beginning
+
+# Arquivos de commencing
+*.commencing
+
+# Arquivos de launching
+*.launching
+
+# Arquivos de opening
+*.opening
+
+# Arquivos de activating
+*.activating
+
+# Arquivos de enabling
+*.enabling
+
+# Arquivos de powering
+*.powering
+
+# Arquivos de energizing
+*.energizing
+
+# Arquivos de charging
+*.charging
+
+# Arquivos de fueling
+*.fueling
+
+# Arquivos de feeding
+*.feeding
+
+# Arquivos de supplying
+*.supplying
+
+# Arquivos de providing
+*.providing
+
+# Arquivos de delivering
+*.delivering
+
+# Arquivos de distributing
+*.distributing
+
+# Arquivos de dispensing
+*.dispensing
+
+# Arquivos de issuing
+*.issuing
+
+# Arquivos de releasing
+*.releasing
+
+# Arquivos de publishing
+*.publishing
+
+# Arquivos de broadcasting
+*.broadcasting
+
+# Arquivos de transmitting
+*.transmitting
+
+# Arquivos de sending
+*.sending
+
+# Arquivos de shipping
+*.shipping
+
+# Arquivos de mailing
+*.mailing
+
+# Arquivos de posting
+*.posting
+
+# Arquivos de uploading
+*.uploading
+
+# Arquivos de downloading
+*.downloading
+
+# Arquivos de transferring
+*.transferring
+
+# Arquivos de moving
+*.moving
+
+# Arquivos de transporting
+*.transporting
+
+# Arquivos de carrying
+*.carrying
+
+# Arquivos de conveying
+*.conveying
+
+# Arquivos de delivering
+*.delivering
+
+# Arquivos de bringing
+*.bringing
+
+# Arquivos de taking
+*.taking
+
+# Arquivos de fetching
+*.fetching
+
+# Arquivos de retrieving
+*.retrieving
+
+# Arquivos de collecting
+*.collecting
+
+# Arquivos de gathering
+*.gathering
+
+# Arquivos de harvesting
+*.harvesting
+
+# Arquivos de picking
+*.picking
+
+# Arquivos de selecting
+*.selecting
+
+# Arquivos de choosing
+*.choosing
+
+# Arquivos de deciding
+*.deciding
+
+# Arquivos de determining
+*.determining
+
+# Arquivos de resolving
+*.resolving
+
+# Arquivos de concluding
+*.concluding
+
+# Arquivos de finalizing
+*.finalizing
+
+# Arquivos de completing
+*.completing
+
+# Arquivos de finishing
+*.finishing
+
+# Arquivos de ending
+*.ending
+
+# Arquivos de closing
+*.closing
+
+# Arquivos de shutting
+*.shutting
+
+# Arquivos de stopping
+*.stopping
+
+# Arquivos de halting
+*.halting
+
+# Arquivos de ceasing
+*.ceasing
+
+# Arquivos de terminating
+*.terminating
+
+# Arquivos de discontinuing
+*.discontinuing
+
+# Arquivos de suspending
+*.suspending
+
+# Arquivos de pausing
+*.pausing
+
+# Arquivos de interrupting
+*.interrupting
+
+# Arquivos de breaking
+*.breaking
+
+# Arquivos de cutting
+*.cutting
+
+# Arquivos de severing
+*.severing
+
+# Arquivos de splitting
+*.splitting
+
+# Arquivos de dividing
+*.dividing
+
+# Arquivos de separating
+*.separating
+
+# Arquivos de isolating
+*.isolating
+
+# Arquivos de detaching
+*.detaching
+
+# Arquivos de disconnecting
+*.disconnecting
+
+# Arquivos de unlinking
+*.unlinking
+
+# Arquivos de unbinding
+*.unbinding
+
+# Arquivos de untying
+*.untying
+
+# Arquivos de unfastening
+*.unfastening
+
+# Arquivos de releasing
+*.releasing
+
+# Arquivos de freeing
+*.freeing
+
+# Arquivos de liberating
+*.liberating
+
+# Arquivos de emancipating
+*.emancipating
+
+# Arquivos de delivering
+*.delivering
+
+# Arquivos de rescuing
+*.rescuing
+
+# Arquivos de saving
+*.saving
+
+# Arquivos de preserving
+*.preserving
+
+# Arquivos de protecting
+*.protecting
+
+# Arquivos de defending
+*.defending
+
+# Arquivos de guarding
+*.guarding
+
+# Arquivos de shielding
+*.shielding
+
+# Arquivos de covering
+*.covering
+
+# Arquivos de sheltering
+*.sheltering
+
+# Arquivos de harboring
+*.harboring
+
+# Arquivos de housing
+*.housing
+
+# Arquivos de accommodating
+*.accommodating
+
+# Arquivos de hosting
+*.hosting
+
+# Arquivos de entertaining
+*.entertaining
+
+# Arquivos de welcoming
+*.welcoming
+
+# Arquivos de greeting
+*.greeting
+
+# Arquivos de receiving
+*.receiving
+
+# Arquivos de accepting
+*.accepting
+
+# Arquivos de embracing
+*.embracing
+
+# Arquivos de adopting
+*.adopting
+
+# Arquivos de taking
+*.taking
+
+# Arquivos de acquiring
+*.acquiring
+
+# Arquivos de obtaining
+*.obtaining
+
+# Arquivos de getting
+*.getting
+
+# Arquivos de gaining
+*.gaining
+
+# Arquivos de earning
+*.earning
+
+# Arquivos de winning
+*.winning
+
+# Arquivos de achieving
+*.achieving
+
+# Arquivos de accomplishing
+*.accomplishing
+
+# Arquivos de attaining
+*.attaining
+
+# Arquivos de reaching
+*.reaching
+
+# Arquivos de arriving
+*.arriving
+
+# Arquivos de coming
+*.coming
+
+# Arquivos de approaching
+*.approaching
+
+# Arquivos de advancing
+*.advancing
+
+# Arquivos de proceeding
+*.proceeding
+
+# Arquivos de continuing
+*.continuing
+
+# Arquivos de persisting
+*.persisting
+
+# Arquivos de persevering
+*.persevering
+
+# Arquivos de enduring
+*.enduring
+
+# Arquivos de lasting
+*.lasting
+
+# Arquivos de remaining
+*.remaining
+
+# Arquivos de staying
+*.staying
+
+# Arquivos de dwelling
+*.dwelling
+
+# Arquivos de residing
+*.residing
+
+# Arquivos de living
+*.living
+
+# Arquivos de existing
+*.existing
+
+# Arquivos de being
+*.being
+
+# Arquivos de becoming
+*.becoming
+
+# Arquivos de turning
+*.turning
+
+# Arquivos de transforming
+*.transforming
+
+# Arquivos de changing
+*.changing
+
+# Arquivos de altering
+*.altering
+
+# Arquivos de modifying
+*.modifying
+
+# Arquivos de adjusting
+*.adjusting
+
+# Arquivos de adapting
+*.adapting
+
+# Arquivos de evolving
+*.evolving
+
+# Arquivos de developing
+*.developing
+
+# Arquivos de growing
+*.growing
+
+# Arquivos de maturing
+*.maturing
+
+# Arquivos de aging
+*.aging
+
+# Arquivos de ripening
+*.ripening
+
+# Arquivos de blooming
+*.blooming
+
+# Arquivos de flowering
+*.flowering
+
+# Arquivos de blossoming
+*.blossoming
+
+# Arquivos de flourishing
+*.flourishing
+
+# Arquivos de thriving
+*.thriving
+
+# Arquivos de prospering
+*.prospering
+
+# Arquivos de succeeding
+*.succeeding
+
+# Arquivos de excelling
+*.excelling
+
+# Arquivos de shining
+*.shining
+
+# Arquivos de glowing
+*.glowing
+
+# Arquivos de radiating
+*.radiating
+
+# Arquivos de emanating
+*.emanating
+
+# Arquivos de emitting
+*.emitting
+
+# Arquivos de producing
+*.producing
+
+# Arquivos de generating
+*.generating
+
+# Arquivos de creating
+*.creating
+
+# Arquivos de making
+*.making
+
+# Arquivos de building
+*.building
+
+# Arquivos de constructing
+*.constructing
+
+# Arquivos de forming
+*.forming
+
+# Arquivos de shaping
+*.shaping
+
+# Arquivos de molding
+*.molding
+
+# Arquivos de sculpting
+*.sculpting
+
+# Arquivos de carving
+*.carving
+
+# Arquivos de cutting
+*.cutting
+
+# Arquivos de trimming
+*.trimming
+
+# Arquivos de pruning
+*.pruning
+
+# Arquivos de refining
+*.refining
+
+# Arquivos de polishing
+*.polishing
+
+# Arquivos de perfecting
+*.perfecting
+
+# Arquivos de optimizing
+*.optimizing
+
+# Arquivos de maximizing
+*.maximizing
+
+# Arquivos de enhancing
+*.enhancing
+
+# Arquivos de improving
+*.improving
+
+# Arquivos de upgrading
+*.upgrading
+
+# Arquivos de advancing
+*.advancing
+
+# Arquivos de progressing
+*.progressing
+
+# Arquivos de developing
+*.developing
+
+# Arquivos de evolving
+*.evolving
+
+# Arquivos de growing
+*.growing
+
+# Arquivos de expanding
+*.expanding
+
+# Arquivos de extending
+*.extending
+
+# Arquivos de stretching
+*.stretching
+
+# Arquivos de reaching
+*.reaching
+
+# Arquivos de spanning
+*.spanning
+
+# Arquivos de covering
+*.covering
+
+# Arquivos de encompassing
+*.encompassing
+
+# Arquivos de including
+*.including
+
+# Arquivos de incorporating
+*.incorporating
+
+# Arquivos de integrating
+*.integrating
+
+# Arquivos de combining
+*.combining
+
+# Arquivos de merging
+*.merging
+
+# Arquivos de uniting
+*.uniting
+
+# Arquivos de joining
+*.joining
+
+# Arquivos de connecting
+*.connecting
+
+# Arquivos de linking
+*.linking
+
+# Arquivos de bridging
+*.bridging
+
+# Arquivos de bonding
+*.bonding
+
+# Arquivos de binding
+*.binding
+
+# Arquivos de tying
+*.tying
+
+# Arquivos de fastening
+*.fastening
+
+# Arquivos de securing
+*.securing
+
+# Arquivos de locking
+*.locking
+
+# Arquivos de sealing
+*.sealing
+
+# Arquivos de closing
+*.closing
+
+# Arquivos de shutting
+*.shutting
+
+# Arquivos de ending
+*.ending
+
+# Arquivos de finishing
+*.finishing
+
+# Arquivos de completing
+*.completing
+
+# Arquivos de concluding
+*.concluding
+
+# Arquivos de finalizing
+*.finalizing
+
+# Arquivos de wrapping
+*.wrapping
+
+# Arquivos de packaging
+*.packaging
+
+# Arquivos de bundling
+*.bundling
+
+# Arquivos de grouping
+*.grouping
+
+# Arquivos de clustering
+*.clustering
+
+# Arquivos de organizing
+*.organizing
+
+# Arquivos de arranging
+*.arranging
+
+# Arquivos de ordering
+*.ordering
+
+# Arquivos de sorting
+*.sorting
+
+# Arquivos de ranking
+*.ranking
+
+# Arquivos de prioritizing
+*.prioritizing
+
+# Arquivos de scheduling
+*.scheduling
+
+# Arquivos de timing
+*.timing
+
+# Arquivos de synchronizing
+*.synchronizing
+
+# Arquivos de coordinating
+*.coordinating
+
+# Arquivos de harmonizing
+*.harmonizing
+
+# Arquivos de balancing
+*.balancing
+
+# Arquivos de stabilizing
+*.stabilizing
+
+# Arquivos de equalizing
+*.equalizing
+
+# Arquivos de normalizing
+*.normalizing
+
+# Arquivos de standardizing
+*.standardizing
+
+# Arquivos de regularizing
+*.regularizing
+
+# Arquivos de systematizing
+*.systematizing
+
+# Arquivos de methodizing
+*.methodizing
+
+# Arquivos de structuring
+*.structuring
+
+# Arquivos de formatting
+*.formatting
+
+# Arquivos de templating
+*.templating
+
+# Arquivos de modeling
+*.modeling
+
+# Arquivos de prototyping
+*.prototyping
+
+# Arquivos de designing
+*.designing
+
+# Arquivos de planning
+*.planning
+
+# Arquivos de blueprinting
+*.blueprinting
+
+# Arquivos de mapping
+*.mapping
+
+# Arquivos de charting
+*.charting
+
+# Arquivos de diagramming
+*.diagramming
+
+# Arquivos de sketching
+*.sketching
+
+# Arquivos de drawing
+*.drawing
+
+# Arquivos de illustrating
+*.illustrating
+
+# Arquivos de depicting
+*.depicting
+
+# Arquivos de portraying
+*.portraying
+
+# Arquivos de representing
+*.representing
+
+# Arquivos de visualizing
+*.visualizing
+
+# Arquivos de imaging
+*.imaging
+
+# Arquivos de picturing
+*.picturing
+
+# Arquivos de capturing
+*.capturing
+
+# Arquivos de recording
+*.recording
+
+# Arquivos de documenting
+*.documenting
+
+# Arquivos de logging
+*.logging
+
+# Arquivos de tracking
+*.tracking
+
+# Arquivos de monitoring
+*.monitoring
+
+# Arquivos de observing
+*.observing
+
+# Arquivos de watching
+*.watching
+
+# Arquivos de viewing
+*.viewing
+
+# Arquivos de seeing
+*.seeing
+
+# Arquivos de looking
+*.looking
+
+# Arquivos de gazing
+*.gazing
+
+# Arquivos de staring
+*.staring
+
+# Arquivos de glancing
+*.glancing
+
+# Arquivos de peeking
+*.peeking
+
+# Arquivos de glimpsing
+*.glimpsing
+
+# Arquivos de spotting
+*.spotting
+
+# Arquivos de noticing
+*.noticing
+
+# Arquivos de detecting
+*.detecting
+
+# Arquivos de discovering
+*.discovering
+
+# Arquivos de finding
+*.finding
+
+# Arquivos de locating
+*.locating

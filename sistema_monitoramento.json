@@ -1,0 +1,37 @@
+{
+  "ferramentas": {
+    "cloudwatch": "M\u00e9tricas AWS nativas",
+    "datadog": "APM e logs centralizados",
+    "sentry": "Error tracking",
+    "pingdom": "Uptime monitoring"
+  },
+  "alertas": [
+    {
+      "metrica": "CPU > 80%",
+      "acao": "Auto-scaling + Notifica\u00e7\u00e3o"
+    },
+    {
+      "metrica": "Lat\u00eancia > 2s",
+      "acao": "Investiga\u00e7\u00e3o autom\u00e1tica"
+    },
+    {
+      "metrica": "Error rate > 1%",
+      "acao": "Alerta cr\u00edtico"
+    },
+    {
+      "metrica": "Uptime < 99.9%",
+      "acao": "Escala\u00e7\u00e3o para on-call"
+    }
+  ],
+  "dashboards": [
+    "M\u00e9tricas de neg\u00f3cio",
+    "Performance da aplica\u00e7\u00e3o",
+    "Infraestrutura AWS",
+    "Experi\u00eancia do usu\u00e1rio"
+  ],
+  "sla": {
+    "uptime": "99.9%",
+    "latencia_p95": "< 2s",
+    "error_rate": "< 0.1%"
+  }
+}

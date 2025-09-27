@@ -1,0 +1,46 @@
+{
+  "escritorios_advocacia": {
+    "tier_1": [
+      "Machado Meyer",
+      "Pinheiro Neto",
+      "Tozzini Freire"
+    ],
+    "tier_2": [
+      "Escrit\u00f3rios regionais (50+ advogados)"
+    ],
+    "proposta": "Licen\u00e7a enterprise com desconto + co-marketing"
+  },
+  "consultorias_tributarias": {
+    "alvos": [
+      "KPMG",
+      "Deloitte",
+      "PwC",
+      "EY"
+    ],
+    "proposta": "Integra\u00e7\u00e3o com ferramentas internas"
+  },
+  "software_juridico": {
+    "alvos": [
+      "Projuris",
+      "Astrea",
+      "Themis"
+    ],
+    "proposta": "API integration + revenue share"
+  },
+  "universidades": {
+    "alvos": [
+      "USP Direito",
+      "FGV Direito",
+      "PUC"
+    ],
+    "proposta": "Licen\u00e7a acad\u00eamica gratuita + pesquisa"
+  },
+  "associacoes": {
+    "alvos": [
+      "OAB",
+      "CFC",
+      "AASP"
+    ],
+    "proposta": "Desconto para associados + eventos"
+  }
+}

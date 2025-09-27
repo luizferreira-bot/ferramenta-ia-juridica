@@ -1,0 +1,34 @@
+{
+  "etapas": [
+    {
+      "passo": 1,
+      "titulo": "Bem-vindo \u00e0 IA Jur\u00eddica!",
+      "descricao": "Vamos configurar sua conta em 3 minutos",
+      "acao": "tutorial_inicial"
+    },
+    {
+      "passo": 2,
+      "titulo": "Sua primeira busca",
+      "descricao": "Experimente perguntar sobre a Reforma Tribut\u00e1ria",
+      "exemplo": "Como funciona o IBS na reforma tribut\u00e1ria?",
+      "acao": "primeira_consulta"
+    },
+    {
+      "passo": 3,
+      "titulo": "Configure alertas",
+      "descricao": "Receba notifica\u00e7\u00f5es sobre mudan\u00e7as importantes",
+      "acao": "configurar_alertas"
+    },
+    {
+      "passo": 4,
+      "titulo": "Explore a API",
+      "descricao": "Integre com seus sistemas (planos Pro/Enterprise)",
+      "acao": "documentacao_api"
+    }
+  ],
+  "metricas": {
+    "taxa_conclusao_objetivo": 85,
+    "tempo_medio_onboarding": "8 minutos",
+    "primeira_consulta_24h": 92
+  }
+}

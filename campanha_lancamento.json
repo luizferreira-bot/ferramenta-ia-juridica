@@ -1,0 +1,34 @@
+{
+  "estrategia": "Lan\u00e7amento Beta Fechado \u2192 P\u00fablico Geral",
+  "fases": [
+    {
+      "fase": "Beta Fechado",
+      "duracao": "2 semanas",
+      "publico": "100 advogados/contadores selecionados",
+      "objetivo": "Feedback e ajustes",
+      "desconto": "50% nos primeiros 3 meses"
+    },
+    {
+      "fase": "Lan\u00e7amento P\u00fablico",
+      "duracao": "1 m\u00eas",
+      "publico": "Mercado geral",
+      "objetivo": "1000 usu\u00e1rios pagantes",
+      "desconto": "30% no primeiro m\u00eas"
+    }
+  ],
+  "canais": [
+    "LinkedIn (advogados/contadores)",
+    "Google Ads (palavras-chave jur\u00eddicas)",
+    "Parcerias com escrit\u00f3rios",
+    "Webinars sobre Reforma Tribut\u00e1ria",
+    "Content marketing (blog)",
+    "Email marketing"
+  ],
+  "investimento": {
+    "ads_digitais": 50000,
+    "content_marketing": 20000,
+    "eventos_webinars": 15000,
+    "parcerias": 10000,
+    "total": 95000
+  }
+}

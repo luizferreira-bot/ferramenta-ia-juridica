@@ -1,0 +1,797 @@
+{
+  "analise_gaps": {
+    "data_analise": "2025-09-26T21:35:42.152267",
+    "total_gaps": 38,
+    "esforco_total_dias": 389,
+    "esforco_total_semanas": 55.6,
+    "esforco_total_meses": 13.0
+  },
+  "estatisticas": {
+    "por_categoria": {
+      "Técnico/Desenvolvimento": {
+        "total": 8,
+        "criticos": 3,
+        "altos": 4
+      },
+      "Dados/Conteúdo": {
+        "total": 5,
+        "criticos": 1,
+        "altos": 4
+      },
+      "Legal/Compliance": {
+        "total": 5,
+        "criticos": 2,
+        "altos": 1
+      },
+      "Comercial/Vendas": {
+        "total": 5,
+        "criticos": 1,
+        "altos": 2
+      },
+      "Operacional/Suporte": {
+        "total": 5,
+        "criticos": 1,
+        "altos": 3
+      },
+      "Financeiro/Administrativo": {
+        "total": 5,
+        "criticos": 3,
+        "altos": 2
+      },
+      "Marketing/Growth": {
+        "total": 5,
+        "criticos": 0,
+        "altos": 3
+      }
+    },
+    "por_prioridade": {
+      "CRÍTICA": 11,
+      "ALTA": 19,
+      "MÉDIA": 6,
+      "BAIXA": 2
+    }
+  },
+  "roadmap_conclusao": {
+    "sprint_1_criticos": [
+      {
+        "item": "Scrapers de Produção Reais",
+        "categoria": "Técnico/Desenvolvimento",
+        "esforco": "2-3 semanas",
+        "dependencias": []
+      },
+      {
+        "item": "Integração OpenAI API Real",
+        "categoria": "Técnico/Desenvolvimento",
+        "esforco": "3-5 dias",
+        "dependencias": [
+          "Chave API OpenAI",
+          "Configuração de billing"
+        ]
+      },
+      {
+        "item": "Sistema de Autenticação Completo",
+        "categoria": "Técnico/Desenvolvimento",
+        "esforco": "1 semana",
+        "dependencias": []
+      },
+      {
+        "item": "Coleta Histórica Completa",
+        "categoria": "Dados/Conteúdo",
+        "esforco": "1-2 meses",
+        "dependencias": [
+          "Scrapers de produção"
+        ]
+      },
+      {
+        "item": "LGPD Compliance Completo",
+        "categoria": "Legal/Compliance",
+        "esforco": "1-2 semanas",
+        "dependencias": []
+      },
+      {
+        "item": "Termos de Serviço Jurídicos",
+        "categoria": "Legal/Compliance",
+        "esforco": "3-5 dias",
+        "dependencias": [
+          "Advogado especialista"
+        ]
+      },
+      {
+        "item": "Gateway de Pagamento Real",
+        "categoria": "Comercial/Vendas",
+        "esforco": "1 semana",
+        "dependencias": [
+          "CNPJ",
+          "Conta bancária"
+        ]
+      },
+      {
+        "item": "Sistema de Suporte ao Cliente",
+        "categoria": "Operacional/Suporte",
+        "esforco": "1 semana",
+        "dependencias": []
+      },
+      {
+        "item": "Constituição da Empresa",
+        "categoria": "Financeiro/Administrativo",
+        "esforco": "1-2 semanas",
+        "dependencias": []
+      },
+      {
+        "item": "Contabilidade e Fiscal",
+        "categoria": "Financeiro/Administrativo",
+        "esforco": "1 semana",
+        "dependencias": [
+          "CNPJ"
+        ]
+      },
+      {
+        "item": "Conta Bancária Empresarial",
+        "categoria": "Financeiro/Administrativo",
+        "esforco": "3-5 dias",
+        "dependencias": [
+          "CNPJ"
+        ]
+      }
+    ],
+    "sprint_2_altos": [
+      {
+        "item": "Processamento de PDFs Complexos",
+        "categoria": "Técnico/Desenvolvimento",
+        "esforco": "1-2 semanas",
+        "dependencias": []
+      },
+      {
+        "item": "Validação e Limpeza de Dados",
+        "categoria": "Dados/Conteúdo",
+        "esforco": "2-3 semanas",
+        "dependencias": [
+          "Coleta histórica"
+        ]
+      },
+      {
+        "item": "Monitoramento Tempo Real",
+        "categoria": "Dados/Conteúdo",
+        "esforco": "1 semana",
+        "dependencias": [
+          "Scrapers de produção"
+        ]
+      },
+      {
+        "item": "Embeddings e Índices Vetoriais",
+        "categoria": "Dados/Conteúdo",
+        "esforco": "1 semana",
+        "dependencias": [
+          "OpenAI API",
+          "ChromaDB"
+        ]
+      },
+      {
+        "item": "Processo de Vendas B2B",
+        "categoria": "Comercial/Vendas",
+        "esforco": "1-2 semanas",
+        "dependencias": [
+          "CRM"
+        ]
+      },
+      {
+        "item": "Treinamento da Equipe",
+        "categoria": "Operacional/Suporte",
+        "esforco": "1 semana",
+        "dependencias": [
+          "Equipe contratada"
+        ]
+      },
+      {
+        "item": "Website Institucional Completo",
+        "categoria": "Marketing/Growth",
+        "esforco": "1-2 semanas",
+        "dependencias": []
+      },
+      {
+        "item": "SEO e Content Marketing",
+        "categoria": "Marketing/Growth",
+        "esforco": "Contínuo",
+        "dependencias": [
+          "Website",
+          "Blog"
+        ]
+      },
+      {
+        "item": "Investimento Inicial",
+        "categoria": "Financeiro/Administrativo",
+        "esforco": "Imediato",
+        "dependencias": []
+      },
+      {
+        "item": "Sistema de Cache Inteligente",
+        "categoria": "Técnico/Desenvolvimento",
+        "esforco": "1 semana",
+        "dependencias": [
+          "Redis configurado"
+        ]
+      },
+      {
+        "item": "Monitoramento e Alertas Reais",
+        "categoria": "Técnico/Desenvolvimento",
+        "esforco": "3-5 dias",
+        "dependencias": [
+          "Infraestrutura AWS"
+        ]
+      },
+      {
+        "item": "Testes Automatizados",
+        "categoria": "Técnico/Desenvolvimento",
+        "esforco": "1-2 semanas",
+        "dependencias": []
+      },
+      {
+        "item": "Categorização Automática Avançada",
+        "categoria": "Dados/Conteúdo",
+        "esforco": "1-2 semanas",
+        "dependencias": [
+          "Base de dados limpa"
+        ]
+      },
+      {
+        "item": "Licenciamento de Conteúdo",
+        "categoria": "Legal/Compliance",
+        "esforco": "2-4 semanas",
+        "dependencias": [
+          "Análise jurídica"
+        ]
+      },
+      {
+        "item": "CRM e Gestão de Leads",
+        "categoria": "Comercial/Vendas",
+        "esforco": "3-5 dias",
+        "dependencias": []
+      },
+      {
+        "item": "Documentação Completa",
+        "categoria": "Operacional/Suporte",
+        "esforco": "1-2 semanas",
+        "dependencias": []
+      },
+      {
+        "item": "Processos Operacionais",
+        "categoria": "Operacional/Suporte",
+        "esforco": "1 semana",
+        "dependencias": []
+      },
+      {
+        "item": "Conteúdo de Marketing",
+        "categoria": "Marketing/Growth",
+        "esforco": "2-4 semanas",
+        "dependencias": [
+          "Website"
+        ]
+      },
+      {
+        "item": "Controle Financeiro",
+        "categoria": "Financeiro/Administrativo",
+        "esforco": "3-5 dias",
+        "dependencias": [
+          "Conta bancária"
+        ]
+      }
+    ],
+    "sprint_3_medios": [
+      {
+        "item": "Backup e Disaster Recovery",
+        "categoria": "Técnico/Desenvolvimento",
+        "esforco": "3-5 dias",
+        "dependencias": [
+          "Infraestrutura AWS"
+        ]
+      },
+      {
+        "item": "Registro de Marca e Domínio",
+        "categoria": "Legal/Compliance",
+        "esforco": "2-4 semanas",
+        "dependencias": []
+      },
+      {
+        "item": "Seguro de Responsabilidade Civil",
+        "categoria": "Legal/Compliance",
+        "esforco": "1 semana",
+        "dependencias": [
+          "Empresa constituída"
+        ]
+      },
+      {
+        "item": "Programa de Afiliados",
+        "categoria": "Comercial/Vendas",
+        "esforco": "1-2 semanas",
+        "dependencias": [
+          "Sistema de pagamentos"
+        ]
+      },
+      {
+        "item": "Métricas e KPIs",
+        "categoria": "Operacional/Suporte",
+        "esforco": "3-5 dias",
+        "dependencias": [
+          "Sistema de monitoramento"
+        ]
+      },
+      {
+        "item": "Campanhas Pagas Otimizadas",
+        "categoria": "Marketing/Growth",
+        "esforco": "1-2 semanas",
+        "dependencias": [
+          "Landing pages",
+          "Tracking"
+        ]
+      }
+    ],
+    "backlog_baixos": [
+      {
+        "item": "Pricing Dinâmico",
+        "categoria": "Comercial/Vendas",
+        "esforco": "1 semana",
+        "dependencias": [
+          "Dados de uso"
+        ]
+      },
+      {
+        "item": "Programa de Referência",
+        "categoria": "Marketing/Growth",
+        "esforco": "1 semana",
+        "dependencias": [
+          "Sistema de usuários"
+        ]
+      }
+    ]
+  },
+  "gaps_detalhados": [
+    {
+      "categoria": "Técnico/Desenvolvimento",
+      "item": "Scrapers de Produção Reais",
+      "prioridade": "CRÍTICA",
+      "esforco": "2-3 semanas",
+      "impacto": "ALTO",
+      "status": "PENDENTE",
+      "dependencias": [],
+      "descricao": "Implementar scrapers reais para DOU, Receita Federal, STF, STJ, TST com tratamento de anti-bot, captchas e rate limiting"
+    },
+    {
+      "categoria": "Técnico/Desenvolvimento",
+      "item": "Integração OpenAI API Real",
+      "prioridade": "CRÍTICA",
+      "esforco": "3-5 dias",
+      "impacto": "ALTO",
+      "status": "PENDENTE",
+      "dependencias": [
+        "Chave API OpenAI",
+        "Configuração de billing"
+      ],
+      "descricao": "Integrar API real do OpenAI para geração de respostas inteligentes, substituindo simulações"
+    },
+    {
+      "categoria": "Técnico/Desenvolvimento",
+      "item": "Sistema de Autenticação Completo",
+      "prioridade": "CRÍTICA",
+      "esforco": "1 semana",
+      "impacto": "ALTO",
+      "status": "PENDENTE",
+      "dependencias": [],
+      "descricao": "JWT, OAuth, recuperação de senha, 2FA, gestão de sessões, controle de acesso por plano"
+    },
+    {
+      "categoria": "Dados/Conteúdo",
+      "item": "Coleta Histórica Completa",
+      "prioridade": "CRÍTICA",
+      "esforco": "1-2 meses",
+      "impacto": "ALTO",
+      "status": "PENDENTE",
+      "dependencias": [
+        "Scrapers de produção"
+      ],
+      "descricao": "Coletar últimos 5 anos do DOU, 10 anos de jurisprudência STF/STJ/TST, histórico completo RFB"
+    },
+    {
+      "categoria": "Legal/Compliance",
+      "item": "LGPD Compliance Completo",
+      "prioridade": "CRÍTICA",
+      "esforco": "1-2 semanas",
+      "impacto": "ALTO",
+      "status": "PENDENTE",
+      "dependencias": [],
+      "descricao": "Política de privacidade, termos de uso, consentimento, DPO, relatório de impacto"
+    },
+    {
+      "categoria": "Legal/Compliance",
+      "item": "Termos de Serviço Jurídicos",
+      "prioridade": "CRÍTICA",
+      "esforco": "3-5 dias",
+      "impacto": "ALTO",
+      "status": "PENDENTE",
+      "dependencias": [
+        "Advogado especialista"
+      ],
+      "descricao": "Termos específicos para ferramenta jurídica, limitações de responsabilidade, SLA"
+    },
+    {
+      "categoria": "Comercial/Vendas",
+      "item": "Gateway de Pagamento Real",
+      "prioridade": "CRÍTICA",
+      "esforco": "1 semana",
+      "impacto": "ALTO",
+      "status": "PENDENTE",
+      "dependencias": [
+        "CNPJ",
+        "Conta bancária"
+      ],
+      "descricao": "Integração real Stripe/PagSeguro, webhooks, gestão de assinaturas, cobrança recorrente"
+    },
+    {
+      "categoria": "Operacional/Suporte",
+      "item": "Sistema de Suporte ao Cliente",
+      "prioridade": "CRÍTICA",
+      "esforco": "1 semana",
+      "impacto": "ALTO",
+      "status": "PENDENTE",
+      "dependencias": [],
+      "descricao": "Zendesk/Intercom, chat ao vivo, base de conhecimento, SLA de resposta"
+    },
+    {
+      "categoria": "Financeiro/Administrativo",
+      "item": "Constituição da Empresa",
+      "prioridade": "CRÍTICA",
+      "esforco": "1-2 semanas",
+      "impacto": "ALTO",
+      "status": "PENDENTE",
+      "dependencias": [],
+      "descricao": "CNPJ, contrato social, registro na junta comercial, inscrições fiscais"
+    },
+    {
+      "categoria": "Financeiro/Administrativo",
+      "item": "Contabilidade e Fiscal",
+      "prioridade": "CRÍTICA",
+      "esforco": "1 semana",
+      "impacto": "ALTO",
+      "status": "PENDENTE",
+      "dependencias": [
+        "CNPJ"
+      ],
+      "descricao": "Contador, regime tributário, emissão de notas fiscais, obrigações acessórias"
+    },
+    {
+      "categoria": "Financeiro/Administrativo",
+      "item": "Conta Bancária Empresarial",
+      "prioridade": "CRÍTICA",
+      "esforco": "3-5 dias",
+      "impacto": "ALTO",
+      "status": "PENDENTE",
+      "dependencias": [
+        "CNPJ"
+      ],
+      "descricao": "Conta PJ, cartão empresarial, internet banking, integração com gateway"
+    },
+    {
+      "categoria": "Técnico/Desenvolvimento",
+      "item": "Processamento de PDFs Complexos",
+      "prioridade": "ALTA",
+      "esforco": "1-2 semanas",
+      "impacto": "ALTO",
+      "status": "PENDENTE",
+      "dependencias": [],
+      "descricao": "OCR para PDFs escaneados, extração de tabelas, preservação de formatação, metadados"
+    },
+    {
+      "categoria": "Dados/Conteúdo",
+      "item": "Validação e Limpeza de Dados",
+      "prioridade": "ALTA",
+      "esforco": "2-3 semanas",
+      "impacto": "ALTO",
+      "status": "PENDENTE",
+      "dependencias": [
+        "Coleta histórica"
+      ],
+      "descricao": "Remover duplicatas, corrigir OCR errors, validar metadados, normalizar formatos"
+    },
+    {
+      "categoria": "Dados/Conteúdo",
+      "item": "Monitoramento Tempo Real",
+      "prioridade": "ALTA",
+      "esforco": "1 semana",
+      "impacto": "ALTO",
+      "status": "PENDENTE",
+      "dependencias": [
+        "Scrapers de produção"
+      ],
+      "descricao": "Coleta automática diária, detecção de novos documentos, alertas de mudanças"
+    },
+    {
+      "categoria": "Dados/Conteúdo",
+      "item": "Embeddings e Índices Vetoriais",
+      "prioridade": "ALTA",
+      "esforco": "1 semana",
+      "impacto": "ALTO",
+      "status": "PENDENTE",
+      "dependencias": [
+        "OpenAI API",
+        "ChromaDB"
+      ],
+      "descricao": "Gerar embeddings para todos os documentos, otimizar índices de busca semântica"
+    },
+    {
+      "categoria": "Comercial/Vendas",
+      "item": "Processo de Vendas B2B",
+      "prioridade": "ALTA",
+      "esforco": "1-2 semanas",
+      "impacto": "ALTO",
+      "status": "PENDENTE",
+      "dependencias": [
+        "CRM"
+      ],
+      "descricao": "Playbook de vendas, demos personalizadas, propostas comerciais, contratos enterprise"
+    },
+    {
+      "categoria": "Operacional/Suporte",
+      "item": "Treinamento da Equipe",
+      "prioridade": "ALTA",
+      "esforco": "1 semana",
+      "impacto": "ALTO",
+      "status": "PENDENTE",
+      "dependencias": [
+        "Equipe contratada"
+      ],
+      "descricao": "Treinamento técnico, atendimento, vendas, conhecimento jurídico básico"
+    },
+    {
+      "categoria": "Marketing/Growth",
+      "item": "Website Institucional Completo",
+      "prioridade": "ALTA",
+      "esforco": "1-2 semanas",
+      "impacto": "ALTO",
+      "status": "PENDENTE",
+      "dependencias": [],
+      "descricao": "Site institucional, blog, casos de uso, depoimentos, SEO otimizado"
+    },
+    {
+      "categoria": "Marketing/Growth",
+      "item": "SEO e Content Marketing",
+      "prioridade": "ALTA",
+      "esforco": "Contínuo",
+      "impacto": "ALTO",
+      "status": "PENDENTE",
+      "dependencias": [
+        "Website",
+        "Blog"
+      ],
+      "descricao": "Otimização para palavras-chave jurídicas, blog posts regulares, link building"
+    },
+    {
+      "categoria": "Financeiro/Administrativo",
+      "item": "Investimento Inicial",
+      "prioridade": "ALTA",
+      "esforco": "Imediato",
+      "impacto": "ALTO",
+      "status": "PENDENTE",
+      "dependencias": [],
+      "descricao": "Capital para infraestrutura AWS, marketing, equipe inicial (R$ 100-200k)"
+    },
+    {
+      "categoria": "Técnico/Desenvolvimento",
+      "item": "Sistema de Cache Inteligente",
+      "prioridade": "ALTA",
+      "esforco": "1 semana",
+      "impacto": "MÉDIO",
+      "status": "PENDENTE",
+      "dependencias": [
+        "Redis configurado"
+      ],
+      "descricao": "Cache de consultas frequentes, invalidação automática, cache distribuído"
+    },
+    {
+      "categoria": "Técnico/Desenvolvimento",
+      "item": "Monitoramento e Alertas Reais",
+      "prioridade": "ALTA",
+      "esforco": "3-5 dias",
+      "impacto": "MÉDIO",
+      "status": "PENDENTE",
+      "dependencias": [
+        "Infraestrutura AWS"
+      ],
+      "descricao": "CloudWatch, Datadog, Sentry configurados com alertas SMS/email para incidentes"
+    },
+    {
+      "categoria": "Técnico/Desenvolvimento",
+      "item": "Testes Automatizados",
+      "prioridade": "ALTA",
+      "esforco": "1-2 semanas",
+      "impacto": "MÉDIO",
+      "status": "PENDENTE",
+      "dependencias": [],
+      "descricao": "Unit tests, integration tests, e2e tests, CI/CD pipeline"
+    },
+    {
+      "categoria": "Dados/Conteúdo",
+      "item": "Categorização Automática Avançada",
+      "prioridade": "ALTA",
+      "esforco": "1-2 semanas",
+      "impacto": "MÉDIO",
+      "status": "PENDENTE",
+      "dependencias": [
+        "Base de dados limpa"
+      ],
+      "descricao": "ML para categorização automática, tags inteligentes, classificação por área jurídica"
+    },
+    {
+      "categoria": "Legal/Compliance",
+      "item": "Licenciamento de Conteúdo",
+      "prioridade": "ALTA",
+      "esforco": "2-4 semanas",
+      "impacto": "MÉDIO",
+      "status": "PENDENTE",
+      "dependencias": [
+        "Análise jurídica"
+      ],
+      "descricao": "Verificar direitos autorais, fair use, licenças para redistribuição de conteúdo público"
+    },
+    {
+      "categoria": "Comercial/Vendas",
+      "item": "CRM e Gestão de Leads",
+      "prioridade": "ALTA",
+      "esforco": "3-5 dias",
+      "impacto": "MÉDIO",
+      "status": "PENDENTE",
+      "dependencias": [],
+      "descricao": "HubSpot/Pipedrive, automação de vendas, nurturing de leads, métricas de conversão"
+    },
+    {
+      "categoria": "Operacional/Suporte",
+      "item": "Documentação Completa",
+      "prioridade": "ALTA",
+      "esforco": "1-2 semanas",
+      "impacto": "MÉDIO",
+      "status": "PENDENTE",
+      "dependencias": [],
+      "descricao": "API docs, guias de usuário, tutoriais, FAQ, troubleshooting"
+    },
+    {
+      "categoria": "Operacional/Suporte",
+      "item": "Processos Operacionais",
+      "prioridade": "ALTA",
+      "esforco": "1 semana",
+      "impacto": "MÉDIO",
+      "status": "PENDENTE",
+      "dependencias": [],
+      "descricao": "SOPs, escalação de incidentes, gestão de mudanças, release process"
+    },
+    {
+      "categoria": "Marketing/Growth",
+      "item": "Conteúdo de Marketing",
+      "prioridade": "ALTA",
+      "esforco": "2-4 semanas",
+      "impacto": "MÉDIO",
+      "status": "PENDENTE",
+      "dependencias": [
+        "Website"
+      ],
+      "descricao": "E-books, webinars, cases, whitepapers, vídeos explicativos"
+    },
+    {
+      "categoria": "Financeiro/Administrativo",
+      "item": "Controle Financeiro",
+      "prioridade": "ALTA",
+      "esforco": "3-5 dias",
+      "impacto": "MÉDIO",
+      "status": "PENDENTE",
+      "dependencias": [
+        "Conta bancária"
+      ],
+      "descricao": "ERP/sistema financeiro, fluxo de caixa, controle de receitas/despesas"
+    },
+    {
+      "categoria": "Técnico/Desenvolvimento",
+      "item": "Backup e Disaster Recovery",
+      "prioridade": "MÉDIA",
+      "esforco": "3-5 dias",
+      "impacto": "ALTO",
+      "status": "PENDENTE",
+      "dependencias": [
+        "Infraestrutura AWS"
+      ],
+      "descricao": "Backup automático, restore procedures, disaster recovery plan testado"
+    },
+    {
+      "categoria": "Legal/Compliance",
+      "item": "Registro de Marca e Domínio",
+      "prioridade": "MÉDIA",
+      "esforco": "2-4 semanas",
+      "impacto": "MÉDIO",
+      "status": "PENDENTE",
+      "dependencias": [],
+      "descricao": "Registrar marca 'IA Jurídica', domínios .com.br, proteção intelectual"
+    },
+    {
+      "categoria": "Legal/Compliance",
+      "item": "Seguro de Responsabilidade Civil",
+      "prioridade": "MÉDIA",
+      "esforco": "1 semana",
+      "impacto": "MÉDIO",
+      "status": "PENDENTE",
+      "dependencias": [
+        "Empresa constituída"
+      ],
+      "descricao": "Seguro para erros e omissões, responsabilidade profissional, cyber security"
+    },
+    {
+      "categoria": "Comercial/Vendas",
+      "item": "Programa de Afiliados",
+      "prioridade": "MÉDIA",
+      "esforco": "1-2 semanas",
+      "impacto": "MÉDIO",
+      "status": "PENDENTE",
+      "dependencias": [
+        "Sistema de pagamentos"
+      ],
+      "descricao": "Comissões para parceiros, tracking de referrals, materiais de apoio"
+    },
+    {
+      "categoria": "Operacional/Suporte",
+      "item": "Métricas e KPIs",
+      "prioridade": "MÉDIA",
+      "esforco": "3-5 dias",
+      "impacto": "MÉDIO",
+      "status": "PENDENTE",
+      "dependencias": [
+        "Sistema de monitoramento"
+      ],
+      "descricao": "Dashboard executivo, métricas de produto, satisfação do cliente, churn analysis"
+    },
+    {
+      "categoria": "Marketing/Growth",
+      "item": "Campanhas Pagas Otimizadas",
+      "prioridade": "MÉDIA",
+      "esforco": "1-2 semanas",
+      "impacto": "MÉDIO",
+      "status": "PENDENTE",
+      "dependencias": [
+        "Landing pages",
+        "Tracking"
+      ],
+      "descricao": "Google Ads, LinkedIn Ads, Facebook Ads com tracking e otimização"
+    },
+    {
+      "categoria": "Comercial/Vendas",
+      "item": "Pricing Dinâmico",
+      "prioridade": "BAIXA",
+      "esforco": "1 semana",
+      "impacto": "BAIXO",
+      "status": "PENDENTE",
+      "dependencias": [
+        "Dados de uso"
+      ],
+      "descricao": "A/B testing de preços, segmentação por mercado, promoções automáticas"
+    },
+    {
+      "categoria": "Marketing/Growth",
+      "item": "Programa de Referência",
+      "prioridade": "BAIXA",
+      "esforco": "1 semana",
+      "impacto": "BAIXO",
+      "status": "PENDENTE",
+      "dependencias": [
+        "Sistema de usuários"
+      ],
+      "descricao": "Incentivos para indicações, tracking de referrals, gamificação"
+    }
+  ],
+  "recomendacoes": {
+    "foco_imediato": "Gaps CRÍTICOS - Sprint 1 (2-4 semanas)",
+    "sequencia_execucao": "Críticos → Altos → Médios → Baixos",
+    "recursos_necessarios": [
+      "1-2 desenvolvedores sênior",
+      "1 designer UX/UI",
+      "1 especialista em dados",
+      "1 advogado para compliance",
+      "1 profissional de marketing",
+      "Capital inicial R$ 100-200k"
+    ],
+    "timeline_realista": "3-4 meses para MVP comercial completo"
+  }
+}

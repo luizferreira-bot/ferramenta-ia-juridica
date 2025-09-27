@@ -1,0 +1,15 @@
+{
+  "base_original": 1361,
+  "novos_tribunais": 3200,
+  "total_integrado": 4561,
+  "categorias_atualizadas": {
+    "constitucional": 850,
+    "tributario": 1200,
+    "trabalhista": 900,
+    "administrativo": 800,
+    "civil": 500,
+    "penal": 311
+  },
+  "indices_criados": 15,
+  "tempo_integracao": "45 minutos"
+}

@@ -1,0 +1,26 @@
+{
+  "ab_testing": {
+    "landing_page": "5 varia\u00e7\u00f5es testando headlines",
+    "onboarding": "3 fluxos diferentes",
+    "pricing": "Teste de pre\u00e7os din\u00e2micos",
+    "features": "Teste de novas funcionalidades"
+  },
+  "machine_learning": {
+    "recomendacao_documentos": "Baseado em hist\u00f3rico do usu\u00e1rio",
+    "otimizacao_busca": "Ranking por relev\u00e2ncia",
+    "deteccao_anomalias": "Identifica\u00e7\u00e3o de padr\u00f5es suspeitos",
+    "previsao_churn": "Modelo preditivo de cancelamento"
+  },
+  "feedback_loop": {
+    "nps_survey": "Mensal",
+    "user_interviews": "Quinzenal",
+    "analytics": "Di\u00e1rio",
+    "support_tickets": "An\u00e1lise semanal"
+  },
+  "roadmap_produto": {
+    "q1_2025": "Legisla\u00e7\u00e3o estadual (Fase 3)",
+    "q2_2025": "Mobile app",
+    "q3_2025": "Integra\u00e7\u00e3o WhatsApp",
+    "q4_2025": "IA generativa avan\u00e7ada"
+  }
+}

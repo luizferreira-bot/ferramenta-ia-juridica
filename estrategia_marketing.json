@@ -1,0 +1,36 @@
+{
+  "seo": {
+    "palavras_chave": [
+      "reforma tribut\u00e1ria 2024",
+      "consulta jur\u00eddica IA",
+      "legisla\u00e7\u00e3o brasileira",
+      "busca jurisprud\u00eancia",
+      "IBS CBS reforma"
+    ],
+    "content_strategy": "Blog semanal + Guias t\u00e9cnicos",
+    "meta_objetivo": "Top 3 no Google para palavras-chave principais"
+  },
+  "google_ads": {
+    "budget_mensal": 30000,
+    "campanhas": [
+      "Reforma Tribut\u00e1ria",
+      "Advogados Tributaristas",
+      "Contadores",
+      "Escrit\u00f3rios de Advocacia"
+    ],
+    "cpc_medio": 15,
+    "conversao_objetivo": 5
+  },
+  "linkedin": {
+    "budget_mensal": 15000,
+    "publico": "Advogados, Contadores, CFOs",
+    "formato": "Sponsored content + InMail",
+    "objetivo": "Lead generation"
+  },
+  "content_marketing": {
+    "blog_posts": "3 por semana",
+    "webinars": "1 por m\u00eas",
+    "ebooks": "1 por trimestre",
+    "casos_uso": "Semanais"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "gateway": "Stripe + PagSeguro",
+  "moedas": [
+    "BRL"
+  ],
+  "metodos": [
+    "cartao_credito",
+    "pix",
+    "boleto"
+  ],
+  "planos": {
+    "basico": {
+      "valor": 97,
+      "periodo": "mensal",
+      "trial": 7
+    },
+    "profissional": {
+      "valor": 297,
+      "periodo": "mensal",
+      "trial": 14
+    },
+    "enterprise": {
+      "valor": 997,
+      "periodo": "mensal",
+      "trial": 30
+    }
+  },
+  "webhooks": [
+    "pagamento_aprovado",
+    "assinatura_cancelada",
+    "falha_cobranca"
+  ],
+  "seguranca": [
+    "PCI_DSS",
+    "SSL",
+    "tokenizacao"
+  ]
+}

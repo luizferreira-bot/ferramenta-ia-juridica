@@ -1,0 +1,29 @@
+{
+  "metricas_negocio": [
+    "usuarios_ativos",
+    "receita_mensal",
+    "churn_rate",
+    "ltv_usuario",
+    "cac_custo_aquisicao"
+  ],
+  "metricas_produto": [
+    "consultas_por_dia",
+    "tempo_resposta_medio",
+    "taxa_satisfacao",
+    "features_mais_usadas",
+    "documentos_mais_consultados"
+  ],
+  "metricas_tecnicas": [
+    "uptime_sistema",
+    "latencia_api",
+    "erro_rate",
+    "throughput",
+    "uso_recursos"
+  ],
+  "alertas": [
+    "queda_performance",
+    "pico_usuarios",
+    "erro_critico",
+    "limite_recursos"
+  ]
+}

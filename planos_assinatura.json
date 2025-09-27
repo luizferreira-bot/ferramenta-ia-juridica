@@ -1,0 +1,52 @@
+{
+  "basico": {
+    "nome": "B\u00e1sico",
+    "preco": 97,
+    "features": [
+      "Busca inteligente por IA",
+      "4.561 documentos jur\u00eddicos",
+      "Monitoramento Reforma Tribut\u00e1ria",
+      "100 consultas por m\u00eas",
+      "Suporte por email"
+    ],
+    "limites": {
+      "consultas_mes": 100,
+      "api_calls": 0,
+      "usuarios": 1
+    }
+  },
+  "profissional": {
+    "nome": "Profissional",
+    "preco": 297,
+    "features": [
+      "Tudo do plano B\u00e1sico",
+      "API REST completa",
+      "Consultas ilimitadas",
+      "Alertas autom\u00e1ticos",
+      "Suporte priorit\u00e1rio",
+      "Relat\u00f3rios avan\u00e7ados"
+    ],
+    "limites": {
+      "consultas_mes": "ilimitado",
+      "api_calls": 10000,
+      "usuarios": 5
+    }
+  },
+  "enterprise": {
+    "nome": "Enterprise",
+    "preco": 997,
+    "features": [
+      "Tudo do plano Profissional",
+      "Volume ilimitado",
+      "Integra\u00e7\u00e3o customizada",
+      "Suporte dedicado",
+      "SLA 99.9%",
+      "Treinamento da equipe"
+    ],
+    "limites": {
+      "consultas_mes": "ilimitado",
+      "api_calls": "ilimitado",
+      "usuarios": "ilimitado"
+    }
+  }
+}

@@ -1,0 +1,473 @@
+{
+  "plano_coleta_massiva": {
+    "objetivo": "Coletar 375.000+ documentos históricos + 700 docs/dia",
+    "data_criacao": "2025-09-26T21:54:47.337313",
+    "timeline_total": "12 semanas implementação + coleta contínua",
+    "investimento_total": 53400
+  },
+  "fontes_prioritarias": [
+    {
+      "nome": "Diário Oficial da União (DOU)",
+      "url_base": "https://www.in.gov.br/consulta",
+      "prioridade": 1,
+      "estimativa_docs": 150000,
+      "desafios": [
+        "JavaScript rendering necessário",
+        "Rate limiting agressivo",
+        "Captcha ocasional",
+        "Estrutura HTML complexa",
+        "PDFs embarcados"
+      ],
+      "estrategia": "Selenium + BeautifulSoup + Proxy rotation"
+    },
+    {
+      "nome": "Receita Federal do Brasil",
+      "url_base": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/legislacao",
+      "prioridade": 1,
+      "estimativa_docs": 25000,
+      "desafios": [
+        "Múltiplas seções (IN, AD, SC, PN)",
+        "PDFs com OCR necessário",
+        "Estrutura de navegação complexa",
+        "Metadados inconsistentes"
+      ],
+      "estrategia": "Scrapy + PDF processing + OCR"
+    },
+    {
+      "nome": "Supremo Tribunal Federal (STF)",
+      "url_base": "https://portal.stf.jus.br/jurisprudencia/",
+      "prioridade": 2,
+      "estimativa_docs": 50000,
+      "desafios": [
+        "Sistema de busca complexo",
+        "Paginação dinâmica",
+        "Documentos em PDF",
+        "Metadados ricos (relator, classe, etc.)"
+      ],
+      "estrategia": "API calls + Selenium para navegação"
+    },
+    {
+      "nome": "Superior Tribunal de Justiça (STJ)",
+      "url_base": "https://www.stj.jus.br/jurisprudencia/",
+      "prioridade": 2,
+      "estimativa_docs": 60000,
+      "desafios": [
+        "Sistema próprio de busca",
+        "Múltiplas turmas e seções",
+        "Documentos históricos",
+        "Formatação inconsistente"
+      ],
+      "estrategia": "Scrapy + custom parsers"
+    },
+    {
+      "nome": "Tribunal Superior do Trabalho (TST)",
+      "url_base": "https://www.tst.jus.br/jurisprudencia/",
+      "prioridade": 2,
+      "estimativa_docs": 40000,
+      "desafios": [
+        "Orientações jurisprudenciais",
+        "Súmulas específicas",
+        "Precedentes normativos",
+        "Estrutura única"
+      ],
+      "estrategia": "Scrapy + specialized parsers"
+    },
+    {
+      "nome": "Conselho Nacional de Justiça (CNJ)",
+      "url_base": "https://www.cnj.jus.br/atos-normativos/",
+      "prioridade": 3,
+      "estimativa_docs": 15000,
+      "desafios": [
+        "Atos normativos diversos",
+        "Resoluções e recomendações",
+        "Provimentos",
+        "Estrutura administrativa"
+      ],
+      "estrategia": "Scrapy + document classification"
+    },
+    {
+      "nome": "Banco Central do Brasil",
+      "url_base": "https://www.bcb.gov.br/estabilidadefinanceira/buscanormas",
+      "prioridade": 3,
+      "estimativa_docs": 20000,
+      "desafios": [
+        "Circulares e resoluções",
+        "Comunicados",
+        "Sistema de busca próprio",
+        "Numeração específica"
+      ],
+      "estrategia": "API + web scraping híbrido"
+    },
+    {
+      "nome": "Comissão de Valores Mobiliários (CVM)",
+      "url_base": "https://www.gov.br/cvm/pt-br/acesso-a-informacao-cvm/legislacao",
+      "prioridade": 3,
+      "estimativa_docs": 12000,
+      "desafios": [
+        "Instruções CVM",
+        "Deliberações",
+        "Pareceres de orientação",
+        "Estrutura regulatória"
+      ],
+      "estrategia": "Scrapy + regulatory parser"
+    }
+  ],
+  "infraestrutura": {
+    "servidores_coleta": {
+      "tipo": "AWS EC2 c5.2xlarge",
+      "quantidade": 4,
+      "especificacoes": {
+        "cpu": "8 vCPUs",
+        "memoria": "16 GB RAM",
+        "armazenamento": "500 GB SSD",
+        "rede": "Up to 10 Gbps"
+      },
+      "custo_mensal": 1200,
+      "finalidade": "Scrapers paralelos + processamento"
+    },
+    "proxy_infrastructure": {
+      "servico": "Bright Data / Oxylabs",
+      "ips_simultaneos": 100,
+      "rotacao": "Por request",
+      "localizacao": "Brasil + Global",
+      "custo_mensal": 800,
+      "finalidade": "Evitar bloqueios e rate limiting"
+    },
+    "captcha_solving": {
+      "servico": "2captcha / Anti-Captcha",
+      "volume_estimado": "1000 captchas/dia",
+      "custo_mensal": 300,
+      "finalidade": "Resolver captchas automaticamente"
+    },
+    "armazenamento": {
+      "s3_raw_documents": {
+        "tipo": "AWS S3 Standard",
+        "capacidade": "2 TB",
+        "custo_mensal": 200,
+        "finalidade": "Documentos originais (PDFs, HTMLs)"
+      },
+      "rds_metadata": {
+        "tipo": "AWS RDS PostgreSQL r6g.xlarge",
+        "especificacoes": "4 vCPUs, 32 GB RAM",
+        "armazenamento": "1 TB SSD",
+        "custo_mensal": 600,
+        "finalidade": "Metadados estruturados"
+      },
+      "elasticsearch": {
+        "tipo": "AWS OpenSearch m6g.large.search",
+        "nodes": 3,
+        "custo_mensal": 900,
+        "finalidade": "Busca full-text e analytics"
+      }
+    },
+    "processamento": {
+      "ocr_service": {
+        "servico": "AWS Textract",
+        "volume_estimado": "10000 páginas/dia",
+        "custo_mensal": 500,
+        "finalidade": "OCR de PDFs escaneados"
+      },
+      "nlp_processing": {
+        "servico": "OpenAI API + local models",
+        "volume_estimado": "100000 requests/dia",
+        "custo_mensal": 3000,
+        "finalidade": "Categorização e embeddings"
+      }
+    },
+    "monitoramento": {
+      "servicos": [
+        "CloudWatch",
+        "Datadog",
+        "Sentry"
+      ],
+      "custo_mensal": 400,
+      "finalidade": "Monitoramento 24/7 dos scrapers"
+    },
+    "custo_total_mensal": 8900
+  },
+  "cronograma": {
+    "fase_1_setup": {
+      "duracao": "1 semana",
+      "atividades": [
+        "Setup da infraestrutura AWS",
+        "Configuração de proxies e captcha solving",
+        "Setup do ambiente de desenvolvimento",
+        "Configuração de monitoramento básico"
+      ],
+      "entregaveis": [
+        "Servidores EC2 operacionais",
+        "Proxy rotation funcionando",
+        "Pipeline de dados básico",
+        "Monitoramento ativo"
+      ],
+      "recursos": "1 DevOps + 1 Dev Sênior"
+    },
+    "fase_2_scrapers_criticos": {
+      "duracao": "2 semanas",
+      "atividades": [
+        "Implementar scraper DOU (prioridade 1)",
+        "Implementar scraper Receita Federal",
+        "Testes de robustez e rate limiting",
+        "Sistema de retry e error handling"
+      ],
+      "entregaveis": [
+        "Scraper DOU coletando 500+ docs/dia",
+        "Scraper RFB coletando 50+ docs/dia",
+        "Sistema de monitoramento de scrapers",
+        "Logs estruturados e alertas"
+      ],
+      "recursos": "2 Dev Sênior + 1 Especialista Dados"
+    },
+    "fase_3_scrapers_jurisprudencia": {
+      "duracao": "2 semanas",
+      "atividades": [
+        "Implementar scrapers STF, STJ, TST",
+        "Parser específico para jurisprudência",
+        "Sistema de deduplicação",
+        "Classificação automática"
+      ],
+      "entregaveis": [
+        "3 scrapers de tribunais funcionando",
+        "Sistema de deduplicação ativo",
+        "Classificação por área jurídica",
+        "Metadados estruturados"
+      ],
+      "recursos": "2 Dev Sênior + 1 Especialista Jurídico"
+    },
+    "fase_4_processamento_avancado": {
+      "duracao": "2 semanas",
+      "atividades": [
+        "Implementar OCR para PDFs",
+        "Sistema de embeddings (OpenAI)",
+        "Categorização automática avançada",
+        "Sistema de busca semântica"
+      ],
+      "entregaveis": [
+        "OCR processando 1000+ PDFs/dia",
+        "Embeddings para busca semântica",
+        "Categorização com 95%+ precisão",
+        "API de busca funcionando"
+      ],
+      "recursos": "1 Dev Sênior + 1 ML Engineer"
+    },
+    "fase_5_coleta_historica": {
+      "duracao": "4-6 semanas (paralelo)",
+      "atividades": [
+        "Coleta histórica DOU (5 anos)",
+        "Coleta histórica tribunais (10 anos)",
+        "Coleta histórica RFB (5 anos)",
+        "Validação e limpeza de dados"
+      ],
+      "entregaveis": [
+        "300.000+ documentos históricos",
+        "Base de dados limpa e categorizada",
+        "Índices otimizados",
+        "Sistema de busca populado"
+      ],
+      "recursos": "Infraestrutura automatizada"
+    },
+    "fase_6_otimizacao": {
+      "duracao": "2 semanas",
+      "atividades": [
+        "Otimização de performance",
+        "Tuning de scrapers",
+        "Otimização de custos",
+        "Documentação completa"
+      ],
+      "entregaveis": [
+        "Sistema otimizado para produção",
+        "Custos reduzidos em 30%",
+        "Documentação técnica completa",
+        "Runbooks operacionais"
+      ],
+      "recursos": "1 Dev Sênior + 1 DevOps"
+    }
+  },
+  "estrategias_tecnicas": {
+    "anti_bot_evasion": {
+      "tecnicas": [
+        "User-Agent rotation",
+        "Browser fingerprint randomization",
+        "Request timing randomization",
+        "Proxy rotation por request",
+        "Session management",
+        "JavaScript execution quando necessário"
+      ],
+      "ferramentas": [
+        "Selenium Stealth",
+        "undetected-chromedriver",
+        "fake-useragent",
+        "requests-html"
+      ]
+    },
+    "rate_limiting_handling": {
+      "tecnicas": [
+        "Exponential backoff",
+        "Distributed scraping",
+        "Request queuing",
+        "Priority-based scheduling",
+        "Adaptive delays"
+      ],
+      "implementacao": [
+        "Redis para queue management",
+        "Celery para distributed tasks",
+        "Rate limiter por domínio",
+        "Circuit breaker pattern"
+      ]
+    },
+    "data_quality_assurance": {
+      "validacoes": [
+        "Schema validation",
+        "Duplicate detection",
+        "Content completeness check",
+        "Date format validation",
+        "URL accessibility check"
+      ],
+      "metricas": [
+        "Success rate > 95%",
+        "Data completeness > 90%",
+        "Duplicate rate < 5%",
+        "Processing time < 30s/doc"
+      ]
+    },
+    "scalability_approach": {
+      "horizontal_scaling": [
+        "Multiple scraper instances",
+        "Load balancing",
+        "Database sharding",
+        "CDN for static content"
+      ],
+      "vertical_scaling": [
+        "Memory optimization",
+        "CPU optimization",
+        "I/O optimization",
+        "Network optimization"
+      ]
+    }
+  },
+  "metricas_esperadas": {
+    "volume_diario": {
+      "dou": 500,
+      "rfb": 50,
+      "stf": 30,
+      "stj": 40,
+      "tst": 25,
+      "outros": 55,
+      "total": 700
+    },
+    "volume_historico": {
+      "dou_5_anos": 150000,
+      "rfb_5_anos": 25000,
+      "tribunais_10_anos": 150000,
+      "outros": 50000,
+      "total": 375000
+    },
+    "timeline_coleta_historica": {
+      "dou": "6 semanas",
+      "rfb": "3 semanas",
+      "tribunais": "8 semanas",
+      "processamento": "4 semanas",
+      "total": "12 semanas"
+    },
+    "recursos_computacionais": {
+      "cpu_hours_dia": 192,
+      "storage_crescimento_dia": "5 GB",
+      "bandwidth_dia": "50 GB",
+      "requests_dia": 50000
+    },
+    "qualidade_esperada": {
+      "success_rate": 0.95,
+      "completeness": 0.9,
+      "accuracy": 0.95,
+      "duplicate_rate": 0.05
+    }
+  },
+  "proximos_passos_imediatos": [
+    {
+      "passo": 1,
+      "acao": "Setup da infraestrutura AWS",
+      "prazo": "3 dias",
+      "responsavel": "DevOps Engineer",
+      "entregaveis": [
+        "EC2 instances",
+        "RDS",
+        "S3 buckets",
+        "Monitoring"
+      ]
+    },
+    {
+      "passo": 2,
+      "acao": "Configurar proxies e anti-captcha",
+      "prazo": "2 dias",
+      "responsavel": "Dev Sênior",
+      "entregaveis": [
+        "Proxy rotation",
+        "Captcha solving",
+        "Rate limiting"
+      ]
+    },
+    {
+      "passo": 3,
+      "acao": "Implementar scraper DOU (MVP)",
+      "prazo": "1 semana",
+      "responsavel": "2x Dev Sênior",
+      "entregaveis": [
+        "Scraper funcional",
+        "100+ docs/dia",
+        "Monitoramento"
+      ]
+    },
+    {
+      "passo": 4,
+      "acao": "Implementar scraper Receita Federal",
+      "prazo": "1 semana",
+      "responsavel": "Dev Sênior + Especialista Dados",
+      "entregaveis": [
+        "Scraper RFB",
+        "OCR integration",
+        "Metadata parsing"
+      ]
+    },
+    {
+      "passo": 5,
+      "acao": "Implementar scrapers tribunais",
+      "prazo": "2 semanas",
+      "responsavel": "2x Dev Sênior",
+      "entregaveis": [
+        "STF/STJ/TST scrapers",
+        "Jurisprudence parsing",
+        "Deduplication"
+      ]
+    }
+  ],
+  "riscos_e_mitigacoes": {
+    "sites_implementam_anti_bot": {
+      "probabilidade": "Alta",
+      "impacto": "Alto",
+      "mitigacao": "Proxy premium + browser automation + API fallback"
+    },
+    "rate_limiting_agressivo": {
+      "probabilidade": "Média",
+      "impacto": "Médio",
+      "mitigacao": "Distributed scraping + adaptive delays"
+    },
+    "mudancas_estrutura_sites": {
+      "probabilidade": "Média",
+      "impacto": "Médio",
+      "mitigacao": "Monitoring + automated alerts + quick fixes"
+    },
+    "custos_infraestrutura": {
+      "probabilidade": "Baixa",
+      "impacto": "Alto",
+      "mitigacao": "Cost monitoring + auto-scaling + optimization"
+    }
+  },
+  "kpis_sucesso": {
+    "volume": "700+ documentos/dia coletados",
+    "qualidade": "95%+ success rate",
+    "cobertura": "375.000+ documentos históricos",
+    "performance": "< 30s processamento/documento",
+    "uptime": "99%+ uptime dos scrapers",
+    "custo": "< R$ 0,10 por documento coletado"
+  }
+}

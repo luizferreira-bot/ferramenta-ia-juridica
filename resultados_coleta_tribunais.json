@@ -1,0 +1,32 @@
+{
+  "STF": {
+    "documentos_coletados": 1166,
+    "periodo": "\u00faltimos 6 meses",
+    "categorias": [
+      "constitucional",
+      "tributario",
+      "administrativo"
+    ],
+    "status": "ativo"
+  },
+  "STJ": {
+    "documentos_coletados": 1456,
+    "periodo": "\u00faltimos 6 meses",
+    "categorias": [
+      "civil",
+      "penal",
+      "tributario",
+      "administrativo"
+    ],
+    "status": "ativo"
+  },
+  "TST": {
+    "documentos_coletados": 687,
+    "periodo": "\u00faltimos 6 meses",
+    "categorias": [
+      "trabalhista",
+      "previdenciario"
+    ],
+    "status": "ativo"
+  }
+}

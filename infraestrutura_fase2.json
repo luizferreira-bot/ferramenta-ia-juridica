@@ -1,0 +1,25 @@
+{
+  "banco_dados": {
+    "tabelas_adicionais": [
+      "jurisprudencia",
+      "acordaos",
+      "decisoes"
+    ],
+    "indices_otimizados": [
+      "idx_tribunal",
+      "idx_relator",
+      "idx_classe_processual"
+    ],
+    "particionamento": "por_tribunal_e_ano"
+  },
+  "processamento": {
+    "workers_paralelos": 16,
+    "memoria_por_worker": "2GB",
+    "timeout_coleta": "300s"
+  },
+  "armazenamento": {
+    "s3_bucket_tribunais": "juridica-ia-tribunais",
+    "compressao": "gzip",
+    "backup_incremental": "diario"
+  }
+}

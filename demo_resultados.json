@@ -1,0 +1,19 @@
+{
+  "documentos_processados": 3,
+  "total_chunks": 10,
+  "tipos_documento": {
+    "lei": 1,
+    "instrucao_normativa": 1,
+    "decreto": 1
+  },
+  "categorias": {
+    "comercial": 1,
+    "tributario": 2
+  },
+  "exemplos_busca": [
+    "Como funciona o ICMS no comércio eletrônico?",
+    "Quais são os valores para declaração do Imposto de Renda 2026?",
+    "O que é necessário para licitações públicas?"
+  ],
+  "timestamp": "2025-09-26T20:58:51.313872"
+}

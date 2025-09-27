@@ -1,0 +1,22 @@
+{
+  "cloudfront": {
+    "ttl_default": 3600,
+    "ttl_api_responses": 300,
+    "ttl_static_assets": 86400,
+    "gzip_compression": true,
+    "edge_locations": "Global"
+  },
+  "redis": {
+    "instance_type": "cache.r6g.large",
+    "cluster_mode": true,
+    "replicas": 2,
+    "ttl_consultas": 1800,
+    "ttl_documentos": 3600
+  },
+  "estrategia_cache": {
+    "consultas_frequentes": "Redis + CloudFront",
+    "documentos_estaticos": "CloudFront",
+    "api_responses": "Redis",
+    "invalidacao": "Autom\u00e1tica em atualiza\u00e7\u00f5es"
+  }
+}

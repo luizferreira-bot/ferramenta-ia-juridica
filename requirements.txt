@@ -1,0 +1,479 @@
+# Ferramenta de IA Jurídica - Dependências Python
+# Versão: 1.0.0
+# Data: 2024-09-26
+
+# Framework Web e API
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+pydantic==2.5.0
+python-multipart==0.0.6
+
+# Banco de Dados
+psycopg2-binary==2.9.9
+sqlalchemy==2.0.23
+alembic==1.13.0
+redis==5.0.1
+
+# Processamento Assíncrono
+celery==5.3.4
+kombu==5.3.4
+
+# Web Scraping
+selenium==4.15.2
+beautifulsoup4==4.12.2
+scrapy==2.11.0
+requests==2.31.0
+aiohttp==3.9.1
+fake-useragent==1.4.0
+
+# Processamento de Documentos
+PyPDF2==3.0.1
+pdfplumber==0.10.3
+python-docx==1.1.0
+openpyxl==3.1.2
+
+# IA e Machine Learning
+openai==1.3.7
+chromadb==0.4.18
+transformers==4.36.0
+torch==2.1.1
+sentence-transformers==2.2.2
+spacy==3.7.2
+
+# Processamento de Linguagem Natural
+nltk==3.8.1
+textblob==0.17.1
+langdetect==1.0.9
+
+# Busca e Indexação
+elasticsearch==8.11.0
+whoosh==2.7.4
+
+# Utilitários
+python-dotenv==1.0.0
+pydantic-settings==2.1.0
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+python-dateutil==2.8.2
+pytz==2023.3
+
+# Monitoramento e Logs
+loguru==0.7.2
+sentry-sdk[fastapi]==1.38.0
+prometheus-client==0.19.0
+
+# Validação e Serialização
+marshmallow==3.20.1
+cerberus==1.3.5
+
+# Testes
+pytest==7.4.3
+pytest-asyncio==0.21.1
+pytest-cov==4.1.0
+httpx==0.25.2
+
+# Desenvolvimento
+black==23.11.0
+flake8==6.1.0
+mypy==1.7.1
+pre-commit==3.6.0
+
+# AWS e Cloud
+boto3==1.34.0
+botocore==1.34.0
+awscli==1.32.0
+
+# Criptografia e Segurança
+cryptography==41.0.8
+bcrypt==4.1.2
+pyjwt==2.8.0
+
+# Utilitários de Sistema
+psutil==5.9.6
+schedule==1.2.0
+click==8.1.7
+rich==13.7.0
+tqdm==4.66.1
+
+# Processamento de Imagens (OCR)
+pillow==10.1.0
+pytesseract==0.3.10
+
+# Validação de Dados
+validators==0.22.0
+email-validator==2.1.0
+
+# Configuração e Ambiente
+configparser==6.0.0
+toml==0.10.2
+pyyaml==6.0.1
+
+# Networking e HTTP
+httpcore==1.0.2
+urllib3==2.1.0
+certifi==2023.11.17
+
+# Processamento de Dados
+pandas==2.1.4
+numpy==1.25.2
+matplotlib==3.8.2
+seaborn==0.13.0
+
+# Cache
+diskcache==5.6.3
+cachetools==5.3.2
+
+# Formatação e Parsing
+dateparser==1.2.0
+humanize==4.9.0
+tabulate==0.9.0
+
+# Selenium WebDriver
+webdriver-manager==4.0.1
+
+# Proxy e Anti-detecção
+requests-html==0.10.0
+undetected-chromedriver==3.5.4
+
+# Processamento de JSON
+orjson==3.9.10
+ujson==5.8.0
+
+# Compressão
+gzip==1.0
+lz4==4.3.2
+
+# Monitoramento de Performance
+memory-profiler==0.61.0
+line-profiler==4.1.1
+
+# Integração com APIs
+stripe==7.8.0
+mercadopago==2.2.1
+
+# Processamento de XML
+lxml==4.9.3
+xmltodict==0.13.0
+
+# Utilitários de String
+unidecode==1.3.7
+slugify==0.0.1
+
+# Processamento de Hash
+hashlib2==1.0.0
+xxhash==3.4.1
+
+# Timezone
+babel==2.13.1
+
+# Processamento de Arquivos
+pathlib2==2.3.7
+glob2==0.7
+
+# Validação de CPF/CNPJ
+python-cpf==1.0.0
+validate-docbr==1.10.0
+
+# Geração de Relatórios
+reportlab==4.0.7
+fpdf2==2.7.6
+weasyprint==60.2
+
+# Processamento de CSV
+csvkit==1.1.1
+
+# Utilitários de Data
+arrow==1.3.0
+pendulum==2.1.2
+
+# Processamento de Regex
+regex==2023.10.3
+
+# Utilitários de Sistema Operacional
+platform==1.0.8
+subprocess32==3.5.4
+
+# Processamento de Encoding
+chardet==5.2.0
+charset-normalizer==3.3.2
+
+# Utilitários de Rede
+netifaces==0.11.0
+ipaddress==1.0.23
+
+# Processamento de Markdown
+markdown==3.5.1
+markdown2==2.4.10
+
+# Geração de UUID
+uuid==1.30
+
+# Processamento de Base64
+base64==1.0.0
+
+# Utilitários de Matemática
+sympy==1.12
+scipy==1.11.4
+
+# Processamento de Cores
+colorama==0.4.6
+termcolor==2.3.0
+
+# Utilitários de Debug
+ipdb==0.13.13
+pdb++==0.10.3
+
+# Processamento de Templates
+jinja2==3.1.2
+mako==1.3.0
+
+# Utilitários de Configuração
+dynaconf==3.2.4
+hydra-core==1.3.2
+
+# Processamento de Imagens Avançado
+opencv-python==4.8.1.78
+scikit-image==0.22.0
+
+# Machine Learning Adicional
+scikit-learn==1.3.2
+xgboost==2.0.2
+
+# Processamento de Áudio (para futuras funcionalidades)
+librosa==0.10.1
+soundfile==0.12.1
+
+# Utilitários de Backup
+duplicity==2.1.4
+
+# Processamento de Logs Estruturados
+structlog==23.2.0
+
+# Utilitários de Retry
+tenacity==8.2.3
+backoff==2.2.1
+
+# Processamento de Webhooks
+flask-webhooks==1.0.1
+
+# Utilitários de Rate Limiting
+slowapi==0.1.9
+limits==3.6.0
+
+# Processamento de Métricas
+statsd==4.0.1
+
+# Utilitários de Serialização Avançada
+pickle5==0.0.12
+dill==0.3.7
+
+# Processamento de Streams
+kafka-python==2.0.2
+pika==1.3.2
+
+# Utilitários de Compressão Avançada
+zstandard==0.22.0
+brotli==1.1.0
+
+# Processamento de Geolocalização
+geopy==2.4.1
+geoip2==4.7.0
+
+# Utilitários de Monitoramento de Recursos
+resource==0.2.1
+
+# Processamento de Blockchain (para futuras funcionalidades)
+web3==6.12.0
+
+# Utilitários de Criptografia Avançada
+nacl==1.5.0
+keyring==24.3.0
+
+# Processamento de QR Code
+qrcode==7.4.2
+pillow-qr-code==1.0.0
+
+# Utilitários de Notificação
+plyer==2.1.0
+
+# Processamento de Calendário
+icalendar==5.0.11
+
+# Utilitários de Parsing de User-Agent
+user-agents==2.2.0
+
+# Processamento de Diff
+difflib==1.0.0
+
+# Utilitários de Fuzzy Matching
+fuzzywuzzy==0.18.0
+python-levenshtein==0.23.0
+
+# Processamento de Expressões Regulares Avançadas
+regex==2023.10.3
+
+# Utilitários de Processamento de Texto
+textstat==0.7.3
+readability==0.3.1
+
+# Processamento de Dados Financeiros
+yfinance==0.2.28
+alpha-vantage==2.3.1
+
+# Utilitários de Processamento de Imagens para OCR
+wand==0.6.13
+pdf2image==1.16.3
+
+# Processamento de Dados Geográficos
+shapely==2.0.2
+geopandas==0.14.1
+
+# Utilitários de Processamento de Vídeo (para futuras funcionalidades)
+moviepy==1.0.3
+opencv-contrib-python==4.8.1.78
+
+# Processamento de Dados de Redes Sociais
+tweepy==4.14.0
+facebook-sdk==3.1.0
+
+# Utilitários de Processamento de Email
+imaplib2==3.6
+email-reply-parser==0.5.12
+
+# Processamento de Dados de APIs
+requests-oauthlib==1.3.1
+oauthlib==3.2.2
+
+# Utilitários de Processamento de Dados Temporais
+timeago==1.0.16
+maya==0.6.1
+
+# Processamento de Dados de Sensores IoT (para futuras funcionalidades)
+paho-mqtt==1.6.1
+
+# Utilitários de Processamento de Dados de Logs
+logparser==0.8.3
+
+# Processamento de Dados de Métricas de Performance
+py-spy==0.3.14
+
+# Utilitários de Processamento de Dados de Configuração
+configobj==5.0.8
+
+# Processamento de Dados de Serialização Binária
+msgpack==1.0.7
+protobuf==4.25.1
+
+# Utilitários de Processamento de Dados de Cache Distribuído
+pymemcache==4.0.0
+
+# Processamento de Dados de Filas de Mensagens
+kombu==5.3.4
+celery-redbeat==2.2.0
+
+# Utilitários de Processamento de Dados de Monitoramento
+datadog==0.48.0
+newrelic==9.2.0
+
+# Processamento de Dados de Análise de Sentimento
+vaderSentiment==3.3.2
+textblob==0.17.1
+
+# Utilitários de Processamento de Dados de Tradução
+googletrans==4.0.0rc1
+deep-translator==1.11.4
+
+# Processamento de Dados de Reconhecimento de Entidades
+spacy-transformers==1.3.4
+neuralcoref==4.0
+
+# Utilitários de Processamento de Dados de Sumarização
+sumy==0.11.0
+gensim==4.3.2
+
+# Processamento de Dados de Classificação de Texto
+fasttext==0.9.2
+catboost==1.2.2
+
+# Utilitários de Processamento de Dados de Clustering
+hdbscan==0.8.33
+umap-learn==0.5.5
+
+# Processamento de Dados de Visualização
+plotly==5.17.0
+bokeh==3.3.2
+
+# Utilitários de Processamento de Dados de Dashboards
+dash==2.14.2
+streamlit==1.28.2
+
+# Processamento de Dados de APIs GraphQL
+graphene==3.3
+strawberry-graphql==0.214.1
+
+# Utilitários de Processamento de Dados de WebSockets
+websockets==12.0
+socketio==5.10.0
+
+# Processamento de Dados de Microserviços
+nameko==2.14.1
+flask-restx==1.3.0
+
+# Utilitários de Processamento de Dados de Containerização
+docker==6.1.3
+kubernetes==28.1.0
+
+# Processamento de Dados de Orquestração
+airflow==2.7.3
+prefect==2.14.11
+
+# Utilitários de Processamento de Dados de CI/CD
+github3.py==4.0.1
+gitlab-python==4.2.0
+
+# Processamento de Dados de Infraestrutura como Código
+pulumi==3.95.0
+terraform-python==0.1.0
+
+# Utilitários de Processamento de Dados de Observabilidade
+opentelemetry-api==1.21.0
+jaeger-client==4.8.0
+
+# Processamento de Dados de Segurança
+bandit==1.7.5
+safety==2.3.5
+
+# Utilitários de Processamento de Dados de Compliance
+audit-python==1.0.0
+
+# Processamento de Dados de Backup e Recuperação
+duplicity==2.1.4
+restic-python==1.0.0
+
+# Utilitários de Processamento de Dados de Migração
+alembic==1.13.0
+yoyo-migrations==8.2.0
+
+# Processamento de Dados de Versionamento
+gitpython==3.1.40
+dulwich==0.21.7
+
+# Utilitários de Processamento de Dados de Documentação
+sphinx==7.2.6
+mkdocs==1.5.3
+
+# Processamento de Dados de Testes de Performance
+locust==2.17.0
+pytest-benchmark==4.0.0
+
+# Utilitários de Processamento de Dados de Análise de Código
+pylint==3.0.3
+sonarqube-api==1.3.4
+
+# Processamento de Dados de Métricas de Qualidade
+radon==6.0.1
+xenon==0.9.1
+
+# Utilitários de Processamento de Dados de Licenças
+pip-licenses==4.3.2
+license-check==2023.1.1

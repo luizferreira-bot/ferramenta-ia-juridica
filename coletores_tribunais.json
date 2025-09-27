@@ -1,0 +1,50 @@
+{
+  "STF": {
+    "url_base": "https://portal.stf.jus.br/jurisprudencia/",
+    "tipos_documento": [
+      "acordao",
+      "decisao_monocratica",
+      "repercussao_geral"
+    ],
+    "campos_especificos": [
+      "relator",
+      "classe",
+      "numero_processo",
+      "ementa"
+    ],
+    "frequencia_coleta": "diaria",
+    "estimativa_docs": 25000
+  },
+  "STJ": {
+    "url_base": "https://www.stj.jus.br/jurisprudencia/",
+    "tipos_documento": [
+      "acordao",
+      "decisao",
+      "sumula"
+    ],
+    "campos_especificos": [
+      "relator",
+      "turma",
+      "secao",
+      "tema"
+    ],
+    "frequencia_coleta": "diaria",
+    "estimativa_docs": 30000
+  },
+  "TST": {
+    "url_base": "https://www.tst.jus.br/jurisprudencia/",
+    "tipos_documento": [
+      "acordao",
+      "orientacao_jurisprudencial",
+      "sumula"
+    ],
+    "campos_especificos": [
+      "relator",
+      "turma",
+      "materia",
+      "precedente"
+    ],
+    "frequencia_coleta": "diaria",
+    "estimativa_docs": 20000
+  }
+}
