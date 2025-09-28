@@ -18,7 +18,7 @@
     "timeout_coleta": "300s"
   },
   "armazenamento": {
-    "s3_bucket_tribunais": "juridica-ia-tribunais",
+    "s3_bucket_tribunais": "taxai-tribunais",
     "compressao": "gzip",
     "backup_incremental": "diario"
   }

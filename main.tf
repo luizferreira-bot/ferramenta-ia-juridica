@@ -23,7 +23,7 @@ variable "aws_region" {
 variable "project_name" {
   description = "Nome do projeto"
   type        = string
-  default     = "ferramenta-ia-juridica"
+  default     = "taxai-tributaria"
 }
 
 variable "environment" {

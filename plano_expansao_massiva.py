@@ -25,7 +25,7 @@ class FonteJuridica:
 
 class PlanoExpansaoMassiva:
     def __init__(self):
-        self.fontes_juridicas = self.definir_fontes_completas()
+        self.fontes_tributarias = self.definir_fontes_completas()
         self.reforma_tributaria = self.definir_reforma_tributaria()
         self.cronograma_execucao = []
         
@@ -303,12 +303,12 @@ class PlanoExpansaoMassiva:
     
     def calcular_estimativas_totais(self) -> Dict[str, Any]:
         """Calcula estimativas totais da expansão"""
-        total_docs = sum(fonte.estimativa_docs for fonte in self.fontes_juridicas)
+        total_docs = sum(fonte.estimativa_docs for fonte in self.fontes_tributarias)
         total_docs += self.reforma_tributaria["estimativa_documentos"]
         
         # Estimativas por tipo
         por_tipo = {}
-        for fonte in self.fontes_juridicas:
+        for fonte in self.fontes_tributarias:
             if fonte.tipo not in por_tipo:
                 por_tipo[fonte.tipo] = {"fontes": 0, "documentos": 0}
             por_tipo[fonte.tipo]["fontes"] += 1
@@ -316,7 +316,7 @@ class PlanoExpansaoMassiva:
         
         # Estimativas por prioridade
         por_prioridade = {}
-        for fonte in self.fontes_juridicas:
+        for fonte in self.fontes_tributarias:
             if fonte.prioridade not in por_prioridade:
                 por_prioridade[fonte.prioridade] = {"fontes": 0, "documentos": 0}
             por_prioridade[fonte.prioridade]["fontes"] += 1
@@ -333,7 +333,7 @@ class PlanoExpansaoMassiva:
         }
         
         return {
-            "total_fontes": len(self.fontes_juridicas),
+            "total_fontes": len(self.fontes_tributarias),
             "total_documentos_estimados": total_docs,
             "documentos_por_tipo": por_tipo,
             "documentos_por_prioridade": por_prioridade,
@@ -346,7 +346,7 @@ class PlanoExpansaoMassiva:
         cronograma = []
         
         # Fase 1: Federal + Previdenciário + Reforma Tributária (0-3 meses)
-        fontes_fase1 = [f for f in self.fontes_juridicas if f.tipo in ["federal", "previdenciario"] and f.prioridade <= 2]
+        fontes_fase1 = [f for f in self.fontes_tributarias if f.tipo in ["federal", "previdenciario"] and f.prioridade <= 2]
         fase1 = {
             "fase": 1,
             "nome": "Base Federal e Previdenciária + Reforma Tributária",
@@ -354,7 +354,7 @@ class PlanoExpansaoMassiva:
             "prioridade": "CRÍTICA",
             "total_fontes": len(fontes_fase1),
             "fontes_principais": [f.nome for f in fontes_fase1[:5]],
-            "documentos_estimados": sum(f.estimativa_docs for f in self.fontes_juridicas if f.tipo in ["federal", "previdenciario"] and f.prioridade <= 2) + 5000,
+            "documentos_estimados": sum(f.estimativa_docs for f in self.fontes_tributarias if f.tipo in ["federal", "previdenciario"] and f.prioridade <= 2) + 5000,
             "recursos_necessarios": [
                 "4 desenvolvedores sênior",
                 "2 especialistas jurídicos",
@@ -371,7 +371,7 @@ class PlanoExpansaoMassiva:
         }
         
         # Fase 2: Complemento Federal + Tribunais Superiores (3-6 meses)
-        fontes_fase2 = [f for f in self.fontes_juridicas if f.tipo == "federal" and f.prioridade == 3]
+        fontes_fase2 = [f for f in self.fontes_tributarias if f.tipo == "federal" and f.prioridade == 3]
         fase2 = {
             "fase": 2,
             "nome": "Tribunais Superiores e Órgãos Reguladores",
@@ -379,7 +379,7 @@ class PlanoExpansaoMassiva:
             "prioridade": "ALTA",
             "total_fontes": len(fontes_fase2),
             "fontes_principais": [f.nome for f in fontes_fase2],
-            "documentos_estimados": sum(f.estimativa_docs for f in self.fontes_juridicas if f.tipo == "federal" and f.prioridade == 3),
+            "documentos_estimados": sum(f.estimativa_docs for f in self.fontes_tributarias if f.tipo == "federal" and f.prioridade == 3),
             "recursos_necessarios": [
                 "6 desenvolvedores",
                 "3 especialistas jurídicos",
@@ -395,7 +395,7 @@ class PlanoExpansaoMassiva:
         }
         
         # Fase 3: Legislação Estadual (6-12 meses)
-        fontes_fase3 = [f for f in self.fontes_juridicas if f.tipo == "estadual"]
+        fontes_fase3 = [f for f in self.fontes_tributarias if f.tipo == "estadual"]
         fase3 = {
             "fase": 3,
             "nome": "Legislação Estadual (27 Estados)",
@@ -403,7 +403,7 @@ class PlanoExpansaoMassiva:
             "prioridade": "MÉDIA",
             "total_fontes": len(fontes_fase3),
             "fontes_principais": ["Diários Oficiais Estaduais", "Tribunais de Justiça", "Secretarias da Fazenda"],
-            "documentos_estimados": sum(f.estimativa_docs for f in self.fontes_juridicas if f.tipo == "estadual"),
+            "documentos_estimados": sum(f.estimativa_docs for f in self.fontes_tributarias if f.tipo == "estadual"),
             "recursos_necessarios": [
                 "8 desenvolvedores",
                 "4 especialistas jurídicos regionais",
@@ -419,7 +419,7 @@ class PlanoExpansaoMassiva:
         }
         
         # Fase 4: Legislação Municipal (12-24 meses)
-        fontes_fase4 = [f for f in self.fontes_juridicas if f.tipo == "municipal"]
+        fontes_fase4 = [f for f in self.fontes_tributarias if f.tipo == "municipal"]
         fase4 = {
             "fase": 4,
             "nome": "Legislação Municipal (Top 100 cidades)",
@@ -427,7 +427,7 @@ class PlanoExpansaoMassiva:
             "prioridade": "BAIXA",
             "total_fontes": len(fontes_fase4),
             "fontes_principais": ["Diários Oficiais Municipais", "Códigos Tributários", "Leis Orgânicas"],
-            "documentos_estimados": sum(f.estimativa_docs for f in self.fontes_juridicas if f.tipo == "municipal"),
+            "documentos_estimados": sum(f.estimativa_docs for f in self.fontes_tributarias if f.tipo == "municipal"),
             "recursos_necessarios": [
                 "10 desenvolvedores",
                 "5 especialistas municipais",

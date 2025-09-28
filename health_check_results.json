@@ -1,6 +1,6 @@
 {
-  "timestamp": "2025-09-28T18:38:52.491569",
-  "score": "4/4",
+  "timestamp": "2025-09-28T19:18:00.981437",
+  "score": "3/4",
   "resultados": {
     "arquivos_essenciais": {
       "status": "OK",
@@ -31,8 +31,11 @@
       "status": "OK"
     },
     "nomenclatura": {
-      "status": "OK",
-      "problemas": []
+      "status": "ATENÇÃO",
+      "problemas": [
+        "README.md: 'taxai'",
+        "go_live_status.json: 'taxai'"
+      ]
     }
   }
 }

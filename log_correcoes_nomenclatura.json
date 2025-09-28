@@ -1,9 +1,9 @@
 {
-  "timestamp": "2025-09-28T18:38:36.755891",
-  "arquivos_corrigidos": 6,
-  "total_alteracoes": 17,
+  "timestamp": "2025-09-28T19:17:27.983839",
+  "arquivos_corrigidos": 0,
+  "total_alteracoes": 0,
   "urls_corrigidas": true,
-  "api_renomeada": true,
+  "api_renomeada": false,
   "mapeamento_aplicado": {
     "IA Jurídica": "TaxAI",
     "ia-juridica": "taxai",

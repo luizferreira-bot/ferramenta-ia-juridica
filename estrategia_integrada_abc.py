@@ -177,7 +177,7 @@ class EstrategiaIntegradaABC:
                 "timeout_coleta": "300s"
             },
             "armazenamento": {
-                "s3_bucket_tribunais": "juridica-ia-tribunais",
+                "s3_bucket_tribunais": "taxai-tribunais",
                 "compressao": "gzip",
                 "backup_incremental": "diario"
             }
@@ -614,9 +614,9 @@ class EstrategiaIntegradaABC:
             "status": "ATIVO",
             "metricas_iniciais": self.metricas_tempo_real,
             "urls_ativas": [
-                "https://ia-juridica.com.br",
-                "https://api.ia-juridica.com.br",
-                "https://docs.ia-juridica.com.br"
+                "https://taxai.com.br",
+                "https://api.taxai.com.br",
+                "https://docs.taxai.com.br"
             ],
             "monitoramento": "24/7 ativo",
             "suporte": "Email + Chat ao vivo"
@@ -643,14 +643,14 @@ resource "aws_vpc" "juridica_vpc" {
   enable_dns_support   = true
   
   tags = {
-    Name = "juridica-ia-vpc"
+    Name = "taxai-vpc"
     Environment = "production"
   }
 }
 
 # RDS PostgreSQL para dados estruturados
 resource "aws_db_instance" "juridica_db" {
-  identifier = "juridica-ia-db"
+  identifier = "taxai-db"
   engine     = "postgres"
   engine_version = "15.4"
   instance_class = "db.r6g.xlarge"
@@ -669,14 +669,14 @@ resource "aws_db_instance" "juridica_db" {
   maintenance_window     = "sun:04:00-sun:05:00"
   
   tags = {
-    Name = "juridica-ia-database"
+    Name = "taxai-database"
     Environment = "production"
   }
 }
 
 # ECS Cluster para API
 resource "aws_ecs_cluster" "juridica_cluster" {
-  name = "juridica-ia-cluster"
+  name = "taxai-cluster"
   
   setting {
     name  = "containerInsights"
@@ -684,14 +684,14 @@ resource "aws_ecs_cluster" "juridica_cluster" {
   }
   
   tags = {
-    Name = "juridica-ia-cluster"
+    Name = "taxai-cluster"
     Environment = "production"
   }
 }
 
 # Application Load Balancer
 resource "aws_lb" "juridica_alb" {
-  name               = "juridica-ia-alb"
+  name               = "taxai-alb"
   internal           = false
   load_balancer_type = "application"
   security_groups    = [aws_security_group.alb_sg.id]
@@ -700,7 +700,7 @@ resource "aws_lb" "juridica_alb" {
   enable_deletion_protection = true
   
   tags = {
-    Name = "juridica-ia-alb"
+    Name = "taxai-alb"
     Environment = "production"
   }
 }
@@ -748,7 +748,7 @@ resource "aws_cloudfront_distribution" "juridica_cdn" {
   }
   
   tags = {
-    Name = "juridica-ia-cdn"
+    Name = "taxai-cdn"
     Environment = "production"
   }
 }

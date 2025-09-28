@@ -83,7 +83,7 @@ def verificar_nomenclatura():
     
     termos_antigos = [
         "IA Jurídica",
-        "ia-juridica",
+        "taxai",
         "ferramenta jurídica",
         "Ferramenta de IA Jurídica"
     ]
