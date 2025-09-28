@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-API REST para Ferramenta de IA Jurídica
+API REST para Ferramenta de TaxAI
 Fornece endpoints para busca e consulta de documentos jurídicos
 """
 

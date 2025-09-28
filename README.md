@@ -1,8 +1,8 @@
-# 🤖 Ferramenta de IA Jurídica - LegalAI Brasil
+# 🤖 Ferramenta de TaxAI - LegalAI Brasil
 
 > **A ferramenta de IA jurídica mais avançada do Brasil** - Sistema completo com base de dados própria, busca semântica e anti-alucinação.
 
-[![Status](https://img.shields.io/badge/Status-Produção-green)](https://github.com/luizferreira-bot/ferramenta-ia-juridica)
+[![Status](https://img.shields.io/badge/Status-Produção-green)](https://github.com/luizferreira-bot/ferramenta-taxai)
 [![Licença](https://img.shields.io/badge/Licença-MIT-blue)](LICENSE)
 [![Python](https://img.shields.io/badge/Python-3.11+-blue)](https://python.org)
 [![AWS](https://img.shields.io/badge/AWS-Ready-orange)](https://aws.amazon.com)
@@ -98,8 +98,8 @@ docker --version
 ### **Instalação Local**
 ```bash
 # 1. Clonar repositório
-git clone https://github.com/luizferreira-bot/ferramenta-ia-juridica.git
-cd ferramenta-ia-juridica
+git clone https://github.com/luizferreira-bot/ferramenta-taxai.git
+cd ferramenta-taxai
 
 # 2. Criar ambiente virtual
 python -m venv venv
@@ -118,7 +118,7 @@ cp .env.example .env
 python init_project.py
 
 # 6. Executar aplicação
-python api_juridica.py
+python api_taxai.py
 ```
 
 ### **Deploy AWS (Produção)**
@@ -274,8 +274,8 @@ Este projeto está licenciado sob a Licença MIT - veja o arquivo [LICENSE](LICE
 - [Exemplos de Uso](examples/)
 
 ### **Comunidade**
-- [Issues](https://github.com/luizferreira-bot/ferramenta-ia-juridica/issues)
-- [Discussions](https://github.com/luizferreira-bot/ferramenta-ia-juridica/discussions)
+- [Issues](https://github.com/luizferreira-bot/ferramenta-taxai/issues)
+- [Discussions](https://github.com/luizferreira-bot/ferramenta-taxai/discussions)
 - [Discord](https://discord.gg/legalai-brasil)
 
 ### **Contato Comercial**

@@ -1,0 +1,22 @@
+{
+  "timestamp": "2025-09-28T18:38:36.755891",
+  "arquivos_corrigidos": 6,
+  "total_alteracoes": 17,
+  "urls_corrigidas": true,
+  "api_renomeada": true,
+  "mapeamento_aplicado": {
+    "IA Jurídica": "TaxAI",
+    "ia-juridica": "taxai",
+    "Ferramenta de IA Jurídica": "TaxAI - Inteligência Artificial Tributária",
+    "ferramenta-ia-juridica": "taxai-tributaria",
+    "https://ia-juridica.com.br": "https://taxai.com.br",
+    "https://api.ia-juridica.com.br": "https://api.taxai.com.br",
+    "https://docs.ia-juridica.com.br": "https://docs.taxai.com.br",
+    "plataforma de inteligência artificial para profissionais do direito": "plataforma de inteligência artificial tributária para contadores e tributaristas",
+    "profissionais do direito e contabilidade": "contadores, tributaristas e profissionais da área fiscal",
+    "# Ferramenta de IA Jurídica": "# TaxAI - Inteligência Artificial Tributária",
+    "Ferramenta IA Jurídica": "TaxAI",
+    "api_juridica": "api_taxai",
+    "juridica": "tributaria"
+  }
+}

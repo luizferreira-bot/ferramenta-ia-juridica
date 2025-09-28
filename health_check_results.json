@@ -1,0 +1,38 @@
+{
+  "timestamp": "2025-09-28T18:38:52.491569",
+  "score": "4/4",
+  "resultados": {
+    "arquivos_essenciais": {
+      "status": "OK",
+      "arquivos_faltando": []
+    },
+    "status_sistema": {
+      "status": "OK",
+      "dados": {
+        "data_lancamento": "2025-09-26T21:30:21.256109",
+        "status": "ATIVO",
+        "metricas_iniciais": {
+          "usuarios_cadastrados": 58,
+          "consultas_realizadas": 318,
+          "receita_gerada": 6224,
+          "documentos_processados": 4561,
+          "uptime_sistema": 99.9
+        },
+        "urls_ativas": [
+          "https://taxai.com.br",
+          "https://api.taxai.com.br",
+          "https://docs.taxai.com.br"
+        ],
+        "monitoramento": "24/7 ativo",
+        "suporte": "Email + Chat ao vivo"
+      }
+    },
+    "api_local": {
+      "status": "OK"
+    },
+    "nomenclatura": {
+      "status": "OK",
+      "problemas": []
+    }
+  }
+}
