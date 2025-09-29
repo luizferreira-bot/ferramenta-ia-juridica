@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
-API REST para Ferramenta de TaxAI
-Fornece endpoints para busca e consulta de documentos jurídicos
+API REST para TaxAI - Inteligência Artificial Tributária
+Fornece endpoints para busca e consulta de documentos tributários
 """
 
 from fastapi import FastAPI, HTTPException, Query, Depends

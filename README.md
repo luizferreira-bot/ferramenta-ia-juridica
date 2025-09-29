@@ -1,6 +1,6 @@
-# 🤖 Ferramenta de TaxAI - LegalAI Brasil
+# 🤖 TaxAI - Inteligência Artificial Tributária
 
-> **A ferramenta de IA jurídica mais avançada do Brasil** - Sistema completo com base de dados própria, busca semântica e anti-alucinação.
+> **A primeira e única IA tributária do Brasil** - Sistema especializado com base de dados tributária própria, busca semântica e anti-alucinação.
 
 [![Status](https://img.shields.io/badge/Status-Produção-green)](https://github.com/luizferreira-bot/ferramenta-taxai)
 [![Licença](https://img.shields.io/badge/Licença-MIT-blue)](LICENSE)
@@ -9,10 +9,10 @@
 
 ## 🎯 **Visão Geral**
 
-Esta ferramenta revoluciona o acesso à informação jurídica no Brasil através de:
+O TaxAI revoluciona o acesso à informação tributária no Brasil através de:
 
 - **🧠 IA Anti-Alucinação**: Respostas sempre baseadas em fontes reais
-- **📚 Base Própria**: 375.000+ documentos jurídicos coletados automaticamente
+- **📚 Base Própria**: 375.000+ documentos tributários coletados automaticamente
 - **🔍 Busca Semântica**: Linguagem natural + embeddings OpenAI
 - **⚖️ Cobertura Completa**: Federal, Estadual, Municipal + Tribunais
 - **🔄 Tempo Real**: Monitoramento automático de mudanças legislativas
@@ -37,7 +37,7 @@ Esta ferramenta revoluciona o acesso à informação jurídica no Brasil atravé
 # Exemplo de uso da API
 import requests
 
-response = requests.post('http://api.legalai.com.br/busca', {
+response = requests.post('http://api.taxai.com.br/busca', {
     'query': 'Como calcular ICMS na reforma tributária?',
     'filtros': {'area': 'tributario', 'ano': '2024'}
 })
