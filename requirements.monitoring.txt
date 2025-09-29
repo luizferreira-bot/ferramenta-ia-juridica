@@ -1,0 +1,42 @@
+# Requirements para Sistema de Monitoramento - TaxAI
+# Data: 29/09/2025
+
+# Framework web
+Flask==2.3.3
+Werkzeug==2.3.7
+
+# Monitoramento e métricas
+psutil==5.9.5
+prometheus-client==0.17.1
+
+# HTTP requests
+requests==2.31.0
+
+# Banco de dados
+sqlite3
+
+# Email
+smtplib
+
+# Utilitários
+python-dotenv==1.0.0
+schedule==1.2.0
+
+# Logging estruturado
+structlog==23.1.0
+
+# Processamento de dados
+pandas==2.0.3
+numpy==1.24.3
+
+# Gráficos e visualização
+matplotlib==3.7.2
+plotly==5.15.0
+
+# Testes
+pytest==7.4.0
+pytest-cov==4.1.0
+
+# Formatação de código
+black==23.7.0
+flake8==6.0.0

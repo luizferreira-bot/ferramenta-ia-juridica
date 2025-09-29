@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaxAI Beta - Acesso Exclusivo</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #333;
+        }
+
+        .container {
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+            overflow: hidden;
+            max-width: 500px;
+            width: 90%;
+            animation: slideUp 0.6s ease-out;
+        }
+
+        @keyframes slideUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 40px 30px;
+            text-align: center;
+        }
+
+        .header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+
+        .header p {
+            font-size: 1.1em;
+            opacity: 0.9;
+        }
+
+        .content {
+            padding: 40px 30px;
+        }
+
+        .beta-badge {
+            background: linear-gradient(45deg, #ff6b6b, #feca57);
+            color: white;
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-size: 0.9em;
+            font-weight: bold;
+            display: inline-block;
+            margin-bottom: 20px;
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+        }
+
+        .form-group {
+            margin-bottom: 25px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+            color: #555;
+        }
+
+        input[type="text"], input[type="email"] {
+            width: 100%;
+            padding: 15px;
+            border: 2px solid #e1e8ed;
+            border-radius: 10px;
+            font-size: 16px;
+            transition: all 0.3s ease;
+            background: #f8f9fa;
+        }
+
+        input[type="text"]:focus, input[type="email"]:focus {
+            outline: none;
+            border-color: #667eea;
+            background: white;
+            box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+        }
+
+        .access-button {
+            width: 100%;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border: none;
+            padding: 18px;
+            border-radius: 10px;
+            font-size: 18px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .access-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 20px rgba(102, 126, 234, 0.3);
+        }
+
+        .access-button:active {
+            transform: translateY(0);
+        }
+
+        .features {
+            margin-top: 30px;
+            padding-top: 30px;
+            border-top: 1px solid #e1e8ed;
+        }
+
+        .features h3 {
+            color: #667eea;
+            margin-bottom: 15px;
+            font-size: 1.2em;
+        }
+
+        .feature-list {
+            list-style: none;
+        }
+
+        .feature-list li {
+            padding: 8px 0;
+            position: relative;
+            padding-left: 25px;
+        }
+
+        .feature-list li:before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: #27ae60;
+            font-weight: bold;
+        }
+
+        .status-message {
+            padding: 15px;
+            border-radius: 8px;
+            margin-top: 20px;
+            display: none;
+        }
+
+        .status-success {
+            background: #d4edda;
+            color: #155724;
+            border: 1px solid #c3e6cb;
+        }
+
+        .status-error {
+            background: #f8d7da;
+            color: #721c24;
+            border: 1px solid #f5c6cb;
+        }
+
+        .footer {
+            text-align: center;
+            padding: 20px;
+            background: #f8f9fa;
+            color: #6c757d;
+            font-size: 0.9em;
+        }
+
+        .loading {
+            display: none;
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        .spinner {
+            border: 3px solid #f3f3f3;
+            border-top: 3px solid #667eea;
+            border-radius: 50%;
+            width: 30px;
+            height: 30px;
+            animation: spin 1s linear infinite;
+            margin: 0 auto;
+        }
+
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🤖 TaxAI</h1>
+            <p>Primeira IA Tributária do Brasil</p>
+        </div>
+
+        <div class="content">
+            <div class="beta-badge">
+                🚀 PROGRAMA BETA EXCLUSIVO
+            </div>
+
+            <form id="betaAccessForm">
+                <div class="form-group">
+                    <label for="accessCode">Código de Acesso Beta:</label>
+                    <input type="text" id="accessCode" name="accessCode" 
+                           placeholder="TAXAI-BETA-XXXXXXXX" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Seu Email:</label>
+                    <input type="email" id="email" name="email" 
+                           placeholder="seu@email.com" required>
+                </div>
+
+                <button type="submit" class="access-button">
+                    Acessar TaxAI Beta
+                </button>
+            </form>
+
+            <div class="loading" id="loading">
+                <div class="spinner"></div>
+                <p>Validando acesso...</p>
+            </div>
+
+            <div class="status-message" id="statusMessage"></div>
+
+            <div class="features">
+                <h3>🎯 O que você terá acesso:</h3>
+                <ul class="feature-list">
+                    <li>Base de dados com 375.000+ documentos tributários</li>
+                    <li>Busca inteligente por linguagem natural</li>
+                    <li>Monitoramento da Reforma Tributária 2026</li>
+                    <li>Análises preditivas e insights personalizados</li>
+                    <li>Suporte direto da equipe de desenvolvimento</li>
+                    <li>Acesso antecipado a novas funcionalidades</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p>TaxAI Beta Program | <a href="mailto:beta@taxai.ia.br">beta@taxai.ia.br</a></p>
+            <p>Sua participação é fundamental para o futuro da IA tributária no Brasil</p>
+        </div>
+    </div>
+
+    <script>
+        // Códigos de acesso válidos (em produção, validar no backend)
+        const validCodes = [
+            'TAXAI-BETA-IBOEUP0_7TW',
+            'TAXAI-BETA-JGBIBLQ3TTI',
+            'TAXAI-BETA-9KKYON38MF0',
+            'TAXAI-BETA-EV28YHKEZ8M',
+            'TAXAI-BETA-GIVT_T9VYF0'
+        ];
+
+        document.getElementById('betaAccessForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const accessCode = document.getElementById('accessCode').value.trim().toUpperCase();
+            const email = document.getElementById('email').value.trim();
+            const statusMessage = document.getElementById('statusMessage');
+            const loading = document.getElementById('loading');
+            
+            // Mostrar loading
+            loading.style.display = 'block';
+            statusMessage.style.display = 'none';
+            
+            // Simular validação (em produção, fazer requisição ao backend)
+            setTimeout(() => {
+                loading.style.display = 'none';
+                
+                if (validCodes.includes(accessCode)) {
+                    // Acesso válido
+                    statusMessage.className = 'status-message status-success';
+                    statusMessage.innerHTML = `
+                        <strong>✅ Acesso Autorizado!</strong><br>
+                        Bem-vindo ao TaxAI Beta Program, ${email}!<br>
+                        <br>
+                        <strong>Próximos passos:</strong><br>
+                        1. Você receberá um email com instruções detalhadas<br>
+                        2. Acesse o dashboard beta em: <a href="https://beta.taxai.ia.br" target="_blank">beta.taxai.ia.br</a><br>
+                        3. Use seu código de acesso para fazer login<br>
+                        <br>
+                        <em>Redirecionando em 5 segundos...</em>
+                    `;
+                    statusMessage.style.display = 'block';
+                    
+                    // Redirecionar após 5 segundos
+                    setTimeout(() => {
+                        // Em produção, redirecionar para o dashboard beta
+                        alert('Redirecionamento para o dashboard beta (em desenvolvimento)');
+                    }, 5000);
+                    
+                } else {
+                    // Código inválido
+                    statusMessage.className = 'status-message status-error';
+                    statusMessage.innerHTML = `
+                        <strong>❌ Código de Acesso Inválido</strong><br>
+                        O código informado não foi encontrado ou já foi utilizado.<br>
+                        <br>
+                        <strong>Verifique:</strong><br>
+                        • Se o código foi digitado corretamente<br>
+                        • Se você recebeu o convite por email<br>
+                        • Se o código não expirou (válido por 7 dias)<br>
+                        <br>
+                        <em>Precisa de ajuda? Entre em contato: <a href="mailto:beta@taxai.ia.br">beta@taxai.ia.br</a></em>
+                    `;
+                    statusMessage.style.display = 'block';
+                }
+            }, 2000);
+        });
+
+        // Auto-formatação do código de acesso
+        document.getElementById('accessCode').addEventListener('input', function(e) {
+            let value = e.target.value.toUpperCase().replace(/[^A-Z0-9_-]/g, '');
+            e.target.value = value;
+        });
+
+        // Efeito de foco nos inputs
+        document.querySelectorAll('input').forEach(input => {
+            input.addEventListener('focus', function() {
+                this.parentElement.style.transform = 'scale(1.02)';
+            });
+            
+            input.addEventListener('blur', function() {
+                this.parentElement.style.transform = 'scale(1)';
+            });
+        });
+    </script>
+</body>
+</html>

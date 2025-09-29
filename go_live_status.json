@@ -11,10 +11,16 @@
     "categorias_implementadas": ["comercial", "tributario"],
     "uptime_ambiente_dev": 95.0
   },
+  "dominio_registrado": {
+    "url_principal": "https://taxai.ia.br",
+    "status": "Publicado",
+    "expiracao": "29/09/2027",
+    "data_registro": "29/09/2025"
+  },
   "urls_planejadas": [
-    "https://taxai.com.br (a registrar)",
-    "https://api.taxai.com.br (a configurar)",
-    "https://docs.taxai.com.br (a desenvolver)"
+    "https://taxai.ia.br (domínio ativo)",
+    "https://api.taxai.ia.br (a configurar)",
+    "https://docs.taxai.ia.br (a desenvolver)"
   ],
   "infraestrutura": {
     "ambiente_desenvolvimento": "Ativo",

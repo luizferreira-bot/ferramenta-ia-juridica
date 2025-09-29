@@ -1,0 +1,63 @@
+{
+  "timestamp": "2025-09-29T13:41:31.110178",
+  "statistics": {
+    "total_users": 5,
+    "invited_users": 5,
+    "active_users": 0,
+    "completed_users": 0,
+    "total_feedback": 0,
+    "avg_feedback_per_user": 0.0,
+    "conversion_rate": 0.0
+  },
+  "demographics": {
+    "areas_atuacao": {
+      "Contabilidade Tributária": 1,
+      "Direito Tributário": 1,
+      "Consultoria Tributária": 1,
+      "Auditoria Tributária": 1,
+      "Gestão Tributária Empresarial": 1
+    },
+    "experiencia_ia": {
+      "Iniciante": 2,
+      "Intermediário": 2,
+      "Avançado": 1
+    }
+  },
+  "top_contributors": [
+    {
+      "nome": "João Silva",
+      "empresa": "Contabilidade Silva & Associados",
+      "feedback_count": 0,
+      "status": "convidado"
+    },
+    {
+      "nome": "Maria Santos",
+      "empresa": "Escritório Santos Advocacia",
+      "feedback_count": 0,
+      "status": "convidado"
+    },
+    {
+      "nome": "Carlos Oliveira",
+      "empresa": "Consultoria Fiscal Oliveira",
+      "feedback_count": 0,
+      "status": "convidado"
+    },
+    {
+      "nome": "Ana Costa",
+      "empresa": "Auditoria & Compliance Ltda",
+      "feedback_count": 0,
+      "status": "convidado"
+    },
+    {
+      "nome": "Pedro Ferreira",
+      "empresa": "Indústria Ferreira S.A.",
+      "feedback_count": 0,
+      "status": "convidado"
+    }
+  ],
+  "recommendations": [
+    "📧 Baixa taxa de conversão - revisar processo de onboarding",
+    "💬 Pouco feedback por usuário - incentivar participação",
+    "⚡ Muitos usuários inativos - implementar estratégias de reengajamento"
+  ]
+}
