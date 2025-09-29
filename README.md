@@ -305,4 +305,4 @@ Este projeto está licenciado sob a Licença MIT - veja o arquivo [LICENSE](LICE
 
 ---
 
-**🚀 Desenvolvido com ❤️ para revolucionar o acesso à informação jurídica no Brasil**
+**🚀 Desenvolvido com ❤️ para revolucionar o acesso à informação tributária no Brasil**

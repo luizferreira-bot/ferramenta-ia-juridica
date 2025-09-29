@@ -424,7 +424,7 @@ class EstrategiaIntegradaABC:
                 "preco": 97,
                 "features": [
                     "Busca inteligente por IA",
-                    "4.561 documentos jurídicos",
+                    "4.561 documentos tributários",
                     "Monitoramento Reforma Tributária",
                     "100 consultas por mês",
                     "Suporte por email"
@@ -563,7 +563,7 @@ class EstrategiaIntegradaABC:
                 {
                     "fase": "Beta Fechado",
                     "duracao": "2 semanas",
-                    "publico": "100 advogados/contadores selecionados",
+                    "publico": "100 contadores/contadores selecionados",
                     "objetivo": "Feedback e ajustes",
                     "desconto": "50% nos primeiros 3 meses"
                 },
@@ -576,7 +576,7 @@ class EstrategiaIntegradaABC:
                 }
             ],
             "canais": [
-                "LinkedIn (advogados/contadores)",
+                "LinkedIn (contadores/contadores)",
                 "Google Ads (palavras-chave jurídicas)",
                 "Parcerias com escritórios",
                 "Webinars sobre Reforma Tributária",
@@ -637,7 +637,7 @@ provider "aws" {
 }
 
 # VPC e Networking
-resource "aws_vpc" "juridica_vpc" {
+resource "aws_vpc" "tributaria_vpc" {
   cidr_block           = "10.0.0.0/16"
   enable_dns_hostnames = true
   enable_dns_support   = true
@@ -649,7 +649,7 @@ resource "aws_vpc" "juridica_vpc" {
 }
 
 # RDS PostgreSQL para dados estruturados
-resource "aws_db_instance" "juridica_db" {
+resource "aws_db_instance" "tributaria_db" {
   identifier = "taxai-db"
   engine     = "postgres"
   engine_version = "15.4"
@@ -657,12 +657,12 @@ resource "aws_db_instance" "juridica_db" {
   allocated_storage = 1000
   storage_encrypted = true
   
-  db_name  = "juridica"
-  username = "juridica_admin"
+  db_name  = "tributaria"
+  username = "tributaria_admin"
   password = var.db_password
   
   vpc_security_group_ids = [aws_security_group.db_sg.id]
-  db_subnet_group_name   = aws_db_subnet_group.juridica_db_subnet.name
+  db_subnet_group_name   = aws_db_subnet_group.tributaria_db_subnet.name
   
   backup_retention_period = 30
   backup_window          = "03:00-04:00"
@@ -675,7 +675,7 @@ resource "aws_db_instance" "juridica_db" {
 }
 
 # ECS Cluster para API
-resource "aws_ecs_cluster" "juridica_cluster" {
+resource "aws_ecs_cluster" "tributaria_cluster" {
   name = "taxai-cluster"
   
   setting {
@@ -690,7 +690,7 @@ resource "aws_ecs_cluster" "juridica_cluster" {
 }
 
 # Application Load Balancer
-resource "aws_lb" "juridica_alb" {
+resource "aws_lb" "tributaria_alb" {
   name               = "taxai-alb"
   internal           = false
   load_balancer_type = "application"
@@ -706,10 +706,10 @@ resource "aws_lb" "juridica_alb" {
 }
 
 # CloudFront CDN
-resource "aws_cloudfront_distribution" "juridica_cdn" {
+resource "aws_cloudfront_distribution" "tributaria_cdn" {
   origin {
-    domain_name = aws_lb.juridica_alb.dns_name
-    origin_id   = "juridica-api"
+    domain_name = aws_lb.tributaria_alb.dns_name
+    origin_id   = "tributaria-api"
     
     custom_origin_config {
       http_port              = 80
@@ -724,7 +724,7 @@ resource "aws_cloudfront_distribution" "juridica_cdn" {
   default_cache_behavior {
     allowed_methods        = ["DELETE", "GET", "HEAD", "OPTIONS", "PATCH", "POST", "PUT"]
     cached_methods         = ["GET", "HEAD"]
-    target_origin_id       = "juridica-api"
+    target_origin_id       = "tributaria-api"
     compress               = true
     viewer_protocol_policy = "redirect-to-https"
     
@@ -869,7 +869,7 @@ resource "aws_cloudfront_distribution" "juridica_cdn" {
             "seo": {
                 "palavras_chave": [
                     "reforma tributária 2024",
-                    "consulta jurídica IA",
+                    "consulta tributária IA",
                     "legislação brasileira",
                     "busca jurisprudência",
                     "IBS CBS reforma"
@@ -912,7 +912,7 @@ resource "aws_cloudfront_distribution" "juridica_cdn" {
         parcerias = {
             "escritorios_advocacia": {
                 "tier_1": ["Machado Meyer", "Pinheiro Neto", "Tozzini Freire"],
-                "tier_2": ["Escritórios regionais (50+ advogados)"],
+                "tier_2": ["Escritórios regionais (50+ contadores)"],
                 "proposta": "Licença enterprise com desconto + co-marketing"
             },
             "consultorias_tributarias": {
@@ -1090,7 +1090,7 @@ resource "aws_cloudfront_distribution" "juridica_cdn" {
         
         self.log_message(f"\n💾 Relatório completo: relatorio_final_integrado.json", "GERAL")
         self.log_message("=" * 100, "GERAL")
-        self.log_message("🏆 MISSÃO CUMPRIDA: FERRAMENTA IA JURÍDICA TOTALMENTE OPERACIONAL!", "GERAL")
+        self.log_message("🏆 MISSÃO CUMPRIDA: FERRAMENTA TAXAI TOTALMENTE OPERACIONAL!", "GERAL")
         self.log_message("=" * 100, "GERAL")
 
 def main():

@@ -129,7 +129,7 @@ class DemoCompleta:
                 """
 import sys
 sys.path.append('.')
-from api_juridica import executar_servidor
+from api_tributaria import executar_servidor
 executar_servidor(host='localhost', port=8080)
                 """
             ], stdout=subprocess.PIPE, stderr=subprocess.PIPE)
@@ -276,7 +276,7 @@ executar_servidor(host='localhost', port=8080)
         # Funcionalidades demonstradas
         self.log_message(f"\n✅ FUNCIONALIDADES DEMONSTRADAS:")
         funcionalidades = [
-            "Coleta massiva de dados jurídicos",
+            "Coleta massiva de dados tributários",
             "Banco de dados SQLite com schema otimizado",
             "Sistema de busca textual e semântica",
             "API REST completa com FastAPI",

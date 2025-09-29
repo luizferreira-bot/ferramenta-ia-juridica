@@ -214,7 +214,7 @@ class AnaliseGaps:
                 esforco="2-4 semanas",
                 impacto="MÉDIO",
                 status="PENDENTE",
-                dependencias=["Análise jurídica"],
+                dependencias=["Análise tributária"],
                 descricao="Verificar direitos autorais, fair use, licenças para redistribuição de conteúdo público"
             ),
             Gap(

@@ -135,7 +135,7 @@ class PlanoAcaoImediato:
                 prazo="1-2 semanas",
                 responsavel="Advogado Especialista + Desenvolvedor",
                 recursos_necessarios=[
-                    "Consultoria jurídica especializada (R$ 5.000)",
+                    "ConsultorTaxAI especializada (R$ 5.000)",
                     "Ferramentas de compliance",
                     "Auditoria de segurança"
                 ],
@@ -291,7 +291,7 @@ class PlanoAcaoImediato:
                 prazo="3-5 dias",
                 responsavel="Advogado Especialista",
                 recursos_necessarios=[
-                    "Advogado com experiência em SaaS jurídico",
+                    "Advogado com experiência em SaaS tributário",
                     "Análise de concorrentes",
                     "Revisão de compliance"
                 ],
@@ -303,7 +303,7 @@ class PlanoAcaoImediato:
                     "Processo de cancelamento"
                 ],
                 criterios_sucesso=[
-                    "Termos juridicamente sólidos",
+                    "Termos tributariamente sólidos",
                     "Proteção adequada da empresa",
                     "Clareza para usuários",
                     "Compliance com regulações"
@@ -437,7 +437,7 @@ class PlanoAcaoImediato:
         investimentos = {
             "setup_inicial": {
                 "constituicao_empresa": 6500,  # Contador + Advogado + Taxas
-                "lgpd_compliance": 5000,       # Consultoria jurídica
+                "lgpd_compliance": 5000,       # ConsultorTaxAI
                 "termos_servico": 3000,        # Advogado especialista
                 "conta_bancaria": 500,         # Taxas de abertura
                 "subtotal": 15000

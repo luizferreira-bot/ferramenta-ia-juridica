@@ -72,7 +72,7 @@ class EstatisticasResponse(BaseModel):
 # Inicializar FastAPI
 app = FastAPI(
     title="API TaxAI",
-    description="API para busca e consulta de documentos jurídicos com IA",
+    description="API para busca e consulta de documentos tributários com IA",
     version="1.0.0"
 )
 
@@ -112,7 +112,7 @@ async def root():
     return {
         "nome": "API TaxAI",
         "versao": "1.0.0",
-        "descricao": "API para busca e consulta de documentos jurídicos com IA",
+        "descricao": "API para busca e consulta de documentos tributários com IA",
         "endpoints": {
             "busca_simples": "/busca/simples",
             "busca_chunks": "/busca/chunks", 

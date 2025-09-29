@@ -357,7 +357,7 @@ class PlanoExpansaoMassiva:
             "documentos_estimados": sum(f.estimativa_docs for f in self.fontes_tributarias if f.tipo in ["federal", "previdenciario"] and f.prioridade <= 2) + 5000,
             "recursos_necessarios": [
                 "4 desenvolvedores sênior",
-                "2 especialistas jurídicos",
+                "2 especialistas tributários",
                 "Infraestrutura AWS escalável",
                 "Monitoramento 24/7"
             ],
@@ -382,7 +382,7 @@ class PlanoExpansaoMassiva:
             "documentos_estimados": sum(f.estimativa_docs for f in self.fontes_tributarias if f.tipo == "federal" and f.prioridade == 3),
             "recursos_necessarios": [
                 "6 desenvolvedores",
-                "3 especialistas jurídicos",
+                "3 especialistas tributários",
                 "Processamento de jurisprudência",
                 "Machine Learning para categorização"
             ],
@@ -406,7 +406,7 @@ class PlanoExpansaoMassiva:
             "documentos_estimados": sum(f.estimativa_docs for f in self.fontes_tributarias if f.tipo == "estadual"),
             "recursos_necessarios": [
                 "8 desenvolvedores",
-                "4 especialistas jurídicos regionais",
+                "4 especialistas tributários regionais",
                 "Scrapers especializados por estado",
                 "Processamento paralelo massivo"
             ],
@@ -537,7 +537,7 @@ class PlanoExpansaoMassiva:
             "titulo": "Plano de Expansão Massiva - Base Jurídica Completa do Brasil",
             "data_criacao": datetime.now().isoformat(),
             "resumo_executivo": {
-                "objetivo": "Criar a maior e mais completa base de dados jurídicos do Brasil",
+                "objetivo": "Criar a maior e mais completa base de dados tributários do Brasil",
                 "escopo": "Federal + 27 Estados + 100 Municípios + Previdenciário + Reforma Tributária",
                 "total_fontes": estimativas["total_fontes"],
                 "total_documentos": estimativas["total_documentos_estimados"],

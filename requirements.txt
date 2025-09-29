@@ -1,4 +1,4 @@
-# Ferramenta de TaxAI - Dependências Python
+# TaxAI - Inteligência Artificial Tributária - Dependências Python
 # Versão: 1.0.0
 # Data: 2024-09-26
 

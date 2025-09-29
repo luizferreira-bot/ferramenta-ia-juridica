@@ -85,7 +85,8 @@ def verificar_nomenclatura():
         "IA Jurídica",
         "ferramenta jurídica",
         "Ferramenta de IA Jurídica",
-        "ia-juridica"
+        "ia-juridica",
+        "juridica-ia"
     ]
     
     arquivos_para_verificar = [

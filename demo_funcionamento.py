@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 Demonstração do funcionamento da ferramenta com dados simulados
-Mostra como seria o processamento de documentos jurídicos
+Mostra como seria o processamento de documentos tributários
 """
 
 import json

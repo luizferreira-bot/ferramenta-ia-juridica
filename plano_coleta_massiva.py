@@ -391,7 +391,7 @@ class ColetorMassivo:
     
     def executar_coleta_massiva_completa(self):
         """Executa coleta massiva de todas as fontes"""
-        self.log_message("🚀 INICIANDO COLETA MASSIVA DE DADOS JURÍDICOS")
+        self.log_message("🚀 INICIANDO COLETA MASSIVA DE DADOS TRIBUTÁRIOS")
         self.log_message("=" * 60)
         
         self.stats['tempo_inicio'] = time.time()

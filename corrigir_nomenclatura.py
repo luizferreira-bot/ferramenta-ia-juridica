@@ -13,26 +13,26 @@ def criar_mapeamento_nomenclatura():
     return {
         # Textos principais
         "TaxAI": "TaxAI",
-        "ia-juridica": "taxai",
+        "taxai": "taxai",
         "Ferramenta de TaxAI": "TaxAI - Inteligência Artificial Tributária",
-        "ferramenta-ia-juridica": "taxai-tributaria",
+        "ferramenta-taxai": "taxai-tributaria",
         
         # URLs e domínios
-        "https://ia-juridica.com.br": "https://taxai.com.br",
-        "https://api.ia-juridica.com.br": "https://api.taxai.com.br",
-        "https://docs.ia-juridica.com.br": "https://docs.taxai.com.br",
+        "https://taxai.com.br": "https://taxai.com.br",
+        "https://api.taxai.com.br": "https://api.taxai.com.br",
+        "https://docs.taxai.com.br": "https://docs.taxai.com.br",
         
         # Descrições técnicas
-        "plataforma de inteligência artificial para profissionais do direito": "plataforma de inteligência artificial tributária para contadores e tributaristas",
-        "profissionais do direito e contabilidade": "contadores, tributaristas e profissionais da área fiscal",
+        "plataforma de inteligência artificial para contadores e tributaristas": "plataforma de inteligência artificial tributária para contadores e tributaristas",
+        "contadores e tributaristas e contabilidade": "contadores, tributaristas e profissionais da área fiscal",
         
         # Comentários em código
         "# Ferramenta de TaxAI": "# TaxAI - Inteligência Artificial Tributária",
         "Ferramenta TaxAI": "TaxAI",
         
         # Nomes de variáveis e funções (mantendo compatibilidade)
-        "api_juridica": "api_taxai",
-        "juridica": "tributaria"
+        "api_tributaria": "api_taxai",
+        "tributaria": "tributaria"
     }
 
 def corrigir_arquivo(caminho_arquivo, mapeamento):
@@ -96,16 +96,16 @@ def corrigir_urls_especiais():
         return False
 
 def renomear_arquivo_api():
-    """Renomeia api_juridica.py para api_taxai.py"""
+    """Renomeia api_tributaria.py para api_taxai.py"""
     print("\n📁 Renomeando arquivo principal da API...")
     
     try:
-        if os.path.exists('api_juridica.py'):
-            os.rename('api_juridica.py', 'api_taxai.py')
-            print("   ✅ api_juridica.py → api_taxai.py")
+        if os.path.exists('api_tributaria.py'):
+            os.rename('api_tributaria.py', 'api_taxai.py')
+            print("   ✅ api_tributaria.py → api_taxai.py")
             return True
         else:
-            print("   ℹ️  Arquivo api_juridica.py não encontrado")
+            print("   ℹ️  Arquivo api_tributaria.py não encontrado")
             return False
     except Exception as e:
         print(f"   ❌ Erro ao renomear: {e}")
@@ -114,7 +114,7 @@ def renomear_arquivo_api():
 def main():
     """Função principal"""
     print("=" * 60)
-    print("🔄 CORREÇÃO DE NOMENCLATURA - IA JURÍDICA → TAXAI")
+    print("🔄 CORREÇÃO DE NOMENCLATURA - TAXAI → TAXAI")
     print("=" * 60)
     print(f"Data/Hora: {datetime.now().strftime('%Y-%m-%d %H:%M:%S')}")
     print()
@@ -124,7 +124,7 @@ def main():
     # Arquivos para corrigir
     arquivos_para_corrigir = [
         'README.md',
-        'api_juridica.py',
+        'api_tributaria.py',
         'requirements.txt',
         'go_live_status.json',
         'sistema_monitoramento.json',

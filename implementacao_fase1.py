@@ -502,7 +502,7 @@ class ColetorFase1:
     def extrair_palavras_chave(self, texto):
         """Extrai palavras-chave relevantes do texto"""
         # Palavras-chave jurídicas importantes
-        palavras_juridicas = [
+        palavras_tributarias = [
             "lei", "decreto", "portaria", "instrução", "normativa", "resolução",
             "artigo", "parágrafo", "inciso", "alínea", "caput", "vigência",
             "revogação", "alteração", "regulamentação", "aplicação",
@@ -513,7 +513,7 @@ class ColetorFase1:
         texto_lower = texto.lower()
         palavras_encontradas = []
         
-        for palavra in palavras_juridicas:
+        for palavra in palavras_tributarias:
             if palavra in texto_lower:
                 palavras_encontradas.append(palavra)
         

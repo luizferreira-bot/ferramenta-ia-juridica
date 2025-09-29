@@ -100,7 +100,7 @@ def create_database_schema(db_config):
             updated_at TIMESTAMP DEFAULT NOW()
         );
 
-        -- Hierarquia de categorias jurídicas
+        -- Hierarquia de categorias tributárias
         CREATE TABLE IF NOT EXISTS categorias (
             id SERIAL PRIMARY KEY,
             nome VARCHAR(100) NOT NULL,
