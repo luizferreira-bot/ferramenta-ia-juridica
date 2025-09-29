@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Script para corrigir nomenclatura de "IA Jurídica" para "TaxAI" em toda a aplicação
+Script para corrigir nomenclatura de "TaxAI" para "TaxAI" em toda a aplicação
 """
 
 import os
@@ -12,9 +12,9 @@ def criar_mapeamento_nomenclatura():
     """Define o mapeamento de termos antigos para novos"""
     return {
         # Textos principais
-        "IA Jurídica": "TaxAI",
+        "TaxAI": "TaxAI",
         "ia-juridica": "taxai",
-        "Ferramenta de IA Jurídica": "TaxAI - Inteligência Artificial Tributária",
+        "Ferramenta de TaxAI": "TaxAI - Inteligência Artificial Tributária",
         "ferramenta-ia-juridica": "taxai-tributaria",
         
         # URLs e domínios
@@ -27,8 +27,8 @@ def criar_mapeamento_nomenclatura():
         "profissionais do direito e contabilidade": "contadores, tributaristas e profissionais da área fiscal",
         
         # Comentários em código
-        "# Ferramenta de IA Jurídica": "# TaxAI - Inteligência Artificial Tributária",
-        "Ferramenta IA Jurídica": "TaxAI",
+        "# Ferramenta de TaxAI": "# TaxAI - Inteligência Artificial Tributária",
+        "Ferramenta TaxAI": "TaxAI",
         
         # Nomes de variáveis e funções (mantendo compatibilidade)
         "api_juridica": "api_taxai",

@@ -205,7 +205,7 @@ class AnaliseGaps:
                 impacto="ALTO",
                 status="PENDENTE",
                 dependencias=["Advogado especialista"],
-                descricao="Termos específicos para ferramenta jurídica, limitações de responsabilidade, SLA"
+                descricao="Termos específicos para TaxAI, limitações de responsabilidade, SLA"
             ),
             Gap(
                 categoria="Legal/Compliance",
@@ -225,7 +225,7 @@ class AnaliseGaps:
                 impacto="MÉDIO",
                 status="PENDENTE",
                 dependencias=[],
-                descricao="Registrar marca 'IA Jurídica', domínios .com.br, proteção intelectual"
+                descricao="Registrar marca 'TaxAI', domínios .com.br, proteção intelectual"
             ),
             Gap(
                 categoria="Legal/Compliance",

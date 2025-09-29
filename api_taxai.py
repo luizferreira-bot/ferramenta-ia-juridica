@@ -71,7 +71,7 @@ class EstatisticasResponse(BaseModel):
 
 # Inicializar FastAPI
 app = FastAPI(
-    title="API Jurídica IA",
+    title="API TaxAI",
     description="API para busca e consulta de documentos jurídicos com IA",
     version="1.0.0"
 )
@@ -110,7 +110,7 @@ def verificar_base_dados():
 async def root():
     """Endpoint raiz com informações da API"""
     return {
-        "nome": "API Jurídica IA",
+        "nome": "API TaxAI",
         "versao": "1.0.0",
         "descricao": "API para busca e consulta de documentos jurídicos com IA",
         "endpoints": {
@@ -336,7 +336,7 @@ async def documentos_recentes(
 # Função para executar o servidor
 def executar_servidor(host="0.0.0.0", port=8080):
     """Executa o servidor da API"""
-    print(f"🚀 Iniciando API Jurídica IA em http://{host}:{port}")
+    print(f"🚀 Iniciando API TaxAI em http://{host}:{port}")
     print(f"📖 Documentação disponível em http://{host}:{port}/docs")
     print(f"🔍 Teste a API em http://{host}:{port}/health")
     

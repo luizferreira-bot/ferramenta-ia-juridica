@@ -285,7 +285,7 @@ class EstrategiaIntegradaABC:
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>IA Jurídica - A Revolução na Pesquisa Legal</title>
+    <title>TaxAI - A Revolução na Pesquisa Legal</title>
     <style>
         * { margin: 0; padding: 0; box-sizing: border-box; }
         body { font-family: 'Segoe UI', sans-serif; line-height: 1.6; }
@@ -305,7 +305,7 @@ class EstrategiaIntegradaABC:
 <body>
     <section class="hero">
         <div class="container">
-            <h1>🤖 IA Jurídica</h1>
+            <h1>🤖 TaxAI</h1>
             <p>A primeira ferramenta de IA que entende TODA a legislação brasileira</p>
             <p><strong>4.561 documentos • Reforma Tributária • Busca Inteligente</strong></p>
             <button class="cta-button" onclick="window.location.href='#pricing'">Começar Agora - R$ 97/mês</button>
@@ -482,7 +482,7 @@ class EstrategiaIntegradaABC:
             "etapas": [
                 {
                     "passo": 1,
-                    "titulo": "Bem-vindo à IA Jurídica!",
+                    "titulo": "Bem-vindo à TaxAI!",
                     "descricao": "Vamos configurar sua conta em 3 minutos",
                     "acao": "tutorial_inicial"
                 },

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Script de verificação de saúde da aplicação TaxAI (anteriormente IA Jurídica)
+Script de verificação de saúde da aplicação TaxAI (anteriormente TaxAI)
 """
 
 import sys

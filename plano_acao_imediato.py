@@ -287,7 +287,7 @@ class PlanoAcaoImediato:
             
             AcaoImediata(
                 gap="Termos de Serviço Jurídicos",
-                acao="Criar termos específicos para ferramenta jurídica",
+                acao="Criar termos específicos para TaxAI",
                 prazo="3-5 dias",
                 responsavel="Advogado Especialista",
                 recursos_necessarios=[
