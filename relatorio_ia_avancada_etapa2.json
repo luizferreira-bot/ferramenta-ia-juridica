@@ -1,0 +1,82 @@
+{
+  "timestamp": "2025-09-29T13:55:34.004586",
+  "sistema": "IA Avançada TaxAI Etapa 2",
+  "consultas_processadas": 5,
+  "resultados_consultas": [
+    {
+      "consulta": "Qual é a alíquota do ICMS para produtos alimentícios?",
+      "resposta": "Erro ao processar consulta: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: htt...",
+      "confianca": 0.0,
+      "fontes_encontradas": 0,
+      "categoria": "erro",
+      "tempo_processamento": 0.0
+    },
+    {
+      "consulta": "Como funciona o Simples Nacional para microempresas?",
+      "resposta": "Erro ao processar consulta: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: htt...",
+      "confianca": 0.0,
+      "fontes_encontradas": 0,
+      "categoria": "erro",
+      "tempo_processamento": 0.0
+    },
+    {
+      "consulta": "Quais são os impactos da Reforma Tributária no IPI?",
+      "resposta": "Erro ao processar consulta: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: htt...",
+      "confianca": 0.0,
+      "fontes_encontradas": 0,
+      "categoria": "erro",
+      "tempo_processamento": 0.0
+    },
+    {
+      "consulta": "Regras de ISS para serviços de tecnologia",
+      "resposta": "Erro ao processar consulta: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: htt...",
+      "confianca": 0.0,
+      "fontes_encontradas": 0,
+      "categoria": "erro",
+      "tempo_processamento": 0.0
+    },
+    {
+      "consulta": "Prazo para recolhimento do PIS/COFINS",
+      "resposta": "Erro ao processar consulta: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: htt...",
+      "confianca": 0.0,
+      "fontes_encontradas": 0,
+      "categoria": "erro",
+      "tempo_processamento": 0.0
+    }
+  ],
+  "analise_preditiva": {
+    "timestamp": "2025-09-29T13:55:34.004554",
+    "tendencias_temporais": [
+      [
+        "2025",
+        "tributario",
+        435
+      ]
+    ],
+    "distribuicao_jurisdicao": [
+      [
+        "estadual",
+        "tributario",
+        405
+      ],
+      [
+        "municipal",
+        "tributario",
+        30
+      ]
+    ],
+    "documentos_reforma": 0,
+    "insights": [
+      "🏛️ Alta concentração de normas estaduais (93.1%)",
+      "⚠️ Reforma Tributária pode impactar significativamente a legislação atual",
+      "📊 Recomenda-se monitoramento contínuo das mudanças normativas"
+    ]
+  },
+  "estatisticas": {
+    "confianca_media": 0.0,
+    "tempo_medio_processamento": 0.0,
+    "categorias_identificadas": [
+      "erro"
+    ]
+  }
+}

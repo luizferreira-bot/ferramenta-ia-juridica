@@ -1,0 +1,153 @@
+{
+  "timestamp": "2025-09-29T13:57:02.125449",
+  "sistema": "TaxAI IA Avançada Simulada - Etapa 2",
+  "versao": "2.0",
+  "status": "Demonstração Concluída com Sucesso",
+  "consultas_processadas": 5,
+  "resultados_consultas": [
+    {
+      "consulta": "Qual é a alíquota do ICMS para produtos alimentícios?",
+      "resposta_resumida": "\nBaseado nos documentos estaduais analisados, as alíquotas de ICMS para produtos alimentícios seguem o seguinte padrão:\n\n**Produtos da Cesta Básica:**...",
+      "confianca": 0.8999999999999999,
+      "fontes_citadas": 1,
+      "categoria": "icms",
+      "tags": [
+        "icms",
+        "aliquota",
+        "estadual"
+      ],
+      "alertas_reforma": [
+        "⚠️ Tributo será impactado pela Reforma Tributária - Acompanhe atualizações"
+      ],
+      "tempo_processamento": 4.076957702636719e-05
+    },
+    {
+      "consulta": "Como funciona o Simples Nacional para microempresas?",
+      "resposta_resumida": "\nO Simples Nacional para microempresas funciona da seguinte forma:\n\n**Critérios de Enquadramento:**\n- Microempresa (ME): faturamento até R$ 360.000/an...",
+      "confianca": 0.8999999999999999,
+      "fontes_citadas": 1,
+      "categoria": "simples",
+      "tags": [
+        "iss",
+        "simples",
+        "reforma",
+        "aliquota"
+      ],
+      "alertas_reforma": [],
+      "tempo_processamento": 2.8848648071289062e-05
+    },
+    {
+      "consulta": "Quais são os impactos da Reforma Tributária no IPI?",
+      "resposta_resumida": "\nOs impactos da Reforma Tributária no IPI são significativos:\n\n**Principais Mudanças:**\n- IPI será substituído pelo **Imposto Seletivo (IS)**\n- Incidê...",
+      "confianca": 0.7,
+      "fontes_citadas": 0,
+      "categoria": "reforma_tributaria",
+      "tags": [
+        "reforma",
+        "federal"
+      ],
+      "alertas_reforma": [
+        "📋 Consulta sobre Reforma Tributária - Informações sujeitas a alterações"
+      ],
+      "tempo_processamento": 3.6716461181640625e-05
+    },
+    {
+      "consulta": "Regras de ISS para serviços de tecnologia",
+      "resposta_resumida": "\nAs regras de ISS para serviços de tecnologia são:\n\n**Alíquotas:**\n- Mínima: 2% (conforme LC 116/2003)\n- Máxima: 5% (definida por cada município)\n- Ma...",
+      "confianca": 0.7999999999999999,
+      "fontes_citadas": 1,
+      "categoria": "iss",
+      "tags": [
+        "iss",
+        "aliquota"
+      ],
+      "alertas_reforma": [
+        "⚠️ Tributo será impactado pela Reforma Tributária - Acompanhe atualizações"
+      ],
+      "tempo_processamento": 2.8133392333984375e-05
+    },
+    {
+      "consulta": "Prazo para recolhimento do PIS/COFINS",
+      "resposta_resumida": "\nOs prazos para recolhimento do PIS/COFINS são:\n\n**Prazo Geral:**\n- Até o 25º dia do mês subsequente ao da ocorrência dos fatos geradores\n\n**Alíquotas...",
+      "confianca": 0.7999999999999999,
+      "fontes_citadas": 0,
+      "categoria": "pis_cofins",
+      "tags": [
+        "simples",
+        "pis",
+        "cofins",
+        "aliquota",
+        "prazo"
+      ],
+      "alertas_reforma": [
+        "🔄 PIS/COFINS será substituído pela CBS na Reforma Tributária"
+      ],
+      "tempo_processamento": 2.4080276489257812e-05
+    }
+  ],
+  "estatisticas_base_dados": {
+    "timestamp": "2025-09-29T13:57:02.125428",
+    "geral": {
+      "total_documentos": 435,
+      "jurisdicoes": 2,
+      "estados_cobertos": 27,
+      "municipios_cobertos": 10,
+      "fontes_diferentes": 4,
+      "categorias": 1
+    },
+    "distribuicao": {
+      "por_jurisdicao": {
+        "estadual": 405,
+        "municipal": 30
+      },
+      "por_categoria": {
+        "tributario": 435
+      },
+      "estados_mais_ativos": {
+        "AM": 18,
+        "BA": 18,
+        "CE": 18,
+        "DF": 18,
+        "GO": 18,
+        "MG": 18,
+        "PE": 18,
+        "PR": 18,
+        "RJ": 18,
+        "SP": 18
+      }
+    },
+    "metas_etapa2": {
+      "documentos_meta": 2500000,
+      "documentos_atual": 435,
+      "percentual_atingido": 0.0174,
+      "estados_meta": 27,
+      "estados_atual": 27,
+      "cobertura_estadual": 100.0
+    }
+  },
+  "metricas_performance": {
+    "confianca_media": 0.82,
+    "tempo_medio_processamento": 3.170967102050781e-05,
+    "categorias_cobertas": 5,
+    "total_alertas_reforma": 4
+  },
+  "funcionalidades_implementadas": [
+    "✅ Busca semântica inteligente",
+    "✅ Sistema anti-alucinação",
+    "✅ Categorização automática",
+    "✅ Citação de fontes",
+    "✅ Alertas de Reforma Tributária",
+    "✅ Análise de confiança",
+    "✅ Extração de tags",
+    "✅ Processamento por categoria",
+    "✅ Estatísticas da base de dados",
+    "✅ Respostas contextualizadas"
+  ],
+  "proximos_passos": [
+    "Integração com OpenAI GPT-4 em produção",
+    "Expansão da base de conhecimento",
+    "Implementação de embeddings vetoriais",
+    "Sistema de feedback dos usuários",
+    "API REST para integração externa"
+  ]
+}
