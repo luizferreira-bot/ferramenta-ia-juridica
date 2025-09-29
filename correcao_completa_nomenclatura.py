@@ -18,10 +18,10 @@ def criar_mapeamento_completo():
         "TaxAI": "TaxAI",
         "TaxAI": "TaxAI", 
         "TAXAI": "TAXAI",
-        "Ferramenta de TaxAI": "TaxAI - Inteligência Artificial Tributária",
+        "TaxAI - Inteligência Artificial Tributária": "TaxAI - Inteligência Artificial Tributária",
         "TaxAI - inteligência artificial tributária": "TaxAI - inteligência artificial tributária",
-        "Ferramenta TaxAI": "TaxAI",
-        "FERRAMENTA TAXAI": "TAXAI",
+        "TaxAI": "TaxAI",
+        "TAXAI": "TAXAI",
         
         # Contextos específicos
         "dados tributários": "dados tributários",
@@ -34,12 +34,12 @@ def criar_mapeamento_completo():
         "especialistas tributários": "especialistas tributários",
         "SaaS tributário": "SaaS tributário",
         "experiência em SaaS tributário": "experiência em SaaS tributário",
-        "ConsultorTaxAI": "Consultoria tributária",
-        "consultorTaxAI": "consultoria tributária",
+        "Consultoria tributária": "Consultoria tributária",
+        "consultoria tributária": "consultoria tributária",
         
         # Comentários e logs
-        "# Ferramenta de TaxAI": "# TaxAI - Inteligência Artificial Tributária",
-        "FERRAMENTA TAXAI TOTALMENTE OPERACIONAL": "TAXAI TOTALMENTE OPERACIONAL",
+        "# TaxAI - Inteligência Artificial Tributária": "# TaxAI - Inteligência Artificial Tributária",
+        "TAXAI TOTALMENTE OPERACIONAL": "TAXAI TOTALMENTE OPERACIONAL",
         "COLETA MASSIVA DE DADOS TRIBUTÁRIOS": "COLETA MASSIVA DE DADOS TRIBUTÁRIOS",
         "processamento de documentos tributários": "processamento de documentos tributários",
         "categorias tributárias": "categorias tributárias",

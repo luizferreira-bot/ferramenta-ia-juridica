@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Demonstração Completa da Ferramenta TaxAI
+Demonstração Completa da TaxAI
 Executa todos os componentes e mostra o funcionamento completo
 """
 

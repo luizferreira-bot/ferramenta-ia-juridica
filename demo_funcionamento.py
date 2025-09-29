@@ -278,7 +278,7 @@ Baseado na legislação brasileira encontrada, posso responder sua pergunta sobr
     
     def demonstrar_funcionamento(self):
         """Demonstra o funcionamento completo da ferramenta"""
-        self.log_message("🎯 DEMONSTRAÇÃO: Ferramenta de TaxAI")
+        self.log_message("🎯 DEMONSTRAÇÃO: TaxAI - Inteligência Artificial Tributária")
         self.log_message("=" * 60)
         
         # 1. Processar documentos

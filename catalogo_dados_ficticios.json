@@ -1,0 +1,112 @@
+{
+  "timestamp_analise": "2025-09-29T11:45:00.000000",
+  "dados_ficticios_identificados": {
+    "go_live_status.json": {
+      "problemas": [
+        {
+          "campo": "data_lancamento",
+          "valor_atual": "2025-09-26T21:30:21.256109",
+          "problema": "Data de lançamento fictícia - sistema ainda em desenvolvimento",
+          "acao_necessaria": "Alterar para status de desenvolvimento ou remover data"
+        },
+        {
+          "campo": "status",
+          "valor_atual": "ATIVO",
+          "problema": "Status indica sistema ativo quando ainda está em desenvolvimento",
+          "acao_necessaria": "Alterar para 'EM_DESENVOLVIMENTO' ou 'BETA'"
+        },
+        {
+          "campo": "usuarios_cadastrados",
+          "valor_atual": 58,
+          "problema": "Número fictício de usuários",
+          "acao_necessaria": "Alterar para 0 ou remover campo"
+        },
+        {
+          "campo": "consultas_realizadas",
+          "valor_atual": 318,
+          "problema": "Número fictício de consultas",
+          "acao_necessaria": "Alterar para 0 ou remover campo"
+        },
+        {
+          "campo": "receita_gerada",
+          "valor_atual": 6224,
+          "problema": "Receita fictícia - sistema não está comercialmente ativo",
+          "acao_necessaria": "Alterar para 0 ou remover campo"
+        },
+        {
+          "campo": "documentos_processados",
+          "valor_atual": 4561,
+          "problema": "Número fictício de documentos processados",
+          "acao_necessaria": "Usar número real baseado em testes ou alterar para 0"
+        },
+        {
+          "campo": "urls_ativas",
+          "valor_atual": ["https://taxai.com.br", "https://api.taxai.com.br", "https://docs.taxai.com.br"],
+          "problema": "URLs fictícias - domínios não registrados/ativos",
+          "acao_necessaria": "Remover ou marcar como 'planejadas'"
+        },
+        {
+          "campo": "monitoramento",
+          "valor_atual": "24/7 ativo",
+          "problema": "Monitoramento fictício para sistema em desenvolvimento",
+          "acao_necessaria": "Alterar para 'Em configuração' ou 'Planejado'"
+        },
+        {
+          "campo": "suporte",
+          "valor_atual": "Email + Chat ao vivo",
+          "problema": "Suporte fictício não implementado",
+          "acao_necessaria": "Alterar para 'Em desenvolvimento' ou 'Planejado'"
+        }
+      ]
+    },
+    "health_check_results.json": {
+      "problemas": [
+        {
+          "campo": "dados duplicados",
+          "problema": "Contém os mesmos dados fictícios do go_live_status.json",
+          "acao_necessaria": "Atualizar após correção do arquivo principal"
+        }
+      ]
+    },
+    "campanha_lancamento.json": {
+      "problemas": [
+        {
+          "campo": "investimento",
+          "valor_atual": {"total": 95000},
+          "problema": "Valores de investimento fictícios/aspiracionais",
+          "acao_necessaria": "Marcar como 'orçamento_planejado' ou ajustar para valores reais"
+        },
+        {
+          "campo": "publico.100 advogados/contadores selecionados",
+          "problema": "Público fictício não selecionado ainda",
+          "acao_necessaria": "Alterar para 'A selecionar' ou 'Planejado'"
+        },
+        {
+          "campo": "objetivo.1000 usuários pagantes",
+          "problema": "Meta aspiracional apresentada como fato",
+          "acao_necessaria": "Marcar claramente como 'meta' ou 'objetivo'"
+        }
+      ]
+    }
+  },
+  "nomenclatura_obsoleta": {
+    "termos_encontrados": [
+      "IA Jurídica",
+      "ferramenta jurídica",
+      "Ferramenta de IA Jurídica"
+    ],
+    "arquivos_afetados": [
+      "README.md",
+      "api_taxai.py",
+      "interface_web.html",
+      "landing_page_vendas.html"
+    ],
+    "acao_necessaria": "Substituir por 'TaxAI', 'IA Tributária' ou 'Ferramenta de IA Tributária'"
+  },
+  "resumo_impacto": {
+    "total_arquivos_afetados": 4,
+    "total_campos_ficticios": 11,
+    "prioridade": "ALTA",
+    "risco": "Dados fictícios podem enganar stakeholders sobre o real estado do projeto"
+  }
+}

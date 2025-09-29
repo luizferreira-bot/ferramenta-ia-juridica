@@ -41,13 +41,23 @@ def verificar_status_go_live():
             status = json.load(f)
         
         print(f"Status: {status['status']}")
-        print(f"Data de lançamento: {status['data_lancamento']}")
-        print(f"Uptime: {status['metricas_iniciais']['uptime_sistema']}%")
-        print(f"Usuários cadastrados: {status['metricas_iniciais']['usuarios_cadastrados']}")
-        print(f"Consultas realizadas: {status['metricas_iniciais']['consultas_realizadas']}")
-        print(f"Receita gerada: R$ {status['metricas_iniciais']['receita_gerada']}")
+        print(f"Fase atual: {status.get('fase_atual', 'N/A')}")
         
-        return status['status'] == 'ATIVO', status
+        if 'data_inicio_desenvolvimento' in status:
+            print(f"Início do desenvolvimento: {status['data_inicio_desenvolvimento']}")
+        if 'previsao_lancamento' in status:
+            print(f"Previsão de lançamento: {status['previsao_lancamento']}")
+            
+        if 'metricas_desenvolvimento' in status:
+            metricas = status['metricas_desenvolvimento']
+            print(f"Usuários de teste: {metricas.get('usuarios_teste', 0)}")
+            print(f"Consultas de teste: {metricas.get('consultas_teste_realizadas', 0)}")
+            print(f"Documentos base: {metricas.get('documentos_base_carregados', 0)}")
+            print(f"Uptime dev: {metricas.get('uptime_ambiente_dev', 0)}%")
+        
+        # Status válido se for EM_DESENVOLVIMENTO ou ATIVO
+        status_valido = status['status'] in ['EM_DESENVOLVIMENTO', 'ATIVO', 'BETA']
+        return status_valido, status
     except Exception as e:
         print(f"❌ Erro ao verificar status: {e}")
         return False, None

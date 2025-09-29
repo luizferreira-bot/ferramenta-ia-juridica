@@ -1,19 +1,19 @@
 {
-  "estrategia": "Lan\u00e7amento Beta Fechado \u2192 P\u00fablico Geral",
-  "fases": [
+  "estrategia_planejada": "Lançamento Beta Fechado → Público Geral",
+  "fases_planejadas": [
     {
       "fase": "Beta Fechado",
-      "duracao": "2 semanas",
-      "publico": "100 advogados/contadores selecionados",
+      "duracao_estimada": "2 semanas",
+      "publico_alvo": "100 advogados/contadores (a selecionar)",
       "objetivo": "Feedback e ajustes",
-      "desconto": "50% nos primeiros 3 meses"
+      "desconto_planejado": "50% nos primeiros 3 meses"
     },
     {
-      "fase": "Lan\u00e7amento P\u00fablico",
-      "duracao": "1 m\u00eas",
-      "publico": "Mercado geral",
-      "objetivo": "1000 usu\u00e1rios pagantes",
-      "desconto": "30% no primeiro m\u00eas"
+      "fase": "Lançamento Público",
+      "duracao_estimada": "1 mês",
+      "publico_alvo": "Mercado geral",
+      "meta_usuarios": "1000 usuários pagantes",
+      "desconto_planejado": "30% no primeiro mês"
     }
   ],
   "canais": [
@@ -24,11 +24,12 @@
     "Content marketing (blog)",
     "Email marketing"
   ],
-  "investimento": {
+  "orcamento_planejado": {
     "ads_digitais": 50000,
     "content_marketing": 20000,
     "eventos_webinars": 15000,
     "parcerias": 10000,
-    "total": 95000
+    "total_estimado": 95000,
+    "status": "Aguardando aprovação de investimento"
   }
 }

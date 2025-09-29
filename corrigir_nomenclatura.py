@@ -14,7 +14,7 @@ def criar_mapeamento_nomenclatura():
         # Textos principais
         "TaxAI": "TaxAI",
         "taxai": "taxai",
-        "Ferramenta de TaxAI": "TaxAI - Inteligência Artificial Tributária",
+        "TaxAI - Inteligência Artificial Tributária": "TaxAI - Inteligência Artificial Tributária",
         "ferramenta-taxai": "taxai-tributaria",
         
         # URLs e domínios
@@ -27,8 +27,8 @@ def criar_mapeamento_nomenclatura():
         "contadores e tributaristas e contabilidade": "contadores, tributaristas e profissionais da área fiscal",
         
         # Comentários em código
-        "# Ferramenta de TaxAI": "# TaxAI - Inteligência Artificial Tributária",
-        "Ferramenta TaxAI": "TaxAI",
+        "# TaxAI - Inteligência Artificial Tributária": "# TaxAI - Inteligência Artificial Tributária",
+        "TaxAI": "TaxAI",
         
         # Nomes de variáveis e funções (mantendo compatibilidade)
         "api_tributaria": "api_taxai",

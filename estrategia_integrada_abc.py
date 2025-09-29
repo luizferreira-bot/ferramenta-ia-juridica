@@ -1090,7 +1090,7 @@ resource "aws_cloudfront_distribution" "tributaria_cdn" {
         
         self.log_message(f"\n💾 Relatório completo: relatorio_final_integrado.json", "GERAL")
         self.log_message("=" * 100, "GERAL")
-        self.log_message("🏆 MISSÃO CUMPRIDA: FERRAMENTA TAXAI TOTALMENTE OPERACIONAL!", "GERAL")
+        self.log_message("🏆 MISSÃO CUMPRIDA: TAXAI TOTALMENTE OPERACIONAL!", "GERAL")
         self.log_message("=" * 100, "GERAL")
 
 def main():

@@ -135,7 +135,7 @@ class PlanoAcaoImediato:
                 prazo="1-2 semanas",
                 responsavel="Advogado Especialista + Desenvolvedor",
                 recursos_necessarios=[
-                    "ConsultorTaxAI especializada (R$ 5.000)",
+                    "Consultoria tributária especializada (R$ 5.000)",
                     "Ferramentas de compliance",
                     "Auditoria de segurança"
                 ],
@@ -437,7 +437,7 @@ class PlanoAcaoImediato:
         investimentos = {
             "setup_inicial": {
                 "constituicao_empresa": 6500,  # Contador + Advogado + Taxas
-                "lgpd_compliance": 5000,       # ConsultorTaxAI
+                "lgpd_compliance": 5000,       # Consultoria tributária
                 "termos_servico": 3000,        # Advogado especialista
                 "conta_bancaria": 500,         # Taxas de abertura
                 "subtotal": 15000

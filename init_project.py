@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Script de inicialização do projeto Ferramenta TaxAI
+Script de inicialização do projeto TaxAI
 Cria a estrutura inicial do banco de dados e testa as conexões
 """
 
@@ -265,7 +265,7 @@ def test_chromadb_connection(host, port):
 
 def main():
     """Função principal"""
-    log_message("🚀 Iniciando setup do projeto Ferramenta TaxAI")
+    log_message("🚀 Iniciando setup do projeto TaxAI")
     
     # Configurações (serão obtidas das variáveis de ambiente ou Terraform outputs)
     db_config = {

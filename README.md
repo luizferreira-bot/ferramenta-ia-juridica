@@ -2,7 +2,7 @@
 
 > **A primeira e única IA tributária do Brasil** - Sistema especializado com base de dados tributária própria, busca semântica e anti-alucinação.
 
-[![Status](https://img.shields.io/badge/Status-Produção-green)](https://github.com/luizferreira-bot/ferramenta-taxai)
+[![Status](https://img.shields.io/badge/Status-Desenvolvimento-yellow)](https://github.com/luizferreira-bot/TaxAI)
 [![Licença](https://img.shields.io/badge/Licença-MIT-blue)](LICENSE)
 [![Python](https://img.shields.io/badge/Python-3.11+-blue)](https://python.org)
 [![AWS](https://img.shields.io/badge/AWS-Ready-orange)](https://aws.amazon.com)
@@ -37,7 +37,7 @@ O TaxAI revoluciona o acesso à informação tributária no Brasil através de:
 # Exemplo de uso da API
 import requests
 
-response = requests.post('http://api.taxai.com.br/busca', {
+response = requests.post('http://localhost:5000/busca', {  # API em desenvolvimento
     'query': 'Como calcular ICMS na reforma tributária?',
     'filtros': {'area': 'tributario', 'ano': '2024'}
 })

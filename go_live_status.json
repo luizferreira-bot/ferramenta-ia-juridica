@@ -1,18 +1,32 @@
 {
-  "data_lancamento": "2025-09-26T21:30:21.256109",
-  "status": "ATIVO",
-  "metricas_iniciais": {
-    "usuarios_cadastrados": 58,
-    "consultas_realizadas": 318,
-    "receita_gerada": 6224,
-    "documentos_processados": 4561,
-    "uptime_sistema": 99.9
+  "status": "EM_DESENVOLVIMENTO",
+  "fase_atual": "Protótipo Avançado",
+  "data_inicio_desenvolvimento": "2025-09-26T21:30:21.256109",
+  "previsao_lancamento": "2025-10-01T00:00:00.000000",
+  "metricas_desenvolvimento": {
+    "usuarios_teste": 0,
+    "consultas_teste_realizadas": 3,
+    "documentos_base_carregados": 3,
+    "tipos_documento_suportados": ["lei", "instrucao_normativa", "decreto"],
+    "categorias_implementadas": ["comercial", "tributario"],
+    "uptime_ambiente_dev": 95.0
   },
-  "urls_ativas": [
-    "https://taxai.com.br",
-    "https://api.taxai.com.br",
-    "https://docs.taxai.com.br"
+  "urls_planejadas": [
+    "https://taxai.com.br (a registrar)",
+    "https://api.taxai.com.br (a configurar)",
+    "https://docs.taxai.com.br (a desenvolver)"
   ],
-  "monitoramento": "24/7 ativo",
-  "suporte": "Email + Chat ao vivo"
+  "infraestrutura": {
+    "ambiente_desenvolvimento": "Ativo",
+    "ambiente_producao": "Não configurado",
+    "monitoramento": "Em configuração",
+    "suporte": "Em desenvolvimento"
+  },
+  "proximos_passos": [
+    "Registro de domínio",
+    "Configuração de ambiente de produção",
+    "Implementação de sistema de monitoramento",
+    "Testes de carga",
+    "Lançamento beta fechado"
+  ]
 }
