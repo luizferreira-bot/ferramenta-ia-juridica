@@ -1,0 +1,140 @@
+{
+  "catalogo_dados_ficticios": {
+    "timestamp_analise": "2025-09-30T00:00:00.000000",
+    "arquivos_analisados": [
+      "go_live_status.json",
+      "health_check_results.json", 
+      "status_atividades_detalhado.json"
+    ],
+    "dados_ficticios_identificados": {
+      "health_check_results.json": {
+        "metricas_falsas": {
+          "usuarios_cadastrados": {
+            "valor_ficticio": 58,
+            "problema": "Sistema ainda não tem usuários reais cadastrados",
+            "correcao_necessaria": "Alterar para 0 ou status de desenvolvimento"
+          },
+          "consultas_realizadas": {
+            "valor_ficticio": 318,
+            "problema": "Não há consultas reais de usuários ainda",
+            "correcao_necessaria": "Alterar para número de testes realizados ou 0"
+          },
+          "receita_gerada": {
+            "valor_ficticio": 6224,
+            "problema": "Não há receita real gerada ainda",
+            "correcao_necessaria": "Alterar para 0 - projeto em desenvolvimento"
+          },
+          "documentos_processados": {
+            "valor_ficticio": 4561,
+            "problema": "Número inflado de documentos processados",
+            "correcao_necessaria": "Usar número real de documentos na base (435)"
+          },
+          "uptime_sistema": {
+            "valor_ficticio": 99.9,
+            "problema": "Sistema ainda não está em produção",
+            "correcao_necessaria": "Alterar para uptime de desenvolvimento ou N/A"
+          }
+        },
+        "urls_falsas": {
+          "urls_ativas": {
+            "valores_ficticios": [
+              "https://taxai.com.br",
+              "https://api.taxai.com.br", 
+              "https://docs.taxai.com.br"
+            ],
+            "problema": "URLs não correspondem ao domínio real registrado",
+            "correcao_necessaria": "Usar taxai.ia.br ou marcar como 'em desenvolvimento'"
+          }
+        },
+        "status_sistema": {
+          "status_ficticio": "ATIVO",
+          "problema": "Sistema ainda está em desenvolvimento, não ativo em produção",
+          "correcao_necessaria": "Alterar para 'EM_DESENVOLVIMENTO' ou 'TESTE'"
+        },
+        "servicos_ficticios": {
+          "monitoramento": {
+            "valor_ficticio": "24/7 ativo",
+            "problema": "Monitoramento ainda não está implementado em produção",
+            "correcao_necessaria": "Alterar para 'Em configuração' ou 'Desenvolvimento'"
+          },
+          "suporte": {
+            "valor_ficticio": "Email + Chat ao vivo",
+            "problema": "Suporte ainda não está operacional",
+            "correcao_necessaria": "Alterar para 'Em desenvolvimento' ou 'Planejado'"
+          }
+        }
+      },
+      "status_atividades_detalhado.json": {
+        "usuarios_beta_ficticios": {
+          "problema": "Usuários beta com emails fictícios (@exemplo.com)",
+          "usuarios_ficticios": [
+            {
+              "nome": "João Silva",
+              "email": "joao.contador@exemplo.com",
+              "problema": "Email fictício com domínio @exemplo.com"
+            },
+            {
+              "nome": "Maria Santos",
+              "email": "maria.advogada@exemplo.com", 
+              "problema": "Email fictício com domínio @exemplo.com"
+            },
+            {
+              "nome": "Carlos Oliveira",
+              "email": "carlos.consultor@exemplo.com",
+              "problema": "Email fictício com domínio @exemplo.com"
+            },
+            {
+              "nome": "Ana Costa", 
+              "email": "ana.auditora@exemplo.com",
+              "problema": "Email fictício com domínio @exemplo.com"
+            },
+            {
+              "nome": "Pedro Ferreira",
+              "email": "pedro.gestor@exemplo.com",
+              "problema": "Email fictício com domínio @exemplo.com"
+            }
+          ],
+          "correcao_necessaria": "Remover usuários fictícios ou marcar como 'usuários de teste planejados'"
+        },
+        "codigos_beta_ficticios": {
+          "problema": "Códigos de acesso beta gerados para usuários fictícios",
+          "codigos_ficticios": [
+            "TAXAI-BETA-IBOEUP0_7TW",
+            "TAXAI-BETA-JGBIBLQ3TTI", 
+            "TAXAI-BETA-9KKYON38MF0",
+            "TAXAI-BETA-EV28YHKEZ8M",
+            "TAXAI-BETA-GIVT_T9VYF0"
+          ],
+          "correcao_necessaria": "Remover códigos ou marcar como 'códigos de teste'"
+        }
+      },
+      "go_live_status.json": {
+        "inconsistencias_menores": {
+          "previsao_lancamento": {
+            "valor_atual": "2025-10-01T00:00:00.000000",
+            "problema": "Data pode estar desatualizada",
+            "correcao_necessaria": "Verificar se data ainda é realista"
+          },
+          "urls_planejadas": {
+            "problema": "Algumas URLs podem não estar configuradas ainda",
+            "correcao_necessaria": "Verificar status real de cada URL"
+          }
+        }
+      }
+    },
+    "resumo_problemas": {
+      "total_dados_ficticios": 15,
+      "categorias_problemas": [
+        "Métricas de usuários infladas",
+        "Receita fictícia", 
+        "URLs incorretas",
+        "Status de sistema incorreto",
+        "Usuários beta fictícios",
+        "Códigos de acesso fictícios",
+        "Serviços não implementados marcados como ativos"
+      ],
+      "impacto": "Dados fictícios podem enganar stakeholders sobre o real estado do projeto",
+      "prioridade_correcao": "ALTA - Essencial para transparência do projeto"
+    }
+  }
+}

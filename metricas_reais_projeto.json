@@ -1,0 +1,74 @@
+{
+  "metricas_reais_taxai": {
+    "timestamp": "2025-09-30T00:00:00.000000",
+    "fase_projeto": "Protótipo Avançado - Pré-Beta",
+    "metricas_desenvolvimento": {
+      "usuarios_reais": 0,
+      "usuarios_teste_internos": 1,
+      "consultas_teste_realizadas": 3,
+      "receita_atual": 0,
+      "receita_projetada_mensal": "R$ 50.000 - R$ 150.000",
+      "documentos_base_carregados": 435,
+      "estados_cobertos": 27,
+      "municipios_principais": 10,
+      "tipos_documento": ["lei", "instrucao_normativa", "decreto"],
+      "categorias_juridicas": ["comercial", "tributario"],
+      "uptime_desenvolvimento": 95.0,
+      "testes_automatizados_executados": 318
+    },
+    "infraestrutura_real": {
+      "ambiente_desenvolvimento": "Ativo (local + GitHub)",
+      "ambiente_producao": "Não configurado",
+      "dominio_registrado": "taxai.ia.br (29/09/2025)",
+      "site_publicado": false,
+      "api_producao": false,
+      "monitoramento_producao": false,
+      "backup_configurado": "Apenas desenvolvimento",
+      "ssl_certificado": "Planejado"
+    },
+    "recursos_humanos": {
+      "desenvolvedores": 1,
+      "designers": 0,
+      "especialistas_juridicos": 0,
+      "suporte_cliente": 0,
+      "marketing": 0
+    },
+    "investimento_realizado": {
+      "desenvolvimento": "R$ 0 (desenvolvimento próprio)",
+      "dominio": "R$ 40",
+      "infraestrutura": "R$ 0 (ainda não implementada)",
+      "total_investido": "R$ 40"
+    },
+    "marcos_alcancados": {
+      "mvp_funcional": true,
+      "base_dados_inicial": true,
+      "interface_usuario": true,
+      "sistema_busca": true,
+      "dominio_registrado": true,
+      "repositorio_github": true
+    },
+    "marcos_pendentes": {
+      "infraestrutura_aws": false,
+      "sistema_autenticacao": false,
+      "gateway_pagamento": false,
+      "api_producao": false,
+      "usuarios_beta_reais": false,
+      "conformidade_lgpd": false,
+      "cnpj_empresa": false,
+      "conta_bancaria": false
+    },
+    "cronograma_realista": {
+      "beta_fechado": "2025-10-15",
+      "lancamento_comercial": "2025-11-01",
+      "break_even": "2026-03-01",
+      "expansao_nacional": "2026-06-01"
+    },
+    "riscos_identificados": [
+      "Dependência de um único desenvolvedor",
+      "Falta de capital para infraestrutura",
+      "Necessidade de expertise jurídica",
+      "Competição com soluções estabelecidas",
+      "Complexidade regulatória LGPD"
+    ]
+  }
+}

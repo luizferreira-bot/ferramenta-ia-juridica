@@ -4,7 +4,7 @@
     {
       "fase": "Beta Fechado",
       "duracao_estimada": "2 semanas",
-      "publico_alvo": "100 advogados/contadores (a selecionar)",
+      "publico_alvo": "5-10 advogados/contadores (seleção criteriosa)",
       "objetivo": "Feedback e ajustes",
       "desconto_planejado": "50% nos primeiros 3 meses"
     },
@@ -12,7 +12,7 @@
       "fase": "Lançamento Público",
       "duracao_estimada": "1 mês",
       "publico_alvo": "Mercado geral",
-      "meta_usuarios": "1000 usuários pagantes",
+      "meta_usuarios": "50-100 usuários pagantes (meta inicial)",
       "desconto_planejado": "30% no primeiro mês"
     }
   ],
@@ -25,11 +25,12 @@
     "Email marketing"
   ],
   "orcamento_planejado": {
-    "ads_digitais": 50000,
-    "content_marketing": 20000,
-    "eventos_webinars": 15000,
-    "parcerias": 10000,
-    "total_estimado": 95000,
-    "status": "Aguardando aprovação de investimento"
+    "ads_digitais": 5000,
+    "content_marketing": 2000,
+    "eventos_webinars": 1500,
+    "parcerias": 1000,
+    "total_estimado": 9500,
+    "status": "Orçamento bootstrap - crescimento orgânico inicial",
+    "observacao": "Valores ajustados para realidade de startup inicial"
   }
 }

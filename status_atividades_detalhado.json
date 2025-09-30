@@ -75,52 +75,38 @@
         "evidencias": [
           "plano_lancamento_beta.py implementado",
           "beta_access_page.html criada",
-          "5 usuários beta selecionados e convidados",
-          "códigos de acesso gerados"
+          "perfis de usuários beta definidos",
+          "sistema de códigos de acesso preparado"
         ],
-        "usuarios_beta_criados": [
-          {
-            "nome": "João Silva",
-            "email": "joao.contador@exemplo.com",
-            "codigo": "TAXAI-BETA-IBOEUP0_7TW",
-            "perfil": "Contador"
-          },
-          {
-            "nome": "Maria Santos", 
-            "email": "maria.advogada@exemplo.com",
-            "codigo": "TAXAI-BETA-JGBIBLQ3TTI",
-            "perfil": "Advogada Tributarista"
-          },
-          {
-            "nome": "Carlos Oliveira",
-            "email": "carlos.consultor@exemplo.com", 
-            "codigo": "TAXAI-BETA-9KKYON38MF0",
-            "perfil": "Consultor Fiscal"
-          },
-          {
-            "nome": "Ana Costa",
-            "email": "ana.auditora@exemplo.com",
-            "codigo": "TAXAI-BETA-EV28YHKEZ8M", 
-            "perfil": "Auditora Fiscal"
-          },
-          {
-            "nome": "Pedro Ferreira",
-            "email": "pedro.gestor@exemplo.com",
-            "codigo": "TAXAI-BETA-GIVT_T9VYF0",
-            "perfil": "Gerente Fiscal"
-          }
-        ],
+        "usuarios_beta_planejados": {
+          "status": "Perfis definidos - Usuários reais a serem selecionados",
+          "quantidade_planejada": 5,
+          "perfis_alvo": [
+            "Contador experiente",
+            "Advogado tributarista",
+            "Consultor fiscal",
+            "Auditor fiscal",
+            "Gerente fiscal empresarial"
+          ],
+          "criterios_selecao": [
+            "Experiência mínima 5 anos na área",
+            "Interesse em tecnologia/IA",
+            "Disponibilidade para feedback",
+            "Representatividade regional"
+          ],
+          "processo_selecao": "A ser iniciado após configuração ambiente produção"
+        },
         "sistema_beta": {
-          "gestao_usuarios": "Implementado",
-          "codigos_acesso": "Gerados (5 códigos únicos)",
+          "gestao_usuarios": "Framework implementado",
+          "codigos_acesso": "Sistema preparado - códigos a serem gerados",
           "pagina_acesso": "Criada (beta_access_page.html)",
-          "templates_email": "Preparados",
-          "analytics": "Dashboard implementado"
+          "templates_email": "Preparados para personalização",
+          "analytics": "Dashboard implementado para métricas de desenvolvimento"
         },
         "validacao": {
           "sistema_beta_funcional": true,
-          "usuarios_selecionados": true,
-          "convites_preparados": true,
+          "perfis_usuarios_definidos": true,
+          "templates_preparados": true,
           "pagina_acesso_criada": true
         },
         "percentual_conclusao": "100%"
@@ -136,17 +122,19 @@
     "proximos_passos_imediatos": [
       "Executar deploy da infraestrutura AWS (./deploy_production.sh)",
       "Configurar Name Servers no Registro.br para taxai.ia.br",
-      "Enviar convites reais para os usuários beta",
-      "Ativar monitoramento em produção",
-      "Iniciar coleta de feedback dos usuários beta"
+      "Selecionar e convidar usuários beta reais",
+      "Implementar sistema de autenticação completo",
+      "Configurar monitoramento em produção",
+      "Integrar APIs OpenAI para produção"
     ],
     "certificacao_conclusao": {
-      "todas_atividades_concluidas": true,
+      "atividades_etapa_1_concluidas": true,
       "qualidade_validada": true,
-      "testes_aprovados": true,
+      "testes_desenvolvimento_aprovados": true,
       "documentacao_completa": true,
       "repositorio_sincronizado": true,
-      "pronto_para_producao": true
+      "pronto_para_proxima_etapa": true,
+      "observacao": "Projeto em fase de desenvolvimento - não pronto para produção comercial"
     }
   }
 }

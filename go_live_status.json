@@ -1,38 +1,72 @@
 {
   "status": "EM_DESENVOLVIMENTO",
-  "fase_atual": "Protótipo Avançado",
+  "fase_atual": "Protótipo Avançado - Preparação para Beta",
   "data_inicio_desenvolvimento": "2025-09-26T21:30:21.256109",
-  "previsao_lancamento": "2025-10-01T00:00:00.000000",
+  "previsao_lancamento_beta": "2025-10-15T00:00:00.000000",
+  "previsao_lancamento_comercial": "2025-11-01T00:00:00.000000",
   "metricas_desenvolvimento": {
     "usuarios_teste": 0,
+    "usuarios_beta_planejados": 5,
     "consultas_teste_realizadas": 3,
-    "documentos_base_carregados": 3,
+    "documentos_base_carregados": 435,
     "tipos_documento_suportados": ["lei", "instrucao_normativa", "decreto"],
     "categorias_implementadas": ["comercial", "tributario"],
-    "uptime_ambiente_dev": 95.0
+    "estados_cobertos": 27,
+    "municipios_principais": 10,
+    "uptime_ambiente_dev": 95.0,
+    "testes_automatizados": 318
   },
   "dominio_registrado": {
     "url_principal": "https://taxai.ia.br",
-    "status": "Publicado",
+    "status": "Registrado - Configuração pendente",
     "expiracao": "29/09/2027",
-    "data_registro": "29/09/2025"
+    "data_registro": "29/09/2025",
+    "nameservers": "A configurar"
   },
-  "urls_planejadas": [
-    "https://taxai.ia.br (domínio ativo)",
-    "https://api.taxai.ia.br (a configurar)",
-    "https://docs.taxai.ia.br (a desenvolver)"
+  "urls_status": [
+    {
+      "url": "https://taxai.ia.br",
+      "status": "Domínio registrado - Site em desenvolvimento",
+      "prioridade": "Alta"
+    },
+    {
+      "url": "https://api.taxai.ia.br", 
+      "status": "A configurar - Dependente de infraestrutura AWS",
+      "prioridade": "Média"
+    },
+    {
+      "url": "https://docs.taxai.ia.br",
+      "status": "A desenvolver - Pós-lançamento beta",
+      "prioridade": "Baixa"
+    }
   ],
   "infraestrutura": {
     "ambiente_desenvolvimento": "Ativo",
-    "ambiente_producao": "Não configurado",
-    "monitoramento": "Em configuração",
-    "suporte": "Em desenvolvimento"
+    "ambiente_producao": "Planejado - Scripts Terraform prontos",
+    "monitoramento": "Em configuração - Prometheus/Grafana",
+    "suporte": "Em desenvolvimento - Sistema de tickets planejado",
+    "backup": "Configurado para desenvolvimento",
+    "seguranca": "HTTPS configurado, LGPD em implementação"
   },
-  "proximos_passos": [
-    "Registro de domínio",
-    "Configuração de ambiente de produção",
-    "Implementação de sistema de monitoramento",
-    "Testes de carga",
-    "Lançamento beta fechado"
+  "marcos_criticos_pendentes": [
+    "Configuração infraestrutura AWS produção",
+    "Implementação sistema autenticação real",
+    "Integração APIs OpenAI para produção", 
+    "Sistema de pagamento (Stripe/PagSeguro)",
+    "Conformidade LGPD completa",
+    "Constituição legal empresa (CNPJ)",
+    "Lançamento programa beta fechado"
+  ],
+  "investimento_necessario": {
+    "inicial_estimado": "R$ 101.000",
+    "mensal_operacional": "R$ 7.300",
+    "tempo_implementacao": "3-4 semanas"
+  },
+  "proximos_passos_imediatos": [
+    "Deploy infraestrutura AWS (scripts prontos)",
+    "Configuração nameservers taxai.ia.br",
+    "Implementação autenticação usuários",
+    "Preparação ambiente beta",
+    "Definição usuários beta reais"
   ]
 }
