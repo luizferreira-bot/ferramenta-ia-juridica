@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="2400" height="800" viewBox="0 0 2400 800">
+  <defs>
+    <linearGradient id="g" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0%" stop-color="#2563EB"/>
+      <stop offset="100%" stop-color="#10B981"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="2400" height="800" fill="#0B1020"/>
+
+  <!-- Logomark (small) -->
+  <g transform="translate(200,160)">
+    <rect x="0" y="0" width="480" height="480" rx="120" fill="#0B1020" stroke="#162036" stroke-width="4"/>
+    <path d="M80 360 L200 240 L310 300 L420 180" fill="none" stroke="url(#g)" stroke-width="36" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="80" cy="360" r="24" fill="#ffffff"/>
+    <circle cx="200" cy="240" r="24" fill="#ffffff"/>
+    <circle cx="310" cy="300" r="24" fill="#ffffff"/>
+    <circle cx="420" cy="180" r="24" fill="#ffffff"/>
+    <circle cx="80" cy="360" r="12" fill="url(#g)"/>
+    <circle cx="200" cy="240" r="12" fill="url(#g)"/>
+    <circle cx="310" cy="300" r="12" fill="url(#g)"/>
+    <circle cx="420" cy="180" r="12" fill="url(#g)"/>
+  </g>
+
+  <!-- Wordmark -->
+  <g fill="#FFFFFF" font-family="Inter, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-weight="700" font-size="220">
+    <text x="760" y="380" letter-spacing="-0.02em">TaxAI</text>
+    <text x="760" y="580" font-weight="600" letter-spacing="-0.01em" fill="#C7D2FE">Analyst</text>
+  </g>
+</svg>
