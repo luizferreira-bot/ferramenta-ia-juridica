@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-label="TaxAI Analyst icon monochrome">
+  <title>TaxAI Analyst — Icon Monochrome</title>
+  <!-- Monochrome uses a single color currentColor for easy theming -->
+  <g fill="currentColor" stroke="none">
+    <!-- Background circle -->
+    <circle cx="512" cy="512" r="448"/>
+
+    <!-- Negative space cutouts are represented with mask -->
+    <mask id="cutouts">
+      <!-- Start with everything visible -->
+      <rect x="0" y="0" width="1024" height="1024" fill="white"/>
+      <!-- Carve monogram from the filled circle -->
+      <!-- T bar -->
+      <rect x="224" y="300" width="576" height="64" rx="32" fill="black"/>
+      <!-- T stem -->
+      <rect x="480" y="300" width="64" height="520" rx="32" fill="black"/>
+      <!-- A legs -->
+      <g transform="translate(512,512)" fill="black">
+        <rect x="-260" y="-32" width="340" height="64" rx="32" transform="rotate(-60)"/>
+        <rect x="-80" y="-32" width="340" height="64" rx="32" transform="rotate(60)"/>
+      </g>
+      <!-- A crossbar -->
+      <rect x="352" y="544" width="320" height="56" rx="28" fill="black"/>
+      <!-- Inner A counter -->
+      <path d="M512 468 L456 596 L568 596 Z" fill="black"/>
+      <!-- Check stroke -->
+      <path d="M280 650 L420 790 L760 420" fill="none" stroke="black" stroke-width="56" stroke-linecap="round" stroke-linejoin="round"/>
+    </mask>
+
+    <!-- Apply mask to the filled circle to create knockouts -->
+    <circle cx="512" cy="512" r="448" fill="currentColor" mask="url(#cutouts)"/>
+  </g>
+
+  <metadata>
+    Single-color icon. Set CSS color to desired output (e.g., white on dark backgrounds).
+  </metadata>
+</svg>
+

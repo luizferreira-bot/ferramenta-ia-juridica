@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-label="TaxAI Analyst avatar">
+  <title>TaxAI Analyst — Avatar</title>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10B981"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+  </defs>
+  <!-- Background -->
+  <rect x="0" y="0" width="1024" height="1024" fill="url(#bg)" rx="160"/>
+
+  <!-- Safe area: 20% padding each side -->
+  <g transform="translate(102.4,102.4)">
+    <g transform="translate(0,0)">
+      <!-- Place the icon centered within safe area (819.2 square) -->
+      <g transform="translate(409.6,409.6)">
+        <g transform="translate(-409.6,-409.6)">
+          <!-- Reuse icon geometry at a slightly smaller circle (r=360) for breathing room -->
+          <circle cx="409.6" cy="409.6" r="360" fill="#0B1224"/>
+          <!-- Knockout monogram using emerald fill to punch through -->
+          <g fill="#10B981">
+            <rect x="209.6" y="232" width="400" height="48" rx="24"/>
+            <rect x="385.6" y="232" width="48" height="416" rx="24"/>
+            <g transform="translate(409.6,409.6)">
+              <rect x="-190" y="-24" width="260" height="48" rx="24" transform="rotate(-60)"/>
+              <rect x="-70" y="-24" width="260" height="48" rx="24" transform="rotate(60)"/>
+            </g>
+            <rect x="289.6" y="432" width="240" height="44" rx="22"/>
+            <path d="M409.6 364 L373 440 L446.2 440 Z"/>
+          </g>
+          <!-- Amber check overlay -->
+          <path d="M260 520 L360 620 L600 380" fill="none" stroke="#F59E0B" stroke-width="44" stroke-linecap="round" stroke-linejoin="round"/>
+        </g>
+      </g>
+    </g>
+  </g>
+
+  <metadata>
+    Avatar with rounded background and safe margins.
+  </metadata>
+</svg>
+
